@@ -1266,15 +1266,15 @@ msgstr ""
 
 #: crates/glint-core/src/media_tools.rs
 msgid "FFmpeg finds no video or sound in it"
-msgstr ""
+msgstr "FFmpeg n’y a trouvé ni vidéo ni son"
 
 #: crates/glint-core/src/newmenu.rs
 msgid "Windows doesn't make this kind of file any more."
-msgstr ""
+msgstr "Windows ne crée plus ce type de fichier."
 
 #: crates/glint-core/src/newmenu.rs
 msgid "Its app didn't start: {error}"
-msgstr ""
+msgstr "Son application n’a pas démarré : {error}"
 
 #: crates/glint-core/src/ocr.rs
 msgid ""
@@ -1284,20 +1284,20 @@ msgstr ""
 
 #: crates/glint-core/src/ocr.rs crates/glint-core/src/plugins/pictures.rs
 msgid "Windows couldn't read this picture: {error}"
-msgstr ""
+msgstr "Windows n’a pas pu lire cette image : {error}"
 
 #: crates/glint-core/src/openers.rs
 msgid "Glint doesn't know that program."
-msgstr ""
+msgstr "Glint ne reconnaît pas ce programme."
 
 #: crates/glint-core/src/openers.rs
 msgid "{name} isn't installed anymore."
-msgstr ""
+msgstr "{name} n’est plus installé."
 
 #: crates/glint-core/src/plugins/agents/work.rs
 #: crates/glint-core/src/plugins/programs.rs
 msgid "{name} isn't on this PC."
-msgstr ""
+msgstr "{name} n’est pas présent sur ce PC."
 
 #: crates/glint-core/src/plugins/agents/work.rs
 msgid ""
@@ -1312,15 +1312,15 @@ msgstr ""
 
 #: crates/glint-core/src/plugins/agents/work.rs
 msgid "{name} can't go on: {error}"
-msgstr ""
+msgstr "{name} ne peut pas continuer : {error}"
 
 #: crates/glint-core/src/plugins/agents/work.rs
 msgid "{name} gave no answer."
-msgstr ""
+msgstr "{name} n’a pas répondu."
 
 #: crates/glint-core/src/plugins/agents/work.rs
 msgid "{name} isn't signed in. Open it once in a terminal and sign in."
-msgstr ""
+msgstr "{name} n’est pas connecté. Ouvrez-le une fois dans un terminal et connectez-vous."
 
 #: crates/glint-core/src/plugins/agents/work.rs
 msgid ""
@@ -1329,19 +1329,19 @@ msgstr ""
 
 #: crates/glint-core/src/plugins/market.rs crates/glint-ui/src/updater/words.rs
 msgid "Couldn't reach the server. Are you online?"
-msgstr ""
+msgstr "Impossible de joindre le serveur. Êtes-vous connecté à Internet ?"
 
 #: crates/glint-core/src/plugins/market.rs
 msgid "The plugin marketplace answered with an error: {error}"
-msgstr ""
+msgstr "La plateforme de modules complémentaires a renvoyé une erreur : {error}"
 
 #: crates/glint-core/src/plugins/market.rs
 msgid "The plugin marketplace's list can't be read."
-msgstr ""
+msgstr "Impossible de lire la liste de la plateforme de modules complémentaires."
 
 #: crates/glint-core/src/plugins/market.rs
 msgid "The plugin marketplace needs a newer version of Glint."
-msgstr ""
+msgstr "La plateforme de modules complémentaires nécessite une version plus récente de Glint."
 
 #: crates/glint-core/src/plugins/market.rs
 msgid ""
@@ -1351,40 +1351,40 @@ msgstr ""
 
 #: crates/glint-core/src/plugins/market.rs
 msgid "The plugin is larger than plugins can be."
-msgstr ""
+msgstr "Ce module complémentaire dépasse la taille maximale autorisée."
 
 #: crates/glint-core/src/plugins/market.rs
 msgid "The plugin can't be unpacked because of “{name}” in it."
-msgstr ""
+msgstr "Impossible de décompresser ce module complémentaire à cause de « {name} » qu’il contient."
 
 #: crates/glint-core/src/plugins/market.rs crates/glint-core/src/plugins.rs
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "There is a folder called “{name}” among your plugins already."
-msgstr ""
+msgstr "Un dossier nommé « {name} » existe déjà parmi vos modules complémentaires."
 
 #: crates/glint-core/src/plugins/market.rs
 msgid "The files of this plugin were changed since it was installed."
-msgstr ""
+msgstr "Les fichiers de ce module complémentaire ont été modifiés depuis son installation."
 
 #: crates/glint-core/src/plugins/market.rs crates/glint-core/src/tools.rs
 msgid "The copy there now is in use, so it can't be replaced yet ({error})"
-msgstr ""
+msgstr "La copie actuelle est en cours d’utilisation et ne peut pas encore être remplacée ({error})"
 
 #: crates/glint-core/src/plugins/net.rs
 msgid "{host} can't be reached: {error}"
-msgstr ""
+msgstr "Impossible de joindre {host} : {error}"
 
 #: crates/glint-core/src/plugins/net.rs
 msgid "The connection to {host} broke off: {error}"
-msgstr ""
+msgstr "La connexion à {host} a été interrompue : {error}"
 
 #: crates/glint-core/src/plugins/net.rs
 msgid "There is no https at this address."
-msgstr ""
+msgstr "Cette adresse ne prend pas en charge HTTPS."
 
 #: crates/glint-core/src/plugins/net.rs
 msgid "A firewall doesn't let Glint through."
-msgstr ""
+msgstr "Un pare-feu bloque l’accès de Glint."
 
 #: crates/glint-core/src/plugins/net.rs
 msgid ""
@@ -1394,64 +1394,64 @@ msgstr ""
 
 #: crates/glint-core/src/plugins/net.rs
 msgid "Its certificate has expired."
-msgstr ""
+msgstr "Son certificat a expiré."
 
 #: crates/glint-core/src/plugins/net.rs
 msgid "Its certificate is for another address."
-msgstr ""
+msgstr "Son certificat correspond à une autre adresse."
 
 #: crates/glint-core/src/plugins/net.rs
 msgid "Its certificate isn't valid."
-msgstr ""
+msgstr "Son certificat n’est pas valide."
 
 #: crates/glint-core/src/plugins/pictures/source.rs
 msgid "There is no picture of “{name}”."
-msgstr ""
+msgstr "Aucune image n’est disponible pour « {name} »."
 
 #: crates/glint-core/src/plugins/pictures/written.rs
 msgid "Windows couldn't save the picture as {type}: {error}"
-msgstr ""
+msgstr "Windows n’a pas pu enregistrer l’image au format {type} : {error}"
 
 #: crates/glint-core/src/plugins/pictures.rs
 msgid "The picture is too large."
-msgstr ""
+msgstr "L’image est trop volumineuse."
 
 #: crates/glint-core/src/plugins/plans/doing.rs
 #: crates/glint-core/src/shell/error.rs
 msgid "It isn't there anymore."
-msgstr ""
+msgstr "Il n’est plus disponible."
 
 #: crates/glint-core/src/plugins/plans/doing.rs crates/glint-core/src/queue.rs
 msgid "“{path}” can't go into itself"
-msgstr ""
+msgstr "« {path} » ne peut pas être déplacé dans lui-même"
 
 #: crates/glint-core/src/plugins/running.rs
 msgid "There is a fault in the plugin: {error}"
-msgstr ""
+msgstr "Une erreur s’est produite dans le module complémentaire : {error}"
 
 #: crates/glint-core/src/plugins/running.rs
 msgid "There is a fault in the plugin, in {file}, line {line}: {error}"
-msgstr ""
+msgstr "Une erreur s’est produite dans le module complémentaire, dans {file}, à la ligne {line} : {error}"
 
 #: crates/glint-core/src/plugins/running.rs
 msgid "The plugin took too long to start."
-msgstr ""
+msgstr "Le module complémentaire a mis trop de temps à démarrer."
 
 #: crates/glint-core/src/plugins/running.rs
 msgid "The plugin took too long to answer."
-msgstr ""
+msgstr "Le module complémentaire a mis trop de temps à répondre."
 
 #: crates/glint-core/src/plugins/running.rs
 msgid "The plugin stopped working."
-msgstr ""
+msgstr "Le module complémentaire a cessé de fonctionner."
 
 #: crates/glint-core/src/plugins/running.rs
 msgid "The plugin ran out of memory."
-msgstr ""
+msgstr "Le module complémentaire a épuisé la mémoire disponible."
 
 #: crates/glint-core/src/plugins.rs
 msgid "Plugins don't run while Glint runs as administrator."
-msgstr ""
+msgstr "Les modules complémentaires ne fonctionnent pas lorsque Glint est exécuté en tant qu’administrateur."
 
 #: crates/glint-core/src/plugins.rs
 msgid ""
@@ -1461,15 +1461,15 @@ msgstr ""
 
 #: crates/glint-core/src/plugins.rs
 msgid "The plugin doesn't have this command anymore."
-msgstr ""
+msgstr "Cette commande n’existe plus dans le module complémentaire."
 
 #: crates/glint-core/src/plugins.rs
 msgid "The plugin isn't here anymore."
-msgstr ""
+msgstr "Le module complémentaire n’est plus présent."
 
 #: crates/glint-core/src/plugins.rs
 msgid "The plugin is switched off."
-msgstr ""
+msgstr "Le module complémentaire est désactivé."
 
 #: crates/glint-core/src/plugins.rs
 msgid ""
@@ -1485,11 +1485,11 @@ msgstr ""
 
 #: crates/glint-core/src/plugins.rs
 msgid "{name} is missing, which runs the code of plugins."
-msgstr ""
+msgstr "{name}, nécessaire à l’exécution des modules complémentaires, est introuvable."
 
 #: crates/glint-core/src/plugins.rs
 msgid "Glint couldn't check the plugin: {error}"
-msgstr ""
+msgstr "Glint n’a pas pu vérifier le module complémentaire : {error}"
 
 #: crates/glint-core/src/plugins.rs
 msgid ""
@@ -1498,59 +1498,59 @@ msgstr ""
 
 #: crates/glint-core/src/plugins.rs
 msgid "Couldn't start the plugin: {error}"
-msgstr ""
+msgstr "Impossible de démarrer le module complémentaire : {error}"
 
 #: crates/glint-core/src/plugins.rs
 msgid "Plugins can't use an item with a name like this: {name}"
-msgstr ""
+msgstr "Les modules complémentaires ne peuvent pas utiliser un élément portant ce nom : {name}"
 
 #: crates/glint-core/src/proc.rs
 msgid "{exe} is missing next to the app; reinstall the app"
-msgstr ""
+msgstr "{exe} est introuvable à côté de l’application ; réinstallez-la"
 
 #. after the name of a file that was to be copied. {error} is why, in Windows' words.
 #: crates/glint-core/src/queue/copy.rs
 msgid "It couldn't be written there: {error}"
-msgstr ""
+msgstr "Impossible d’écrire à cet emplacement : {error}"
 
 #: crates/glint-core/src/queue/plan.rs
 msgid "A link to another folder: left out"
-msgstr ""
+msgstr "Lien vers un autre dossier : ignoré"
 
 #: crates/glint-core/src/queue/plan.rs
 msgid "A drive itself can't be copied or moved: choose a folder in it"
-msgstr ""
+msgstr "Un lecteur entier ne peut pas être copié ou déplacé : choisissez un dossier qu’il contient"
 
 #: crates/glint-core/src/queue/plan.rs
 msgid "It isn't there any more"
-msgstr ""
+msgstr "Il n’est plus présent"
 
 #: crates/glint-core/src/queue/plan.rs
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "Not enough space there: it needs {need}, and has {free}"
-msgstr ""
+msgstr "Espace insuffisant : {need} sont nécessaires, mais {free} sont disponibles"
 
 #: crates/glint-core/src/queue/run.rs
 msgid "Every numbered name is taken too, so it wasn't copied"
-msgstr ""
+msgstr "Tous les noms numérotés sont également utilisés ; l’élément n’a pas été copié"
 
 #: crates/glint-core/src/queue/run.rs
 msgid "A copying thread failed unexpectedly"
-msgstr ""
+msgstr "Un processus de copie a échoué de manière inattendue"
 
 #. after the name of a file that was to be moved.
 #: crates/glint-core/src/queue/run.rs
 msgid "It was changed after it was copied, so it stays"
-msgstr ""
+msgstr "Il a été modifié après la copie ; il est donc conservé"
 
 #. after the name of a file that was to be moved.
 #: crates/glint-core/src/queue/run.rs
 msgid "Its copy isn't there any more or was changed, so it stays"
-msgstr ""
+msgstr "Sa copie a disparu ou a été modifiée ; il est donc conservé"
 
 #: crates/glint-core/src/queue/run.rs
 msgid "Copied, but the original couldn't go: {error}"
-msgstr ""
+msgstr "Copié, mais l’original n’a pas pu être déplacé : {error}"
 
 #: crates/glint-core/src/queue/run.rs
 msgid ""
@@ -1559,17 +1559,17 @@ msgstr ""
 
 #: crates/glint-core/src/queue/run.rs
 msgid "Couldn't check it: {error}"
-msgstr ""
+msgstr "Impossible de le vérifier : {error}"
 
 #: crates/glint-core/src/queue.rs crates/glint-explorer/src/explorer/ops.rs
 msgid "“{path}” isn't a folder"
-msgstr ""
+msgstr "« {path} » n’est pas un dossier"
 
 #: crates/glint-core/src/queue.rs crates/glint-core/src/shell/error.rs
 #: crates/glint-explorer/src/explorer/errors.rs
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "“{name}” is there already."
-msgstr ""
+msgstr "« {name} » existe déjà."
 
 #: crates/glint-core/src/queue.rs
 msgid ""
@@ -1579,19 +1579,19 @@ msgstr ""
 
 #: crates/glint-core/src/queue.rs
 msgid "That job isn't in the queue any more"
-msgstr ""
+msgstr "Cette tâche ne figure plus dans la file d’attente"
 
 #: crates/glint-core/src/queue.rs crates/glint-core/src/shell/error.rs
 msgid "Out of memory"
-msgstr ""
+msgstr "Mémoire insuffisante"
 
 #: crates/glint-core/src/queue.rs
 msgid "Copied, but its marks didn't come along: {why}"
-msgstr ""
+msgstr "Copié, mais ses marqueurs n’ont pas été conservés : {why}"
 
 #: crates/glint-core/src/queue.rs
 msgid "Moved, but its marks didn't come along: {why}"
-msgstr ""
+msgstr "Déplacé, mais ses marqueurs n’ont pas été conservés : {why}"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid ""
