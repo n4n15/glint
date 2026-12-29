@@ -97,7 +97,7 @@ impl Language {
     }
 
     /// The language's code, as `GLINT_LANGUAGE` and its catalog's file name have it: "en", "zh-CN", "de", "ar",
-    /// "ru", "es", "tr", "pl", "pt-BR", "he", "qps-ploc".
+    /// "ru", "es", "tr", "pl", "pt-BR", "he", "fr", "qps-ploc".
     #[must_use]
     pub fn code(self) -> &'static str {
         match self {
@@ -127,7 +127,7 @@ impl Language {
 
     /// The language a code names: `GLINT_LANGUAGE`, or one of Windows' language names. English for "en" and "en-…",
     /// Turkish for "tr" and "tr-…", Brazilian Portuguese for "pt" and "pt-BR",
-    /// German for "de" and "de-…" (Germany, Austria, Switzerland…), Arabic for "ar" and "ar-…", Russian for "ru" and
+    /// German for "de" and "de-…" (Germany, Austria, Switzerland…), French for "fr" and "fr-…", Arabic for "ar" and "ar-…", Russian for "ru" and
     /// "ru-…", Spanish for "es" and "es-…" (Spain, Mexico, Argentina…), Polish for "pl" and "pl-…", Hebrew for "he"
     /// and "he-…"; Chinese (Simplified) for "zh", "zh-CN", "zh-SG", "zh-Hans-…" and any other Chinese but these:
     /// "zh-TW", "zh-HK", "zh-MO" and "zh-Hant-…" are Traditional, which has no catalog yet, and `None` lets them fall
