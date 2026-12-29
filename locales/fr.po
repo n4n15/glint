@@ -4512,268 +4512,268 @@ msgstr "Grain"
 
 #: crates/glint-model/src/style.rs
 msgid "Dark edges"
-msgstr ""
+msgstr "Bords sombres"
 
 #. how plain the lines between the window's parts are: these are easy to see.
 #: crates/glint-model/src/style.rs
 msgid "Distinct"
-msgstr ""
+msgstr "Distinct"
 
 #. how plain the lines between the window's parts are: these are as dark as text.
 #: crates/glint-model/src/style.rs
 msgid "Strong"
-msgstr ""
+msgstr "Marqué"
 
 #: crates/glint-model/src/style.rs
 msgid "Part of the window"
-msgstr ""
+msgstr "Une partie de la fenêtre"
 
 #: crates/glint-model/src/style.rs
 msgid "Card"
-msgstr ""
+msgstr "Carte"
 
 #: crates/glint-model/src/style.rs
 msgid "Islands"
-msgstr ""
+msgstr "Îlots"
 
 #: crates/glint-model/src/style.rs
 msgid "Menus and the toolbar"
-msgstr ""
+msgstr "Menus et barre d’outils"
 
 #: crates/glint-model/src/style.rs
 msgid "The panels too"
-msgstr ""
+msgstr "Les panneaux également"
 
 #: crates/glint-model/src/style.rs
 msgid "The files' sheet too"
-msgstr ""
+msgstr "La feuille des fichiers également"
 
 #. a kind of glass.
 #: crates/glint-model/src/style.rs
 msgid "Clear as water"
-msgstr ""
+msgstr "Transparent"
 
 #. a kind of glass, a little blurred.
 #: crates/glint-model/src/style.rs crates/glint-model/src/wallpaper.rs
 msgid "Frosted"
-msgstr ""
+msgstr "Dépoli"
 
 #. a kind of glass, very blurred.
 #: crates/glint-model/src/style.rs
 msgid "Milky"
-msgstr ""
+msgstr "Laiteux"
 
 #. what Microsoft calls the blurred material of Windows' menus. Keep it as Windows has it in your language.
 #: crates/glint-model/src/style.rs
 msgid "Acrylic"
-msgstr ""
+msgstr "Acrylique"
 
 #: crates/glint-model/src/style.rs
 msgid "No shadows"
-msgstr ""
+msgstr "Sans ombres"
 
 #: crates/glint-model/src/style.rs
 msgid "Deep"
-msgstr ""
+msgstr "Profond"
 
 #: crates/glint-model/src/style.rs
 msgid "Hard"
-msgstr ""
+msgstr "Net"
 
 #: crates/glint-model/src/style.rs
 msgid "Plain"
-msgstr ""
+msgstr "Uni"
 
 #: crates/glint-model/src/style.rs
 msgid "Lines between"
-msgstr ""
+msgstr "Lignes de séparation"
 
 #: crates/glint-model/src/style.rs
 msgid "Cards"
-msgstr ""
+msgstr "Cartes"
 
 #: crates/glint-model/src/style.rs
 msgid "Prints"
-msgstr ""
+msgstr "Motifs"
 
 #: crates/glint-model/src/style.rs
 msgid "Shelves"
-msgstr ""
+msgstr "Étagères"
 
 #: crates/glint-model/src/style.rs
 msgid "Box"
-msgstr ""
+msgstr "Boîte"
 
 #: crates/glint-model/src/style.rs
 msgid "Pill"
-msgstr ""
+msgstr "Pastille"
 
 #: crates/glint-model/src/style.rs
 msgid "Line"
-msgstr ""
+msgstr "Ligne"
 
 #: crates/glint-model/src/style.rs
 msgid "Quick"
-msgstr ""
+msgstr "Rapide"
 
 #: crates/glint-model/src/style.rs
 msgid "Usual"
-msgstr ""
+msgstr "Habituel"
 
 #: crates/glint-model/src/style.rs
 msgid "Slow"
-msgstr ""
+msgstr "Lent"
 
 #: crates/glint-model/src/style.rs
 msgid "Springy"
-msgstr ""
+msgstr "Élastique"
 
 #: crates/glint-model/src/style.rs
 msgid "The theme"
-msgstr ""
+msgstr "Le thème"
 
 #: crates/glint-model/src/style.rs
 #: crates/glint-views/src/components/settings/appearance.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Windows"
-msgstr ""
+msgstr "Fenêtres"
 
 #: crates/glint-model/src/style.rs crates/glint-model/src/wallpaper.rs
 msgid "Fill"
-msgstr ""
+msgstr "Remplissage"
 
 #: crates/glint-model/src/style.rs
 msgid "Full color"
-msgstr ""
+msgstr "Pleine couleur"
 
 #. how something is drawn: only a line round it, or as pictures of lines.
 #: crates/glint-model/src/style.rs
 msgid "Outlined"
-msgstr ""
+msgstr "Contour"
 
 #: crates/glint-model/src/style.rs
 msgid "Line at the edge"
-msgstr ""
+msgstr "Ligne sur le bord"
 
 #: crates/glint-model/src/style.rs crates/glint-model/src/wallpaper.rs
 msgid "Glass"
-msgstr ""
+msgstr "Verre"
 
 #: crates/glint-model/src/style.rs
 msgid "Block"
-msgstr ""
+msgstr "Bloc"
 
 #: crates/glint-model/src/style.rs
 msgid "Pixels"
-msgstr ""
+msgstr "Pixels"
 
 #: crates/glint-model/src/style.rs
 msgid "Sketch"
-msgstr ""
+msgstr "Croquis"
 
 #: crates/glint-model/src/style.rs crates/glint-model/src/wallpaper.rs
 msgid "Neon"
-msgstr ""
+msgstr "Néon"
 
 #: crates/glint-model/src/style.rs
 msgid "Each kind its own"
-msgstr ""
+msgstr "Une couleur par type"
 
 #: crates/glint-model/src/style.rs
 msgid "Pastel"
-msgstr ""
+msgstr "Pastel"
 
 #: crates/glint-model/src/style.rs
 msgid "Muted"
-msgstr ""
+msgstr "Atténué"
 
 #: crates/glint-model/src/style.rs
 #: crates/glint-views/src/components/style/rows.rs
 msgid "Two colors"
-msgstr ""
+msgstr "Deux couleurs"
 
 #: crates/glint-model/src/style.rs
 #: crates/glint-views/src/components/style/rows.rs
 msgid "One color"
-msgstr ""
+msgstr "Une couleur"
 
 #: crates/glint-model/src/style.rs
 msgid "Folders in color"
-msgstr ""
+msgstr "Dossiers en couleur"
 
 #: crates/glint-model/src/style.rs
 msgid "All in color"
-msgstr ""
+msgstr "Tout en couleur"
 
 #: crates/glint-model/src/style.rs
 msgid "Thin"
-msgstr ""
+msgstr "Fin"
 
 #: crates/glint-model/src/style.rs
 msgid "Thick"
-msgstr ""
+msgstr "Épais"
 
 #: crates/glint-model/src/style.rs
 msgid "Sharp"
-msgstr ""
+msgstr "Anguleux"
 
 #: crates/glint-model/src/style.rs
 msgid "Like Windows"
-msgstr ""
+msgstr "Comme Windows"
 
 #: crates/glint-model/src/style.rs
 msgid "In line with the files"
-msgstr ""
+msgstr "Aligné sur les fichiers"
 
 #: crates/glint-model/src/style.rs
 msgid "In the middle"
-msgstr ""
+msgstr "Au milieu"
 
 #: crates/glint-model/src/style.rs
 msgid "A wash of color"
-msgstr ""
+msgstr "Voile coloré"
 
 #: crates/glint-model/src/style.rs
 msgid "A block of color"
-msgstr ""
+msgstr "Bloc de couleur"
 
 #: crates/glint-model/src/style.rs
 msgid "A card of color"
-msgstr ""
+msgstr "Carte colorée"
 
 #: crates/glint-model/src/style.rs
 msgid "The scene"
-msgstr ""
+msgstr "La scène"
 
 #: crates/glint-model/src/style.rs
 msgid "As it is"
-msgstr ""
+msgstr "Tel quel"
 
 #: crates/glint-model/src/style.rs
 msgid "Capitals"
-msgstr ""
+msgstr "Majuscules"
 
 #: crates/glint-model/src/style.rs
 msgid "Small letters"
-msgstr ""
+msgstr "Minuscules"
 
 #: crates/glint-model/src/style.rs
 msgid "Scenes"
-msgstr ""
+msgstr "Scènes"
 
 #: crates/glint-model/src/style.rs
 msgid "Scenes and stickers"
-msgstr ""
+msgstr "Scènes et autocollants"
 
 #: crates/glint-model/src/style.rs
 #: crates/glint-views/src/components/settings/text.rs
 #: crates/glint-views/src/components/theme_gallery/changes.rs
 msgid "Semibold"
-msgstr ""
+msgstr "Semi-gras"
 
 #: crates/glint-model/src/style.rs
 msgid "Heavy"
-msgstr ""
+msgstr "Très gras"
 
 #: crates/glint-model/src/style.rs
 #: crates/glint-views/src/components/command_bar/groups.rs
@@ -4781,74 +4781,74 @@ msgstr ""
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "Tools"
-msgstr ""
+msgstr "Outils"
 
 #: crates/glint-model/src/style.rs
 msgid "List and grid"
-msgstr ""
+msgstr "Liste et grille"
 
 #: crates/glint-model/src/style.rs crates/glint-ui/src/workspace/chrome.rs
 #: crates/glint-views/src/components/command_bar/groups.rs
 #: crates/glint-views/src/components/command_bar/menus.rs
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Command palette"
-msgstr ""
+msgstr "Palette de commandes"
 
 #: crates/glint-model/src/style.rs
 msgid "Switches"
-msgstr ""
+msgstr "Interrupteurs"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Fit"
-msgstr ""
+msgstr "Ajuster"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Stretch"
-msgstr ""
+msgstr "Étirer"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Center"
-msgstr ""
+msgstr "Centrer"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Tile"
-msgstr ""
+msgstr "Mosaïque"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "No texture"
-msgstr ""
+msgstr "Sans texture"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Scanlines"
-msgstr ""
+msgstr "Lignes de balayage"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Linen"
-msgstr ""
+msgstr "Lin"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Paper"
-msgstr ""
+msgstr "Papier"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Cinema"
-msgstr ""
+msgstr "Cinéma"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Noir"
-msgstr ""
+msgstr "Noir"
 
 #: crates/glint-model/src/wallpaper.rs
 msgid "Hologram"
-msgstr ""
+msgstr "Hologramme"
 
 #: crates/glint-query/src/parse.rs
 msgid "“label:”: give a label, like label:important or label:red;orange"
-msgstr ""
+msgstr "« label: » : indique une étiquette, par exemple label:important ou label:red;orange"
 
 #: crates/glint-query/src/parse.rs
 msgid "“tag:”: give a tag, like tag:work or tag:red;blue"
-msgstr ""
+msgstr "« tag: » : indique une balise, par exemple tag:work ou tag:red;blue"
 
 #: crates/glint-query/src/parse.rs
 msgid ""
@@ -4857,15 +4857,15 @@ msgstr ""
 
 #: crates/glint-query/src/parse.rs
 msgid "“path:”: give part of a folder or file path, like path:Users\\me"
-msgstr ""
+msgstr "« path: » : indique une partie du chemin d’un dossier ou fichier, par exemple path:Users\\me"
 
 #: crates/glint-query/src/parse.rs
 msgid "“{term}”: has: takes label, tag, comment or mark"
-msgstr ""
+msgstr "« {term} » : has: recherche une étiquette, une balise, un commentaire ou un marqueur"
 
 #: crates/glint-query/src/parse.rs
 msgid "“{term}”: a size goes like size:>10mb or size:<=1gb"
-msgstr ""
+msgstr "« {term} » : taille au format size:>10mb ou size:<=1gb"
 
 #: crates/glint-query/src/parse.rs
 msgid ""
@@ -4874,7 +4874,7 @@ msgstr ""
 
 #: crates/glint-query/src/parse.rs
 msgid "“{term}”: pixels go like width:>1920 or height:<=1080"
-msgstr ""
+msgstr "« {term} » : dimensions en pixels, par exemple width:>1920 ou height:<=1080"
 
 #: crates/glint-query/src/parse.rs
 msgid ""
@@ -4889,39 +4889,39 @@ msgstr ""
 
 #: crates/glint-ui/src/about.rs
 msgid "Diagnostics copied"
-msgstr ""
+msgstr "Diagnostics copiés"
 
 #: crates/glint-ui/src/about.rs
 msgid "Paste them into your bug report."
-msgstr ""
+msgstr "Collez-les dans votre rapport de bug."
 
 #: crates/glint-ui/src/about.rs
 msgid "Couldn't copy diagnostics"
-msgstr ""
+msgstr "Impossible de copier les diagnostics"
 
 #: crates/glint-ui/src/about.rs crates/glint-ui/src/updater/view.rs
 msgid "Version {version} is available"
-msgstr ""
+msgstr "La version {version} est disponible"
 
 #: crates/glint-ui/src/about.rs
 msgid "Installing it restarts the app"
-msgstr ""
+msgstr "Son installation redémarre l’application"
 
 #: crates/glint-ui/src/about.rs
 msgid "Downloading {percent}%"
-msgstr ""
+msgstr "Téléchargement : {percent} %"
 
 #: crates/glint-ui/src/about.rs
 msgid "Downloading…"
-msgstr ""
+msgstr "Téléchargement…"
 
 #: crates/glint-ui/src/about.rs
 msgid "Glint updates through Scoop, then starts again"
-msgstr ""
+msgstr "Glint se met à jour via Scoop, puis redémarre"
 
 #: crates/glint-ui/src/about.rs
 msgid "Updating…"
-msgstr ""
+msgstr "Mise à jour…"
 
 #: crates/glint-ui/src/about.rs crates/glint-ui/src/updater/view.rs
 #: crates/glint-views/src/components/settings/instant.rs
@@ -4929,43 +4929,43 @@ msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 #: crates/glint-views/src/notices.rs
 msgid "Update"
-msgstr ""
+msgstr "Mettre à jour"
 
 #: crates/glint-ui/src/about.rs
 msgid "Version {version} is ready to install"
-msgstr ""
+msgstr "La version {version} est prête à être installée"
 
 #: crates/glint-ui/src/about.rs
 msgid "It installs when you quit Glint, or restart now"
-msgstr ""
+msgstr "Elle sera installée à la fermeture de Glint, ou redémarrez maintenant"
 
 #: crates/glint-ui/src/about.rs
 msgid "It didn't install last time. Restart now to try again"
-msgstr ""
+msgstr "L’installation précédente a échoué. Redémarrez maintenant pour réessayer"
 
 #: crates/glint-ui/src/about.rs
 msgid "Restart Glint to install it"
-msgstr ""
+msgstr "Redémarrez Glint pour l’installer"
 
 #: crates/glint-ui/src/about.rs crates/glint-ui/src/updater/view.rs
 msgid "Restart now"
-msgstr ""
+msgstr "Redémarrer maintenant"
 
 #: crates/glint-ui/src/about.rs
 msgid "Version {version} is coming in"
-msgstr ""
+msgstr "La version {version} arrive"
 
 #: crates/glint-ui/src/about.rs
 msgid "It installs when you quit Glint"
-msgstr ""
+msgstr "Elle sera installée à la fermeture de Glint"
 
 #: crates/glint-ui/src/about.rs
 msgid "Checking…"
-msgstr ""
+msgstr "Vérification…"
 
 #: crates/glint-ui/src/about.rs
 msgid "Installing…"
-msgstr ""
+msgstr "Installation…"
 
 #: crates/glint-ui/src/about.rs crates/glint-ui/src/updater/view.rs
 #: crates/glint-views/src/components/settings/tools.rs
@@ -4973,7 +4973,7 @@ msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/ask.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Install"
-msgstr ""
+msgstr "Installer"
 
 #: crates/glint-ui/src/about.rs
 msgid ""
@@ -4985,48 +4985,48 @@ msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Download"
-msgstr ""
+msgstr "Télécharger"
 
 #: crates/glint-ui/src/about.rs
 msgid "Download the installer from GitHub"
-msgstr ""
+msgstr "Télécharger le programme d’installation depuis GitHub"
 
 #: crates/glint-ui/src/about.rs
 msgid "You have the latest version"
-msgstr ""
+msgstr "Vous disposez de la dernière version"
 
 #: crates/glint-ui/src/about.rs
 msgid "Couldn't reach GitHub to check. Are you online?"
-msgstr ""
+msgstr "Impossible de joindre GitHub pour vérifier. Êtes-vous connecté à Internet ?"
 
 #: crates/glint-ui/src/about.rs
 msgid "Couldn't check: {reason}"
-msgstr ""
+msgstr "Vérification impossible : {reason}"
 
 #: crates/glint-ui/src/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Updates"
-msgstr ""
+msgstr "Mises à jour"
 
 #: crates/glint-ui/src/about.rs
 msgid "Check for updates"
-msgstr ""
+msgstr "Rechercher des mises à jour"
 
 #: crates/glint-ui/src/about.rs
 msgid "The Microsoft Store keeps Glint up to date"
-msgstr ""
+msgstr "Le Microsoft Store maintient Glint à jour"
 
 #: crates/glint-ui/src/about.rs
 msgid "Updates are off in a debug build"
-msgstr ""
+msgstr "Les mises à jour sont désactivées dans une version de débogage"
 
 #: crates/glint-ui/src/about.rs
 msgid "Couldn't install: {reason}"
-msgstr ""
+msgstr "Installation impossible : {reason}"
 
 #: crates/glint-ui/src/about.rs
 msgid "Scoop updates Glint when you quit it, or when it starts with Windows"
-msgstr ""
+msgstr "Scoop met Glint à jour lorsque vous le quittez ou lorsqu’il démarre avec Windows"
 
 #: crates/glint-ui/src/about.rs
 msgid ""
@@ -5042,48 +5042,48 @@ msgstr ""
 #: crates/glint-ui/src/about.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Install updates automatically"
-msgstr ""
+msgstr "Installer automatiquement les mises à jour"
 
 #: crates/glint-ui/src/about.rs
 msgid "checked just now"
-msgstr ""
+msgstr "vérifié à l’instant"
 
 #: crates/glint-ui/src/about.rs
 msgid "checked {minutes} min ago"
-msgstr ""
+msgstr "vérifié il y a {minutes} min"
 
 #: crates/glint-ui/src/about.rs
 msgid "checked {hours} h ago"
-msgstr ""
+msgstr "vérifié il y a {hours} h"
 
 #: crates/glint-ui/src/about.rs
 msgid "checked {days} d ago"
-msgstr ""
+msgstr "vérifié il y a {days} j"
 
 #: crates/glint-ui/src/about.rs
 msgid "Version {version} ·"
-msgstr ""
+msgstr "Version {version} ·"
 
 #: crates/glint-ui/src/about.rs
 msgid "Made with"
-msgstr ""
+msgstr "Créé avec"
 
 #: crates/glint-ui/src/about.rs
 msgid "by Shadi Saadi"
-msgstr ""
+msgstr "par Shadi Saadi"
 
 #: crates/glint-ui/src/about.rs
 msgid "Powered by ripgrep, fd, pdu and an NTFS index"
-msgstr ""
+msgstr "Propulsé par ripgrep, fd, pdu et un index NTFS"
 
 #: crates/glint-ui/src/about.rs
 msgid "GitHub"
-msgstr ""
+msgstr "GitHub"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-ui/src/about.rs
 msgid "Every one on a sheet: {0} anywhere"
-msgstr ""
+msgstr "Tout afficher sur une feuille : {0} partout"
 
 #: crates/glint-ui/src/about.rs
 #: crates/glint-views/src/components/plugin_beside/aside.rs
@@ -5093,32 +5093,32 @@ msgstr ""
 #: crates/glint-views/src/dialogs/versions.rs crates/glint-views/src/notices.rs
 #: crates/glint-views/src/plugins/page/sight.rs
 msgid "Show"
-msgstr ""
+msgstr "Afficher"
 
 #: crates/glint-ui/src/about.rs
 msgid "Diagnostics"
-msgstr ""
+msgstr "Diagnostics"
 
 #: crates/glint-ui/src/about.rs
 msgid "Versions, tools and instant search's state, to paste into a bug report"
-msgstr ""
+msgstr "Versions, outils et état de la recherche instantanée, à joindre à un rapport de bug"
 
 #: crates/glint-ui/src/about.rs
 msgid "Copy diagnostics"
-msgstr ""
+msgstr "Copier les diagnostics"
 
 #: crates/glint-ui/src/about.rs
 msgid "Settings reset"
-msgstr ""
+msgstr "Paramètres réinitialisés"
 
 #: crates/glint-ui/src/about.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Reset settings"
-msgstr ""
+msgstr "Réinitialiser les paramètres"
 
 #: crates/glint-ui/src/about.rs
 msgid "Puts everything in Settings back to its default"
-msgstr ""
+msgstr "Rétablit les valeurs par défaut de tous les paramètres"
 
 #: crates/glint-ui/src/about.rs
 #: crates/glint-views/src/components/settings/text.rs
@@ -5127,7 +5127,7 @@ msgstr ""
 #: crates/glint-views/src/components/style/rows.rs
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Reset"
-msgstr ""
+msgstr "Réinitialiser"
 
 #. “Labels” are the colored ones that files can carry. The last sentence is about File Explorer's right-click menu, folders and Win+E.
 #: crates/glint-ui/src/about.rs
@@ -5140,7 +5140,7 @@ msgstr ""
 #: crates/glint-ui/src/about.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "About"
-msgstr ""
+msgstr "À propos"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid ""
@@ -5150,16 +5150,16 @@ msgstr ""
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "New data folder"
-msgstr ""
+msgstr "Nouveau dossier de données"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "Current data folder"
-msgstr ""
+msgstr "Dossier de données actuel"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "Choose…"
-msgstr ""
+msgstr "Choisir…"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid ""
@@ -5180,7 +5180,7 @@ msgstr ""
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "Glint starts again with its default settings."
-msgstr ""
+msgstr "Glint redémarrera avec ses paramètres par défaut."
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid ""
@@ -5196,27 +5196,27 @@ msgstr ""
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "The data in it goes to the Recycle Bin"
-msgstr ""
+msgstr "Les données qu’il contient seront placées dans la Corbeille"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "The data in it is deleted for good"
-msgstr ""
+msgstr "Les données qu’il contient seront définitivement supprimées"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "There is data of Glint's in this folder"
-msgstr ""
+msgstr "Ce dossier contient des données de Glint"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "Use the data in this folder"
-msgstr ""
+msgstr "Utiliser les données de ce dossier"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "With the settings and everything else it has"
-msgstr ""
+msgstr "Avec ses paramètres et tout son contenu"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "Copy the data of this Glint"
-msgstr ""
+msgstr "Copier les données de cette instance de Glint"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 #: crates/glint-ui/src/startup/toasts.rs
@@ -5238,45 +5238,45 @@ msgstr ""
 #: crates/glint-views/src/notices.rs
 #: crates/glint-views/src/plugins/page/draw.rs
 msgid "Stop"
-msgstr ""
+msgstr "Arrêter"
 
 #. a button. The usual folder is the one in the person's AppData folder, where Glint keeps its data unless the person chose another one.
 #: crates/glint-ui/src/data_folder/dialog.rs crates/glint-ui/src/data_folder.rs
 msgid "Use the usual folder"
-msgstr ""
+msgstr "Utiliser le dossier habituel"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "Use it and start again"
-msgstr ""
+msgstr "L’utiliser et redémarrer"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "Copy and start again"
-msgstr ""
+msgstr "Copier et redémarrer"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 #: crates/glint-views/src/components/menus/send_to.rs
 #: crates/glint-views/src/components/settings/files.rs
 msgid "Choose a folder…"
-msgstr ""
+msgstr "Choisir un dossier…"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "{size} to copy, {free} free there"
-msgstr ""
+msgstr "{size} à copier, {free} disponibles à cet emplacement"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid "{size} to copy"
-msgstr ""
+msgstr "{size} à copier"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Copying"
-msgstr ""
+msgstr "Copie en cours"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 #: crates/glint-ui/src/data_folder/row.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Data folder"
-msgstr ""
+msgstr "Dossier de données"
 
 #: crates/glint-ui/src/data_folder/dialog.rs
 msgid ""
@@ -5293,30 +5293,30 @@ msgstr ""
 #: crates/glint-ui/src/data_folder/dialog.rs
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Change the data folder"
-msgstr ""
+msgstr "Changer le dossier de données"
 
 #: crates/glint-ui/src/data_folder/row.rs crates/glint-ui/src/data_folder.rs
 msgid "Couldn't change the data folder"
-msgstr ""
+msgstr "Impossible de changer le dossier de données"
 
 #. a button beside the folder that Glint keeps its data in: chooses another folder for it.
 #: crates/glint-ui/src/data_folder/row.rs
 #: crates/glint-views/src/components/settings/keyboard.rs
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Change…"
-msgstr ""
+msgstr "Modifier…"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Open the data folder"
-msgstr ""
+msgstr "Ouvrir le dossier de données"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Glint didn't find it when it started, so nothing is saved now"
-msgstr ""
+msgstr "Glint ne l’a pas trouvé au démarrage ; rien n’est donc enregistré pour le moment"
 
 #: crates/glint-ui/src/data_folder/row.rs crates/glint-ui/src/startup.rs
 msgid "Changes won't be saved"
-msgstr ""
+msgstr "Les modifications ne seront pas enregistrées"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid ""
@@ -5333,7 +5333,7 @@ msgstr ""
 #: crates/glint-ui/src/data_folder/row.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Keep passwords on this PC"
-msgstr ""
+msgstr "Conserver les mots de passe sur ce PC"
 
 #. a switch of a portable Glint, whose folder can be on a USB stick. The passwords are those of servers and plugins.
 #: crates/glint-ui/src/data_folder/row.rs
@@ -5344,75 +5344,75 @@ msgstr ""
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Couldn't change how long passwords are kept"
-msgstr ""
+msgstr "Impossible de modifier la durée de conservation des mots de passe"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Keep the old one"
-msgstr ""
+msgstr "Conserver l’ancien"
 
 #: crates/glint-ui/src/data_folder/row.rs crates/glint-ui/src/data_folder.rs
 msgid "Start again"
-msgstr ""
+msgstr "Redémarrer"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Glint has another data folder once it starts again"
-msgstr ""
+msgstr "Glint utilisera un autre dossier de données après son redémarrage"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Delete the old data"
-msgstr ""
+msgstr "Supprimer les anciennes données"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Open the old data folder"
-msgstr ""
+msgstr "Ouvrir l’ancien dossier de données"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Old data folder"
-msgstr ""
+msgstr "Ancien dossier de données"
 
 #: crates/glint-ui/src/data_folder/row.rs
 msgid "Glint doesn't use it any more"
-msgstr ""
+msgstr "Glint ne l’utilise plus"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "A folder for Glint's data"
-msgstr ""
+msgstr "Un dossier destiné aux données de Glint"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "Glint's data folder is the same as before"
-msgstr ""
+msgstr "Le dossier de données de Glint est inchangé"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "It is {folder} now."
-msgstr ""
+msgstr "Il s’agit maintenant de {folder}."
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "Glint has another data folder"
-msgstr ""
+msgstr "Glint utilise un autre dossier de données"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "It is {folder} now. Glint doesn't use the old one any more."
-msgstr ""
+msgstr "Il s’agit maintenant de {folder}. Glint n’utilise plus l’ancien dossier."
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "Delete the old one"
-msgstr ""
+msgstr "Supprimer l’ancien"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "The old data is in the Recycle Bin"
-msgstr ""
+msgstr "Les anciennes données se trouvent dans la Corbeille"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "The old data is deleted"
-msgstr ""
+msgstr "Les anciennes données ont été supprimées"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "Couldn't delete the old data"
-msgstr ""
+msgstr "Impossible de supprimer les anciennes données"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "Delete the old data?"
-msgstr ""
+msgstr "Supprimer les anciennes données ?"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid ""
@@ -5422,7 +5422,7 @@ msgstr ""
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "Glint can't find its data"
-msgstr ""
+msgstr "Glint ne trouve pas ses données"
 
 #: crates/glint-ui/src/data_folder.rs
 msgid ""
@@ -5433,37 +5433,37 @@ msgstr ""
 
 #: crates/glint-ui/src/data_folder.rs
 msgid "Go on without it"
-msgstr ""
+msgstr "Continuer sans elles"
 
 #: crates/glint-ui/src/marks_follow.rs
 msgid "{n} came from XYplorer"
-msgstr ""
+msgstr "{n} provient de XYplorer"
 
 #. a count of one: {n} is 1
 #: crates/glint-ui/src/marks_follow.rs
 msgid "{n} mark"
-msgstr ""
+msgstr "{n} marqueur"
 
 #. a count other than one: {n} is the number
 #: crates/glint-ui/src/marks_follow.rs
 msgid "{n} marks"
-msgstr ""
+msgstr "{n} marqueurs"
 
 #: crates/glint-ui/src/marks_follow.rs
 msgid "Couldn't follow XYplorer's marks on “{name}”"
-msgstr ""
+msgstr "Impossible de conserver les marqueurs XYplorer de « {name} »"
 
 #: crates/glint-ui/src/marks_follow.rs
 msgid "Couldn't follow XYplorer's marks on {what}"
-msgstr ""
+msgstr "Impossible de conserver les marqueurs XYplorer de {what}"
 
 #: crates/glint-ui/src/marks_follow.rs
 msgid "Couldn't keep following XYplorer"
-msgstr ""
+msgstr "Impossible de continuer à suivre les marqueurs XYplorer"
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "Can't open “{name}”"
-msgstr ""
+msgstr "Impossible d’ouvrir « {name} »"
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid ""
@@ -5473,19 +5473,19 @@ msgstr ""
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "“{name}” opens with 7-Zip"
-msgstr ""
+msgstr "« {name} » s’ouvre avec 7-Zip"
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "Install 7-Zip"
-msgstr ""
+msgstr "Installer 7-Zip"
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "“{name}” is no longer available"
-msgstr ""
+msgstr "« {name} » n’est plus disponible"
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "Windows keeps “{name}” closed"
-msgstr ""
+msgstr "Windows empêche l’ouverture de « {name} »"
 
 #: crates/glint-ui/src/startup/toasts.rs
 #: crates/glint-views/src/components/file_list/states.rs
@@ -5493,7 +5493,7 @@ msgstr ""
 #: crates/glint-views/src/components/pane_bars/mod.rs
 #: crates/glint-views/src/components/preview/cards.rs
 msgid "Get access"
-msgstr ""
+msgstr "Obtenir l’accès"
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid ""
@@ -5503,7 +5503,7 @@ msgstr ""
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "In the Recycle Bin"
-msgstr ""
+msgstr "Dans la Corbeille"
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid ""
@@ -5513,31 +5513,31 @@ msgstr ""
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "Archives are read-only"
-msgstr ""
+msgstr "Les archives sont en lecture seule"
 
 #. the items are on a phone, a camera or a player that is plugged in.
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "Copy the items to this PC first."
-msgstr ""
+msgstr "Copiez d’abord les éléments sur ce PC."
 
 #: crates/glint-ui/src/startup/toasts.rs
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Couldn't open “{name}”"
-msgstr ""
+msgstr "Impossible d’ouvrir « {name} »"
 
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "Couldn't get access to “{name}”"
-msgstr ""
+msgstr "Impossible d’accéder à « {name} »"
 
 #. a folder that was opened isn't there any more, and this is where it went. The button beside it says "Go there".
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "“{name}” is in the Recycle Bin"
-msgstr ""
+msgstr "« {name} » se trouve dans la Corbeille"
 
 #. somebody renamed the folder: "Plans" is now "Plans 2026".
 #: crates/glint-ui/src/startup/toasts.rs
 msgid "“{name}” is now “{now}”"
-msgstr ""
+msgstr "« {name} » s’appelle maintenant « {now} »"
 
 #. somebody moved the folder: "Plans" is now in "Archive".
 #: crates/glint-ui/src/startup/toasts.rs
