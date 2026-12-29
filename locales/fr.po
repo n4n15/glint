@@ -1997,11 +1997,11 @@ msgstr ""
 
 #: crates/glint-core/src/tools.rs
 msgid "No tool is called {id}"
-msgstr ""
+msgstr "Aucun outil ne porte le nom {id}"
 
 #: crates/glint-core/src/tools.rs
 msgid "{name} isn't installed. Settings → Tools installs it."
-msgstr ""
+msgstr "{name} n’est pas installé. Vous pouvez l’installer dans Paramètres → Outils."
 
 #: crates/glint-core/src/tools.rs
 msgid ""
@@ -2010,19 +2010,19 @@ msgstr ""
 
 #: crates/glint-core/src/tools.rs
 msgid "Couldn't download {name}: {error}"
-msgstr ""
+msgstr "Impossible de télécharger {name} : {error}"
 
 #: crates/glint-core/src/tools.rs
 msgid "The download of {name} broke off: {error}"
-msgstr ""
+msgstr "Le téléchargement de {name} a été interrompu : {error}"
 
 #: crates/glint-core/src/tools.rs
 msgid "{name}'s download is bigger than expected, so it wasn't downloaded"
-msgstr ""
+msgstr "Le téléchargement de {name} dépasse la taille prévue ; il n’a pas été effectué"
 
 #: crates/glint-core/src/tools.rs
 msgid "{name}'s download is bigger than expected, so it was stopped"
-msgstr ""
+msgstr "Le téléchargement de {name} dépasse la taille prévue ; il a été interrompu"
 
 #: crates/glint-core/src/tools.rs
 msgid ""
@@ -2031,34 +2031,34 @@ msgstr ""
 
 #: crates/glint-core/src/tools.rs
 msgid "The download holds no 7z archive Glint can open"
-msgstr ""
+msgstr "Le téléchargement ne contient aucune archive 7z que Glint puisse ouvrir"
 
 #: crates/glint-core/src/tools.rs
 msgid "{name} in the download is too big to unpack"
-msgstr ""
+msgstr "{name} dans le téléchargement est trop volumineux pour être décompressé"
 
 #: crates/glint-core/src/tools.rs
 msgid "Glint didn't download {name}, so it leaves it alone"
-msgstr ""
+msgstr "Glint n’a pas téléchargé {name} et n’y apporte donc aucune modification"
 
 #: crates/glint-core/src/tools.rs
 msgid "Couldn't remove {name} (is it running?): {error}"
-msgstr ""
+msgstr "Impossible de supprimer {name} (est-il en cours d’exécution ?) : {error}"
 
 #: crates/glint-core/src/tools.rs
 msgid "{before}; then {then}"
-msgstr ""
+msgstr "{before} ; puis {then}"
 
 #. what Glint uses a program for, under its name in Settings → Tools.
 #: crates/glint-core/src/tools.rs
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Searching inside files"
-msgstr ""
+msgstr "Recherche dans le contenu des fichiers"
 
 #. what Glint uses a program for, under its name in Settings → Tools.
 #: crates/glint-core/src/tools.rs
 msgid "Finding files by name where instant search doesn't"
-msgstr ""
+msgstr "Recherche de fichiers par nom lorsque la recherche instantanée n’est pas disponible"
 
 #. what Glint uses a program for, under its name in Settings → Tools.
 #: crates/glint-core/src/tools.rs
@@ -2070,7 +2070,7 @@ msgstr ""
 #. what Glint uses a program for, under its name in Settings → Tools.
 #: crates/glint-core/src/tools.rs
 msgid "A copy that plays of a video the preview can't play"
-msgstr ""
+msgstr "Une copie lisible d’une vidéo que l’aperçu ne peut pas lire"
 
 #. what Glint uses a program for, under its name in Settings → Tools.
 #: crates/glint-core/src/tools.rs
@@ -2089,52 +2089,52 @@ msgstr ""
 #. what Glint uses a program for, under its name in Settings → Tools.
 #: crates/glint-core/src/tools.rs
 msgid "EPS drawings, such as Illustrator's, in previews and thumbnails"
-msgstr ""
+msgstr "Illustrations EPS, comme celles d’Illustrator, dans les aperçus et les miniatures"
 
 #. what Glint uses a program for, under its name in Settings → Tools.
 #: crates/glint-core/src/tools.rs
 msgid "Running the code of plugins"
-msgstr ""
+msgstr "Exécution du code des modules complémentaires"
 
 #: crates/glint-core/src/verbs.rs
 msgid "Only a copy installed with the setup program or Scoop can do this."
-msgstr ""
+msgstr "Seule une version installée avec le programme d’installation ou Scoop peut effectuer cette opération."
 
 #: crates/glint-core/src/verbs.rs
 msgid "Glint can't tell where its program is."
-msgstr ""
+msgstr "Glint ne parvient pas à localiser son exécutable."
 
 #: crates/glint-core/src/versions.rs
 msgid "Previous versions are for what's on this PC's drives."
-msgstr ""
+msgstr "Les versions précédentes concernent les éléments présents sur les lecteurs de ce PC."
 
 #: crates/glint-core/src/versions.rs
 msgid "That isn't a previous version."
-msgstr ""
+msgstr "Il ne s’agit pas d’une version précédente."
 
 #: crates/glint-core/src/versions.rs
 msgid "What's there now didn't go to the Recycle Bin"
-msgstr ""
+msgstr "L’élément actuel n’a pas été placé dans la Corbeille"
 
 #: crates/glint-core/src/versions.rs
 msgid "Couldn't copy it out: {error}"
-msgstr ""
+msgstr "Impossible de l’en extraire : {error}"
 
 #: crates/glint-core/src/xray.rs
 msgid "That isn't a name an NTFS stream can have."
-msgstr ""
+msgstr "Ce nom n’est pas valide pour un flux NTFS."
 
 #: crates/glint-core/src/xray.rs
 msgid "This file has no “:{name}” stream."
-msgstr ""
+msgstr "Ce fichier ne contient aucun flux « :{name} »."
 
 #: crates/glint-core/src/xray.rs
 msgid "Couldn't remove the stream “:{name}”: {error}"
-msgstr ""
+msgstr "Impossible de supprimer le flux « :{name} » : {error}"
 
 #: crates/glint-explorer/src/explorer/actions.rs
 msgid "{name}: {error}"
-msgstr ""
+msgstr "{name} : {error}"
 
 #. the name a new folder is given on the disk, as File Explorer names it.
 #: crates/glint-explorer/src/explorer/create.rs crates/glint-kit/src/actions.rs
@@ -2144,16 +2144,16 @@ msgstr ""
 #: crates/glint-views/src/components/menus/folder.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "New folder"
-msgstr ""
+msgstr "Nouveau dossier"
 
 #. the name a new text file is given on the disk, before its ".txt", as File Explorer names it.
 #: crates/glint-explorer/src/explorer/create.rs
 msgid "New Text Document"
-msgstr ""
+msgstr "Nouveau document texte"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "Glint has no window to ask from"
-msgstr ""
+msgstr "Glint ne dispose d’aucune fenêtre pour effectuer cette demande"
 
 #. an item that Undo or Redo couldn't change, then why, as in "a.jpg: Access is denied."
 #. an item a copy or move left out, then why, in Windows' words or Glint's: "a.jpg: Access is denied".
@@ -2161,26 +2161,26 @@ msgstr ""
 #: crates/glint-explorer/src/explorer/queue.rs
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "{name}: {reason}"
-msgstr ""
+msgstr "{name} : {reason}"
 
 #. why Redo (Ctrl+Y) did nothing. The name is a file's or a folder's, or the word "Labels".
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "“{name}” was changed or replaced since the undo"
-msgstr ""
+msgstr "« {name} » a été modifié ou remplacé depuis l’annulation"
 
 #. why Redo (Ctrl+Y) did nothing. The name is a file's or a folder's.
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "“{name}” isn't in the Recycle Bin any more"
-msgstr ""
+msgstr "« {name} » ne se trouve plus dans la Corbeille"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "Glint's window has closed"
-msgstr ""
+msgstr "La fenêtre de Glint a été fermée"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Left “{name}” as it is, as its marks may have changed since the import"
-msgstr ""
+msgstr "« {name} » a été conservé tel quel, car ses marqueurs ont peut-être changé depuis l’importation"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 #: crates/glint-views/src/components/settings/labels.rs
@@ -2190,28 +2190,28 @@ msgstr ""
 
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "Glint has no window to reach the clipboard from"
-msgstr ""
+msgstr "Glint ne dispose d’aucune fenêtre pour accéder au presse-papiers"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "Glint has no window to open it from"
-msgstr ""
+msgstr "Glint ne dispose d’aucune fenêtre pour l’ouvrir"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "Windows doesn't know the folder “{path}”"
-msgstr ""
+msgstr "Windows ne reconnaît pas le dossier « {path} »"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "Glint has no window to mount from"
-msgstr ""
+msgstr "Glint ne dispose d’aucune fenêtre pour monter cet élément"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "Glint has no window to eject from"
-msgstr ""
+msgstr "Glint ne dispose d’aucune fenêtre pour éjecter cet élément"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 #: crates/glint-views/src/dialogs/action_run.rs
 msgid "Glint's search isn't ready yet"
-msgstr ""
+msgstr "La recherche de Glint n’est pas encore prête"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 #: crates/glint-explorer/src/platform/dragdrop.rs
@@ -2220,82 +2220,82 @@ msgstr ""
 #: crates/glint-views/src/components/time_machine/source.rs
 #: crates/glint-views/src/dialogs/action_run.rs
 msgid "Glint's window isn't open"
-msgstr ""
+msgstr "La fenêtre de Glint n’est pas ouverte"
 
 #: crates/glint-explorer/src/explorer/errors.rs
 msgid "Glint's folder sizes aren't ready yet"
-msgstr ""
+msgstr "Le calcul de la taille des dossiers par Glint n’est pas encore prêt"
 
 #: crates/glint-explorer/src/explorer/in_comments.rs
 msgid "tags: {list}"
-msgstr ""
+msgstr "balises : {list}"
 
 #: crates/glint-explorer/src/explorer/into_folder.rs
 #: crates/glint-views/src/components/menus/folder.rs
 msgid "Not while a search's results are shown"
-msgstr ""
+msgstr "Impossible tant que les résultats d’une recherche sont affichés"
 
 #: crates/glint-explorer/src/explorer/into_folder.rs
 #: crates/glint-views/src/components/file_list/calm.rs
 msgid "This folder is empty"
-msgstr ""
+msgstr "Ce dossier est vide"
 
 #: crates/glint-explorer/src/explorer/ops.rs
 msgid "The marks of “{name}” didn't come along: {why}"
-msgstr ""
+msgstr "Les marqueurs de « {name} » n’ont pas été conservés : {why}"
 
 #. a count of one: {n} is 1
 #: crates/glint-explorer/src/explorer/ops.rs
 msgid "The marks of {n} item didn't come along: {why}"
-msgstr ""
+msgstr "Les marqueurs de {n} élément n’ont pas été conservés : {why}"
 
 #. a count other than one: {n} is the number
 #: crates/glint-explorer/src/explorer/ops.rs
 msgid "The marks of {n} items didn't come along: {why}"
-msgstr ""
+msgstr "Les marqueurs de {n} éléments n’ont pas été conservés : {why}"
 
 #. a count of one: {n} is 1
 #: crates/glint-explorer/src/explorer/ops.rs
 msgid "The marks of {n} item didn't come along. The first is “{name}”: {why}"
-msgstr ""
+msgstr "Les marqueurs de {n} élément n’ont pas été conservés. Le premier est « {name} » : {why}"
 
 #. a count other than one: {n} is the number
 #: crates/glint-explorer/src/explorer/ops.rs
 msgid "The marks of {n} items didn't come along. The first is “{name}”: {why}"
-msgstr ""
+msgstr "Les marqueurs de {n} éléments n’ont pas été conservés. Le premier est « {name} » : {why}"
 
 #: crates/glint-explorer/src/explorer/types.rs
 #: crates/glint-views/src/components/miniature/world.rs
 msgid "Local Disk"
-msgstr ""
+msgstr "Disque local"
 
 #: crates/glint-explorer/src/explorer/types.rs
 msgid "USB Drive"
-msgstr ""
+msgstr "Lecteur USB"
 
 #: crates/glint-explorer/src/explorer/types.rs
 msgid "Network Drive"
-msgstr ""
+msgstr "Lecteur réseau"
 
 #: crates/glint-explorer/src/explorer/types.rs
 msgid "DVD Drive"
-msgstr ""
+msgstr "Lecteur DVD"
 
 #: crates/glint-explorer/src/explorer/types.rs
 msgid "RAM Disk"
-msgstr ""
+msgstr "Disque RAM"
 
 #: crates/glint-explorer/src/explorer/types.rs
 #: crates/glint-model/src/sidebar.rs
 #: crates/glint-views/src/components/this_pc/tiles.rs
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #: crates/glint-explorer/src/explorer/types.rs
 #: crates/glint-views/src/components/miniature/world.rs
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Drive"
-msgstr ""
+msgstr "Lecteur"
 
 #: crates/glint-explorer/src/explorer/types.rs
 #: crates/glint-explorer/src/platform/window_state.rs
@@ -2309,7 +2309,7 @@ msgstr ""
 #: crates/glint-views/src/components/tab_strip/mod.rs
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "This PC"
-msgstr ""
+msgstr "Ce PC"
 
 #: crates/glint-explorer/src/explorer/types.rs
 #: crates/glint-explorer/src/platform/window_state.rs
@@ -2326,7 +2326,7 @@ msgstr ""
 #: crates/glint-views/src/dialogs/history/model.rs
 #: crates/glint-views/src/dialogs/history/where_it_went.rs
 msgid "Recycle Bin"
-msgstr ""
+msgstr "Corbeille"
 
 #: crates/glint-explorer/src/explorer/types.rs
 #: crates/glint-model/src/columns.rs
@@ -2338,7 +2338,7 @@ msgstr ""
 #: crates/glint-views/src/components/sidebar/hidden.rs
 #: crates/glint-views/src/components/sidebar/rows.rs
 msgid "Recent"
-msgstr ""
+msgstr "Récents"
 
 #: crates/glint-explorer/src/explorer/types.rs
 #: crates/glint-model/src/columns.rs
@@ -2350,7 +2350,7 @@ msgstr ""
 #: crates/glint-views/src/components/sidebar/hidden.rs
 #: crates/glint-views/src/components/sidebar/rows.rs
 msgid "Gallery"
-msgstr ""
+msgstr "Galerie"
 
 #: crates/glint-explorer/src/explorer/undo.rs crates/glint-model/src/sidebar.rs
 #: crates/glint-views/src/components/settings/labels.rs
@@ -2857,7 +2857,7 @@ msgstr "Onglet précédent"
 
 #: crates/glint-kit/src/actions.rs
 msgid "Go to a tab"
-msgstr ""
+msgstr "Accéder à un onglet"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "Open in a new tab"
@@ -2869,7 +2869,7 @@ msgstr "Deux volets"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "Compare two selected files (or one in each pane)"
-msgstr ""
+msgstr "Comparer deux fichiers sélectionnés (ou un fichier dans chaque volet)"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "Compare the panes"
@@ -2885,32 +2885,32 @@ msgstr "Permuter les volets"
 
 #: crates/glint-kit/src/actions.rs
 msgid "The pane on that side"
-msgstr ""
+msgstr "Le volet de ce côté"
 
 #: crates/glint-kit/src/actions.rs
 msgid "Move the pane to that side"
-msgstr ""
+msgstr "Déplacer le volet de ce côté"
 
 #: crates/glint-kit/src/actions.rs
 msgid "Give the pane the whole room (again: put it back)"
-msgstr ""
+msgstr "Agrandir le volet (ou rétablir sa taille)"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Arrange the panes another way"
-msgstr ""
+msgstr "Réorganiser les volets"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "Match case, inside files"
-msgstr ""
+msgstr "Respecter la casse dans le contenu des fichiers"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "Whole words, inside files"
-msgstr ""
+msgstr "Mots entiers dans le contenu des fichiers"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "Regular expression, inside files"
-msgstr ""
+msgstr "Expression régulière dans le contenu des fichiers"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-model/src/sidebar.rs crates/glint-ui/src/workspace/chrome.rs
@@ -2925,65 +2925,65 @@ msgstr "Paramètres"
 
 #: crates/glint-kit/src/actions.rs
 msgid "This sheet"
-msgstr ""
+msgstr "Cette feuille"
 
 #: crates/glint-kit/src/actions.rs
 msgid "Leave a box or a view in it, then close it"
-msgstr ""
+msgstr "Quitter une boîte de dialogue ou une vue, puis la fermer"
 
 #: crates/glint-kit/src/actions.rs
 msgid "Open it"
-msgstr ""
+msgstr "L’ouvrir"
 
 #: crates/glint-kit/src/actions.rs
 msgid "The item before or after it"
-msgstr ""
+msgstr "Élément précédent ou suivant"
 
 #: crates/glint-kit/src/actions.rs
 msgid "The first or the last item"
-msgstr ""
+msgstr "Premier ou dernier élément"
 
 #: crates/glint-kit/src/actions.rs
 msgid "Scroll it up"
-msgstr ""
+msgstr "Faire défiler vers le haut"
 
 #: crates/glint-kit/src/actions.rs
 msgid "Scroll it down"
-msgstr ""
+msgstr "Faire défiler vers le bas"
 
 #: crates/glint-kit/src/actions.rs
 msgid "Go back or on in a video or a song"
-msgstr ""
+msgstr "Reculer ou avancer dans une vidéo ou une piste audio"
 
 #: crates/glint-kit/src/actions.rs
 msgid "The menu of what's previewed"
-msgstr ""
+msgstr "Menu de l’élément affiché en aperçu"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/preview/pdf/draw.rs
 msgid "Find in what's previewed"
-msgstr ""
+msgstr "Rechercher dans l’élément affiché en aperçu"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "Go to a line, a page or an offset"
-msgstr ""
+msgstr "Aller à une ligne, une page ou une position"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "The previous change"
-msgstr ""
+msgstr "Modification précédente"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "The next change"
-msgstr ""
+msgstr "Modification suivante"
 
 #: crates/glint-kit/src/actions.rs crates/glint-kit/src/shortcuts/commands.rs
 msgid "Find text in both"
-msgstr ""
+msgstr "Rechercher du texte dans les deux éléments"
 
 #. a name, or the words of a search, by itself between your language's quotation marks.
 #: crates/glint-kit/src/i18n.rs
 msgid "“{name}”"
-msgstr ""
+msgstr "« {name} »"
 
 #: crates/glint-kit/src/kit.rs
 #: crates/glint-views/src/components/pane_bars/mod.rs
@@ -2997,17 +2997,17 @@ msgstr "Fermer"
 
 #: crates/glint-kit/src/kit.rs
 msgid "{free} free of {total}"
-msgstr ""
+msgstr "{free} libres sur {total}"
 
 #. an accessible name made of a label and its value, as "Size: 2 KB" or "SHA-256: 3a7f…".
 #: crates/glint-kit/src/kit.rs
 msgid "{label}: {value}"
-msgstr ""
+msgstr "{label} : {value}"
 
 #. the title of a list of commands, such as Back and Up one folder.
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "Going to folders"
-msgstr ""
+msgstr "Navigation dans les dossiers"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-model/src/plugins/check.rs crates/glint-model/src/style/make.rs
@@ -3068,16 +3068,16 @@ msgstr "Comparer deux fichiers"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "Go to tab {n}"
-msgstr ""
+msgstr "Accéder à l’onglet {n}"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "Label {n}"
-msgstr ""
+msgstr "Étiquette {n}"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Up one folder"
-msgstr ""
+msgstr "Remonter d’un dossier"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/command_bar/menus.rs
@@ -3108,7 +3108,7 @@ msgstr "Supprimer"
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Go to the newest item"
-msgstr ""
+msgstr "Accéder à l’élément le plus récent"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
@@ -3119,19 +3119,19 @@ msgstr ""
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Basket: open or close its drawer"
-msgstr ""
+msgstr "Panier : ouvrir ou fermer son volet"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/menus/folder.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Time Machine scrubber"
-msgstr ""
+msgstr "Curseur de navigation Time Machine"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/command_bar/menus.rs
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Moved and deleted: where did a file go?"
-msgstr ""
+msgstr "Éléments déplacés et supprimés : où est passé un fichier ?"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
@@ -3146,7 +3146,7 @@ msgstr "Afficher sous forme de grille avec des miniatures"
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Show as photos, each picture and video in its own shape"
-msgstr ""
+msgstr "Afficher en mode photos, chaque image et vidéo conservant ses proportions"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
@@ -3156,26 +3156,26 @@ msgstr "Afficher en colonnes"
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Choose the list's columns…"
-msgstr ""
+msgstr "Choisir les colonnes de la liste…"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Zoom in: larger tiles"
-msgstr ""
+msgstr "Agrandir : vignettes plus grandes"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Zoom out: smaller tiles"
-msgstr ""
+msgstr "Réduire : vignettes plus petites"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "Move the preview to the sidebar, or back"
-msgstr ""
+msgstr "Déplacer l’aperçu dans la barre latérale ou le ramener"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Flat view: every file in this folder and its subfolders as one list"
-msgstr ""
+msgstr "Vue à plat : tous les fichiers de ce dossier et de ses sous-dossiers dans une seule liste"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
@@ -3190,67 +3190,67 @@ msgstr ""
 #: crates/glint-views/src/components/disk_usage/view.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Disk usage"
-msgstr ""
+msgstr "Utilisation du disque"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/tab_strip/mod.rs
 msgid "Close tab"
-msgstr ""
+msgstr "Fermer l’onglet"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/tab_strip/mod.rs
 msgid "Reopen closed tab"
-msgstr ""
+msgstr "Rouvrir l’onglet fermé"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Switch to the other pane"
-msgstr ""
+msgstr "Basculer vers l’autre volet"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "The pane to the left"
-msgstr ""
+msgstr "Volet de gauche"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "The pane to the right"
-msgstr ""
+msgstr "Volet de droite"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "The pane above"
-msgstr ""
+msgstr "Volet du dessus"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "The pane below"
-msgstr ""
+msgstr "Volet du dessous"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/tab_strip/mod.rs
 msgid "Swap panes"
-msgstr ""
+msgstr "Permuter les volets"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "Move the pane to the left"
-msgstr ""
+msgstr "Déplacer le volet vers la gauche"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "Move the pane to the right"
-msgstr ""
+msgstr "Déplacer le volet vers la droite"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "Move the pane up"
-msgstr ""
+msgstr "Déplacer le volet vers le haut"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 msgid "Move the pane down"
-msgstr ""
+msgstr "Déplacer le volet vers le bas"
 
 #: crates/glint-kit/src/shortcuts/commands.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Zoom this pane, or put it back"
-msgstr ""
+msgstr "Agrandir ce volet ou rétablir sa taille"
 
 #: crates/glint-kit/src/shortcuts/commands.rs crates/glint-ui/src/about.rs
 #: crates/glint-ui/src/workspace/chrome.rs
@@ -3310,7 +3310,7 @@ msgstr "Modifier la barre latérale"
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Add File Explorer's pins"
-msgstr ""
+msgstr "Ajouter les éléments épinglés de l’Explorateur de fichiers"
 
 #: crates/glint-model/src/columns.rs crates/glint-model/src/groups.rs
 #: crates/glint-views/src/components/file_grid/header.rs
@@ -3493,27 +3493,27 @@ msgstr "Autres fichiers"
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "% image"
-msgstr ""
+msgstr "Image %%"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "Illustrator drawing"
-msgstr ""
+msgstr "Illustration Illustrator"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "% video"
-msgstr ""
+msgstr "Vidéo %%"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "% audio"
-msgstr ""
+msgstr "Audio %%"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "% archive"
-msgstr ""
+msgstr "Archive %%"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
@@ -3533,7 +3533,7 @@ msgstr "Feuille de calcul"
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "% file"
-msgstr ""
+msgstr "Fichier %%"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
@@ -3553,7 +3553,7 @@ msgstr "Fichier JSON"
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "% source file"
-msgstr ""
+msgstr "Fichier source %%"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
@@ -3563,12 +3563,12 @@ msgstr "Application"
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "% system file"
-msgstr ""
+msgstr "Fichier système %%"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "% font"
-msgstr ""
+msgstr "Police %%"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
@@ -3579,7 +3579,7 @@ msgstr "Image disque"
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
 msgid "Terminal recording"
-msgstr ""
+msgstr "Enregistrement de terminal"
 
 #. the Type column's words; % is the file's extension in capitals ("% image" reads "PNG image").
 #: crates/glint-model/src/file_types.rs
@@ -3718,23 +3718,23 @@ msgstr "Vide"
 
 #: crates/glint-model/src/groups.rs
 msgid "Tiny (under 16 KB)"
-msgstr ""
+msgstr "Minuscule (moins de 16 Ko)"
 
 #: crates/glint-model/src/groups.rs
 msgid "Small (16 KB to 1 MB)"
-msgstr ""
+msgstr "Petit (de 16 Ko à 1 Mo)"
 
 #: crates/glint-model/src/groups.rs
 msgid "Medium (1 to 128 MB)"
-msgstr ""
+msgstr "Moyen (de 1 à 128 Mo)"
 
 #: crates/glint-model/src/groups.rs
 msgid "Large (128 MB to 1 GB)"
-msgstr ""
+msgstr "Grand (de 128 Mo à 1 Go)"
 
 #: crates/glint-model/src/groups.rs
 msgid "Huge (over 1 GB)"
-msgstr ""
+msgstr "Très volumineux (plus de 1 Go)"
 
 #: crates/glint-model/src/i18n.rs
 msgid "{line}, {part}"
