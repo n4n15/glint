@@ -16488,39 +16488,39 @@ msgstr "Annuler la suppression de {n} items"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the rename to “{name}”"
-msgstr ""
+msgstr "Annuler le renommage en « {name} »"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the paste of “{name}”"
-msgstr ""
+msgstr "Annuler le collage de « {name} »"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the new folder “{name}”"
-msgstr ""
+msgstr "Annuler la création du dossier « {name} »"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the new file “{name}”"
-msgstr ""
+msgstr "Annuler la création du fichier « {name} »"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the link “{name}”"
-msgstr ""
+msgstr "Annuler la création du lien « {name} »"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the extraction of “{name}”"
-msgstr ""
+msgstr "Annuler l’extraction de « {name} »"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the compression into “{name}”"
-msgstr ""
+msgstr "Annuler la compression dans « {name} »"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the conversion of {n} file to UTF-8"
-msgstr ""
+msgstr "Annuler la conversion de {n} fichier en UTF-8"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the conversion of {n} files to UTF-8"
-msgstr ""
+msgstr "Annuler la conversion de {n} fichiers en UTF-8"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the rename of {n} item"
@@ -16572,101 +16572,101 @@ msgstr "Annuler de l’importation de {n} items"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the import of labels"
-msgstr ""
+msgstr "Annuler l’importation des étiquettes"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo what “{name}” did with {n} item"
-msgstr ""
+msgstr "Annuler l’action de « {name} » sur {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo what “{name}” did with {n} items"
-msgstr ""
+msgstr "Annuler l’action de « {name} » sur {n} éléments"
 #. {what} is a count of files and folders, as in "3 items".
 #: crates/glint-views/src/notices/undo.rs
 msgid "Moved {what}"
-msgstr ""
+msgstr "{what} déplacé"
 #: crates/glint-views/src/notices/undo.rs crates/glint-views/src/notices.rs
 msgid "Synced {what}"
-msgstr ""
+msgstr "{what} synchronisé"
 #: crates/glint-views/src/notices/undo.rs crates/glint-views/src/notices.rs
 msgid "Restored {what}"
-msgstr ""
+msgstr "{what} restauré"
 #: crates/glint-views/src/notices/undo.rs crates/glint-views/src/notices.rs
 msgid "Moved {what} to the Recycle Bin"
-msgstr ""
+msgstr "{what} déplacé vers la Corbeille"
 #: crates/glint-views/src/notices/undo.rs crates/glint-views/src/notices.rs
 msgid "Renamed to “{name}”"
-msgstr ""
+msgstr "Renommé en « {name} »"
 #. {name} is the name of a new file or folder.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Created “{name}”"
-msgstr ""
+msgstr "« {name} » créé"
 #. {name} is the name of an archive, as in "photos.zip".
 #: crates/glint-views/src/notices/undo.rs
 msgid "Extracted “{name}”"
-msgstr ""
+msgstr "« {name} » extrait"
 #. {what} is a count of files and folders, as in "3 items".
 #: crates/glint-views/src/notices/undo.rs
 msgid "Renamed {what}"
-msgstr ""
+msgstr "{what} renommé"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Changed the label of {n} item"
-msgstr ""
+msgstr "Étiquette modifiée pour {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Changed the label of {n} items"
-msgstr ""
+msgstr "Étiquettes modifiées pour {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Changed the tags of {n} item"
-msgstr ""
+msgstr "Marques modifiées pour {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Changed the tags of {n} items"
-msgstr ""
+msgstr "Marques modifiées pour {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Changed the comment of {n} item"
-msgstr ""
+msgstr "Commentaire modifié pour {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Changed the comment of {n} items"
-msgstr ""
+msgstr "Commentaires modifiés pour {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Changed the marks of {n} item"
-msgstr ""
+msgstr "Marques modifiées pour {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Changed the marks of {n} items"
-msgstr ""
+msgstr "Marques modifiées pour {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "What “{name}” did with {n} item"
-msgstr ""
+msgstr "Action de « {name} » sur {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "What “{name}” did with {n} items"
-msgstr ""
+msgstr "Action de « {name} » sur {n} éléments"
 #: crates/glint-views/src/notices.rs
 msgid "Shared by {server}"
-msgstr ""
+msgstr "Partagé par {server}"
 #. {device} is a phone, a camera or a player that is plugged in. Its storages are the memory in it and its cards.
 #: crates/glint-views/src/notices.rs
 msgid "Storages of {device}"
-msgstr ""
+msgstr "Stockages de {device}"
 #. {device} is a phone, a camera or a player that is plugged in.
 #: crates/glint-views/src/notices.rs
 msgid "Only what is inside the storages of {device} can be changed"
-msgstr ""
+msgstr "Seuls les éléments contenus dans les stockages de {device} peuvent être modifiés"
 #. {device} is a phone, a camera or a player that is plugged in.
 #: crates/glint-views/src/notices.rs
 msgid "Not possible on {device}"
-msgstr ""
+msgstr "Impossible sur {device}"
 #: crates/glint-views/src/notices.rs
 msgid "Archives are read-only: open a folder in the other pane to copy into"
-msgstr ""
+msgstr "Les archives sont en lecture seule : ouvrez un dossier dans l’autre volet pour y copier des éléments"
 #: crates/glint-views/src/notices.rs
 msgid ""
 "Windows keeps the other pane's folder closed: open another one there to copy "
@@ -16674,166 +16674,166 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/notices.rs
 msgid "Open a folder in the other pane first"
-msgstr ""
+msgstr "Ouvrez d’abord un dossier dans l’autre volet"
 #. after "Copy to “{folder}” in the other pane", for an item that is in that folder already.
 #: crates/glint-views/src/notices.rs
 msgid "Already in the other pane's folder: open another one there first"
-msgstr ""
+msgstr "Déjà dans le dossier de l’autre volet : ouvrez-en d’abord un autre"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices.rs
 msgid "Made {n} copy in the selected folders"
-msgstr ""
+msgstr "{n} copie créée dans les dossiers sélectionnés"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices.rs
 msgid "Made {n} copies in the selected folders"
-msgstr ""
+msgstr "{n} copies créées dans les dossiers sélectionnés"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/notices.rs
 msgid "Copy or cut some first ({0}, {1})."
-msgstr ""
+msgstr "Commencez par copier ou couper des éléments ({0}, {1})."
 #: crates/glint-views/src/notices.rs
 msgid "There are no files on the clipboard"
-msgstr ""
+msgstr "Aucun fichier dans le presse-papiers"
 #. the title of a notice, once Redo (Ctrl+Y) has done again what Undo had taken back. The line under it says what that was, as in "Moved 3 items".
 #: crates/glint-views/src/notices.rs
 msgid "Done again"
-msgstr ""
+msgstr "Action rétablie"
 #. the title of an error, when Redo (Ctrl+Y) can't do again what Undo had taken back.
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't redo"
-msgstr ""
+msgstr "Impossible de rétablir l’action"
 #. Redo (Ctrl+Y) was pressed, and Undo has taken nothing back that it could do again.
 #: crates/glint-views/src/notices.rs
 msgid "Nothing to redo"
-msgstr ""
+msgstr "Aucune action à rétablir"
 #: crates/glint-views/src/notices.rs
 msgid "Cut {what}"
-msgstr ""
+msgstr "{what} coupé"
 #: crates/glint-views/src/notices.rs
 msgid "Emptied the Recycle Bin"
-msgstr ""
+msgstr "Corbeille vidée"
 #: crates/glint-views/src/notices.rs
 msgid "Copy files, a picture or text first, here or in another app."
-msgstr ""
+msgstr "Copiez d’abord des fichiers, une image ou du texte, ici ou dans une autre application."
 #: crates/glint-views/src/notices.rs
 msgid "Nothing to paste"
-msgstr ""
+msgstr "Rien à coller"
 #: crates/glint-views/src/notices.rs
 msgid "Pasted “{made}” into “{dest}”"
-msgstr ""
+msgstr "« {made} » collé dans « {dest} »"
 #: crates/glint-views/src/notices.rs
 msgid "Linked {what} into “{dest}”"
-msgstr ""
+msgstr "Lien créé pour {what} dans « {dest} »"
 #: crates/glint-views/src/notices.rs
 msgid "Nothing new to add to the basket"
-msgstr ""
+msgstr "Aucun nouvel élément à ajouter au panier"
 #: crates/glint-views/src/notices.rs
 msgid "Added {what} to the basket ({total} in it)"
-msgstr ""
+msgstr "{what} ajouté au panier ({total} au total)"
 #: crates/glint-views/src/notices.rs
 msgid "It shows here once it's made."
-msgstr ""
+msgstr "Il apparaîtra ici une fois créé."
 #: crates/glint-views/src/notices.rs
 msgid "Your {kind} app is making it"
-msgstr ""
+msgstr "Votre application {kind} est en train de le créer"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices.rs
 msgid "The marks of {n} item didn't come along"
-msgstr ""
+msgstr "Les marques de {n} élément n’ont pas été conservées"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices.rs
 msgid "The marks of {n} items didn't come along"
-msgstr ""
+msgstr "Les marques de {n} éléments n’ont pas été conservées"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices.rs
 msgid "{n} item didn't move"
-msgstr ""
+msgstr "{n} élément n’a pas été déplacé"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices.rs
 msgid "{n} items didn't move"
-msgstr ""
+msgstr "{n} éléments n’ont pas été déplacés"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices.rs
 msgid "{n} item didn't copy"
-msgstr ""
+msgstr "{n} élément n’a pas été copié"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices.rs
 msgid "{n} items didn't copy"
-msgstr ""
+msgstr "{n} éléments n’ont pas été copiés"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't copy {what}"
-msgstr ""
+msgstr "Impossible de copier {what}"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't move {what}"
-msgstr ""
+msgstr "Impossible de déplacer {what}"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't delete"
-msgstr ""
+msgstr "Impossible de supprimer"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't delete {what}"
-msgstr ""
+msgstr "Impossible de supprimer {what}"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't rename “{name}”"
-msgstr ""
+msgstr "Impossible de renommer « {name} »"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't create a folder"
-msgstr ""
+msgstr "Impossible de créer un dossier"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't create a file"
-msgstr ""
+msgstr "Impossible de créer un fichier"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't make a new {kind}"
-msgstr ""
+msgstr "Impossible de créer un nouvel élément de type {kind}"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't empty the Recycle Bin"
-msgstr ""
+msgstr "Impossible de vider la Corbeille"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't queue the move"
-msgstr ""
+msgstr "Impossible d’ajouter le déplacement à la file d’attente"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't queue the copy"
-msgstr ""
+msgstr "Impossible d’ajouter la copie à la file d’attente"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't use the clipboard"
-msgstr ""
+msgstr "Impossible d’utiliser le presse-papiers"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't read the clipboard"
-msgstr ""
+msgstr "Impossible de lire le presse-papiers"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't paste"
-msgstr ""
+msgstr "Impossible de coller"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't paste as a link"
-msgstr ""
+msgstr "Impossible de coller sous forme de lien"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't link {what}"
-msgstr ""
+msgstr "Impossible de créer un lien vers {what}"
 #: crates/glint-views/src/notices.rs
 msgid "Copying {what}…"
-msgstr ""
+msgstr "Copie de {what}…"
 #: crates/glint-views/src/notices.rs
 msgid "Moving {what}…"
-msgstr ""
+msgstr "Déplacement de {what}…"
 #: crates/glint-views/src/notices.rs
 msgid "Deleting {what}…"
-msgstr ""
+msgstr "Suppression de {what}…"
 #: crates/glint-views/src/notices.rs
 msgid "Restoring {what}…"
-msgstr ""
+msgstr "Restauration de {what}…"
 #. shown when Undo (Ctrl+Z) was pressed again and waits for the one before it to end.
 #: crates/glint-views/src/notices.rs
 msgid "Undoing…"
-msgstr ""
+msgstr "Annulation…"
 #. shown while Redo (Ctrl+Y) does again what Undo had taken back, when that takes a while.
 #: crates/glint-views/src/notices.rs
 msgid "Redoing…"
-msgstr ""
+msgstr "Rétablissement…"
 #: crates/glint-views/src/notices.rs
 msgid "Delete “{name}” for good? It can't be restored afterwards."
-msgstr ""
+msgstr "Supprimer définitivement « {name} » ? Cette opération est irréversible."
 #: crates/glint-views/src/notices.rs
 msgid "Delete {what} for good? They can't be restored afterwards."
-msgstr ""
+msgstr "Supprimer définitivement {what} ? Cette opération est irréversible."
 #: crates/glint-views/src/notices.rs
 msgid ""
 "“{name}” is there already. If you replace it, the one there goes to the "
@@ -16846,20 +16846,20 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/notices.rs
 msgid "Skip them"
-msgstr ""
+msgstr "Les ignorer"
 #: crates/glint-views/src/notices.rs
 msgid "Replace them"
-msgstr ""
+msgstr "Les remplacer"
 #: crates/glint-views/src/notices.rs
 msgid "What you type already narrows what's shown in it."
-msgstr ""
+msgstr "Votre saisie filtre déjà les éléments affichés."
 #: crates/glint-views/src/notices.rs
 msgid "Nothing to search below the Recycle Bin"
-msgstr ""
+msgstr "Aucun élément à rechercher sous la Corbeille"
 #. the device is a phone, a camera or a player that is plugged in.
 #: crates/glint-views/src/notices.rs
 msgid "Folders on {device} can't be searched"
-msgstr ""
+msgstr "Les dossiers sur {device} ne peuvent pas être recherchés"
 #: crates/glint-views/src/notices.rs
 msgid ""
 "It reads each drive's file table once and keeps up with every change. "
@@ -16867,10 +16867,10 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/notices.rs
 msgid "Instant search finds names in milliseconds"
-msgstr ""
+msgstr "La recherche instantanée trouve les noms en quelques millisecondes"
 #: crates/glint-views/src/notices.rs
 msgid "Updating instant search…"
-msgstr ""
+msgstr "Mise à jour de la recherche instantanée…"
 #: crates/glint-views/src/notices.rs
 msgid ""
 "Its service is still version {version}. Updating it asks for administrator "
@@ -16878,155 +16878,155 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/notices.rs
 msgid "Instant search has an update"
-msgstr ""
+msgstr "Une mise à jour de la recherche instantanée est disponible"
 #: crates/glint-views/src/notices.rs
 msgid "Compressing “{name}”"
-msgstr ""
+msgstr "Compression de « {name} »"
 #: crates/glint-views/src/notices.rs
 msgid "Compressing {what}"
-msgstr ""
+msgstr "Compression de {what}"
 #: crates/glint-views/src/notices.rs
 msgid "Adding “{name}” to “{archive}”"
-msgstr ""
+msgstr "Ajout de « {name} » à « {archive} »"
 #: crates/glint-views/src/notices.rs
 msgid "Adding {what} to “{archive}”"
-msgstr ""
+msgstr "Ajout de {what} à « {archive} »"
 #: crates/glint-views/src/notices.rs
 msgid "Extracting “{name}”"
-msgstr ""
+msgstr "Extraction de « {name} »"
 #: crates/glint-views/src/notices.rs
 msgid "Extracting {what}"
-msgstr ""
+msgstr "Extraction de {what}"
 #: crates/glint-views/src/notices.rs
 msgid "Extracting “{name}” from the archive"
-msgstr ""
+msgstr "Extraction de « {name} » depuis l’archive"
 #: crates/glint-views/src/notices.rs
 msgid "Extracting {what} from the archive"
-msgstr ""
+msgstr "Extraction de {what} depuis l’archive"
 #. files that were copied in Outlook or in a Remote Desktop window, before they are pasted.
 #: crates/glint-views/src/notices.rs
 msgid "Getting the copied files"
-msgstr ""
+msgstr "Récupération des fichiers copiés"
 #. a picture that was dragged out of a web page, or a mail's attachments, before they are copied.
 #: crates/glint-views/src/notices.rs
 msgid "Getting the dropped files"
-msgstr ""
+msgstr "Récupération des fichiers déposés"
 #: crates/glint-views/src/notices.rs
 msgid "Mounting “{name}”"
-msgstr ""
+msgstr "Montage de « {name} »"
 #: crates/glint-views/src/notices.rs
 msgid "Copying out “{name}”"
-msgstr ""
+msgstr "Copie de « {name} » vers un autre emplacement"
 #: crates/glint-views/src/notices.rs
 msgid "Copying out {what}"
-msgstr ""
+msgstr "Copie de {what} vers un autre emplacement"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't compress “{name}”"
-msgstr ""
+msgstr "Impossible de compresser « {name} »"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't compress {what}"
-msgstr ""
+msgstr "Impossible de compresser {what}"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't add “{name}” to “{archive}”"
-msgstr ""
+msgstr "Impossible d’ajouter « {name} » à « {archive} »"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't add {what} to “{archive}”"
-msgstr ""
+msgstr "Impossible d’ajouter {what} à « {archive} »"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't extract “{name}”"
-msgstr ""
+msgstr "Impossible d’extraire « {name} »"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't extract {what}"
-msgstr ""
+msgstr "Impossible d’extraire {what}"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't copy out “{name}”"
-msgstr ""
+msgstr "Impossible de copier « {name} » vers un autre emplacement"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't copy out {what}"
-msgstr ""
+msgstr "Impossible de copier {what} vers un autre emplacement"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't copy the dropped files"
-msgstr ""
+msgstr "Impossible de copier les fichiers déposés"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't mount “{name}”"
-msgstr ""
+msgstr "Impossible de monter « {name} »"
 #: crates/glint-views/src/notices.rs
 msgid "Compressed “{name}” into “{zip}”"
-msgstr ""
+msgstr "« {name} » compressé dans « {zip} »"
 #: crates/glint-views/src/notices.rs
 msgid "Compressed {what} into “{zip}”"
-msgstr ""
+msgstr "{what} compressé dans « {zip} »"
 #: crates/glint-views/src/notices.rs
 msgid "Added “{name}” to “{archive}”"
-msgstr ""
+msgstr "« {name} » ajouté à « {archive} »"
 #: crates/glint-views/src/notices.rs
 msgid "Added {what} to “{archive}”"
-msgstr ""
+msgstr "{what} ajouté à « {archive} »"
 #: crates/glint-views/src/notices.rs
 msgid "{doing}… {percent}%"
-msgstr ""
+msgstr "{doing}… {percent} %"
 #: crates/glint-views/src/notices.rs
 msgid "{doing}…"
-msgstr ""
+msgstr "{doing}…"
 #: crates/glint-views/src/notices.rs
 msgid "They took a moment to extract: drag them again."
-msgstr ""
+msgstr "L’extraction a pris un peu de temps : faites-les glisser de nouveau."
 #: crates/glint-views/src/notices.rs
 msgid "Ready to drag"
-msgstr ""
+msgstr "Prêt à être déplacé"
 #: crates/glint-views/src/notices.rs
 msgid "Mounted “{name}” as {drive}"
-msgstr ""
+msgstr "« {name} » monté en tant que {drive}"
 #: crates/glint-views/src/notices.rs
 msgid "Mounted “{name}”"
-msgstr ""
+msgstr "« {name} » monté"
 #: crates/glint-views/src/notices.rs
 msgid "{files} couldn't be added"
-msgstr ""
+msgstr "Impossible d’ajouter {files}"
 #: crates/glint-views/src/notices.rs
 msgid "{files} couldn't be extracted"
-msgstr ""
+msgstr "Impossible d’extraire {files}"
 #: crates/glint-views/src/notices.rs
 msgid "{files} couldn't be pasted"
-msgstr ""
+msgstr "Impossible de coller {files}"
 #: crates/glint-views/src/notices.rs
 msgid "{files} couldn't be copied"
-msgstr ""
+msgstr "Impossible de copier {files}"
 #: crates/glint-views/src/notices.rs
 msgid "{names}: {reason}"
-msgstr ""
+msgstr "{names} : {reason}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices.rs
 msgid "{n} other"
-msgstr ""
+msgstr "{n} autre"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices.rs
 msgid "{n} others"
-msgstr ""
+msgstr "{n} autres"
 #: crates/glint-views/src/notices.rs
 msgid "Extracted “{archive}” as “{folder}”"
-msgstr ""
+msgstr "« {archive} » extrait sous le nom « {folder} »"
 #: crates/glint-views/src/notices.rs
 msgid "Extracted “{archive}” into “{folder}”"
-msgstr ""
+msgstr "« {archive} » extrait dans « {folder} »"
 #: crates/glint-views/src/notices.rs
 msgid "Keeping “{name}” on this device"
-msgstr ""
+msgstr "Conservation de « {name} » sur cet appareil"
 #: crates/glint-views/src/notices.rs
 msgid "Keeping {items} on this device"
-msgstr ""
+msgstr "Conservation de {items} sur cet appareil"
 #: crates/glint-views/src/notices.rs
 msgid "Freeing up space from “{name}”"
-msgstr ""
+msgstr "Libération d’espace pour « {name} »"
 #: crates/glint-views/src/notices.rs
 msgid "Freeing up space from {items}"
-msgstr ""
+msgstr "Libération d’espace pour {items}"
 #: crates/glint-views/src/notices.rs
 msgid "“{name}” no longer always kept on this device"
-msgstr ""
+msgstr "« {name} » n’est plus conservé en permanence sur cet appareil"
 #: crates/glint-views/src/notices.rs
 msgid "{items} no longer always kept on this device"
-msgstr ""
+msgstr "{items} ne sont plus conservés en permanence sur cet appareil"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't open the file"
 msgstr ""
