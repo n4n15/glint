@@ -15469,13 +15469,13 @@ msgid "Allow"
 msgstr "Autoriser"
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Its files have changed since you allowed it."
-msgstr ""
+msgstr "Ses fichiers ont changé depuis que vous l’avez autorisé."
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Some of its files came from the internet."
-msgstr ""
+msgstr "Certains de ses fichiers proviennent d’Internet."
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Look at its files"
-msgstr ""
+msgstr "Consulter ses fichiers"
 #: crates/glint-views/src/dialogs/plugin/rights.rs
 msgid ""
 "It can do whatever you can: change and delete your files, and use the "
@@ -15499,28 +15499,28 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/rights.rs
 msgid "Its reason: {reason}"
-msgstr ""
+msgstr "Motif : {reason}"
 #: crates/glint-views/src/dialogs/plugin/rights.rs
 msgid "Not allowed yet"
-msgstr ""
+msgstr "Pas encore autorisé"
 #: crates/glint-views/src/dialogs/plugin/rights.rs
 msgid "What it runs"
-msgstr ""
+msgstr "Ce qu’il exécute"
 #: crates/glint-views/src/dialogs/plugin/rights.rs
 msgid "What it may do"
-msgstr ""
+msgstr "Ce qu’il peut faire"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Connected: there's nothing there yet"
-msgstr ""
+msgstr "Connecté : aucun élément pour le moment"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Connected: {items} at its top"
-msgstr ""
+msgstr "Connecté : {items} à la racine"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Connected: it shares no folders"
-msgstr ""
+msgstr "Connecté : aucun dossier partagé"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Connected: it shares {folders}"
-msgstr ""
+msgstr "Connecté : partage {folders}"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid ""
 "Remove the connection “{name}”? Its secret goes from Credential Manager; "
@@ -15528,19 +15528,19 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Remove the connection"
-msgstr ""
+msgstr "Supprimer la connexion"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Couldn't take the secret out of Credential Manager"
-msgstr ""
+msgstr "Impossible de récupérer le secret dans le Gestionnaire d’informations d’identification"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Couldn't keep the secret in Credential Manager"
-msgstr ""
+msgstr "Impossible d’enregistrer le secret dans le Gestionnaire d’informations d’identification"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "My NAS"
-msgstr ""
+msgstr "Mon NAS"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Kept in Credential Manager: type to change it"
-msgstr ""
+msgstr "Enregistré dans le Gestionnaire d’informations d’identification : saisissez une nouvelle valeur pour le modifier"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid ""
 "The server, to see everything it shares, or one share or folder on it, as "
@@ -15548,7 +15548,7 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "User name"
-msgstr ""
+msgstr "Nom d’utilisateur"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid ""
 "Empty to sign in as you, or as Windows already does for that server. A NAS's "
@@ -15568,10 +15568,10 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Test"
-msgstr ""
+msgstr "Tester"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Add and open"
-msgstr ""
+msgstr "Ajouter et ouvrir"
 #: crates/glint-views/src/dialogs/remote.rs
 msgid ""
 "It opens like a folder on this PC: read, write, copy and drag as anywhere "
@@ -15579,78 +15579,78 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Tabs and panes"
-msgstr ""
+msgstr "Onglets et volets"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Anywhere"
-msgstr ""
+msgstr "Partout"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "The next name starting with what's typed"
-msgstr ""
+msgstr "Nom suivant commençant par le texte saisi"
 #. beside the keys Shift+↑ and Shift+↓, in the list of keyboard shortcuts: in a folder, they select the items passed as well.
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Extend the selection"
-msgstr ""
+msgstr "Étendre la sélection"
 #. beside the keys Ctrl+↑ and Ctrl+↓, in the list of keyboard shortcuts: in a folder, they go to another item and leave the selection as it is.
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Move without selecting"
-msgstr ""
+msgstr "Déplacer sans sélectionner"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Select the item, or take it out of the selection"
-msgstr ""
+msgstr "Sélectionner l’élément ou le retirer de la sélection"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Move a section or a pin of the sidebar"
-msgstr ""
+msgstr "Déplacer une section ou un élément épinglé de la barre latérale"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Copy what's dropped (a plain drop moves on the same drive)"
-msgstr ""
+msgstr "Copier l’élément déposé (un dépôt simple le déplace sur le même lecteur)"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Move what's dropped (a plain drop copies to another drive)"
-msgstr ""
+msgstr "Déplacer l’élément déposé (un dépôt simple le copie vers un autre lecteur)"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Search below the folder: names, and inside the files"
-msgstr ""
+msgstr "Rechercher dans le dossier : noms et contenu des fichiers"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "From the search box on to the results"
-msgstr ""
+msgstr "Depuis le champ de recherche jusqu’aux résultats"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Take the filters read from plain words"
-msgstr ""
+msgstr "Appliquer les filtres interprétés à partir des mots saisis"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Clear the search, then minimize the window"
-msgstr ""
+msgstr "Effacer la recherche, puis réduire la fenêtre"
 #. beside its keys, in the list of keyboard shortcuts. The dialog is another program's; the keys take it to the folder that Glint's window shows.
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "In an Open or Save dialog: go to the folder shown in Glint"
-msgstr ""
+msgstr "Dans une boîte de dialogue Ouvrir ou Enregistrer : accéder au dossier affiché dans Glint"
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Close it"
-msgstr ""
+msgstr "Le fermer"
 #. beside the key Space, in the list of keyboard shortcuts. "It" is the key: held down, it shows Quick Look only until it is let go of.
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Hold it: a look only while the key is down"
-msgstr ""
+msgstr "Maintenir la touche enfoncée : aperçu uniquement pendant l’appui"
 #. beside the key Delete, in the list of keyboard shortcuts: in Quick Look it moves the item shown to the Recycle Bin and shows the next one.
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "To the Recycle Bin, then on to the next item"
-msgstr ""
+msgstr "Vers la Corbeille, puis passer à l’élément suivant"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "{0} shows this sheet from anywhere in Glint"
-msgstr ""
+msgstr "{0} affiche cette fiche depuis n’importe où dans Glint"
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "dark, calm, blue"
-msgstr ""
+msgstr "sombre, apaisant, bleu"
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "About it"
-msgstr ""
+msgstr "À propos"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "{n} drawing of its own goes with it."
-msgstr ""
+msgstr "{n} dessin personnalisé l’accompagne."
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "{n} drawings of its own go with it."
-msgstr ""
+msgstr "{n} dessins personnalisés l’accompagnent."
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid ""
 "The picture behind the window is no part of a theme. It stays on this PC."
@@ -15662,7 +15662,7 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "Do it on GitHub"
-msgstr ""
+msgstr "Effectuer cette opération sur GitHub"
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid ""
 "Everybody can see what you send, with the name you give. Somebody looks at "
@@ -15670,7 +15670,7 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "The theme is sent"
-msgstr ""
+msgstr "Le thème a été envoyé"
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid ""
 "Somebody looks at it first. Once it's accepted it hangs in the gallery for "
@@ -15678,16 +15678,16 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "See it on GitHub"
-msgstr ""
+msgstr "Voir sur GitHub"
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "You have sent a theme with this name before. This one takes its place."
-msgstr ""
+msgstr "Vous avez déjà envoyé un thème portant ce nom. Celui-ci le remplace."
 #: crates/glint-views/src/dialogs/tags/dialog.rs
 msgid "Work, Taxes 2026, Red"
-msgstr ""
+msgstr "Travail, Impôts 2026, Rouge"
 #: crates/glint-views/src/dialogs/tags/dialog.rs
 msgid "Tags to add or take off"
-msgstr ""
+msgstr "Étiquettes à ajouter ou à retirer"
 #: crates/glint-views/src/dialogs/tags/dialog.rs
 msgid ""
 "Kept in the files themselves: they go where the files go, on NTFS and ReFS "
@@ -15695,42 +15695,42 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/tags/dialog.rs
 msgid "Tags, with commas between them"
-msgstr ""
+msgstr "Étiquettes séparées par des virgules"
 #: crates/glint-views/src/dialogs/tags/dialog.rs
 msgid "Couldn't read the tags: {reason}"
-msgstr ""
+msgstr "Impossible de lire les étiquettes : {reason}"
 #: crates/glint-views/src/dialogs/tags/dialog.rs
 msgid "Tags of “{name}”"
-msgstr ""
+msgstr "Étiquettes de « {name} »"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/tags/dialog.rs
 msgid "Tags of {n} item"
-msgstr ""
+msgstr "Étiquettes de {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/tags/dialog.rs
 msgid "Tags of {n} items"
-msgstr ""
+msgstr "Étiquettes de {n} éléments"
 #: crates/glint-views/src/dialogs/tags.rs
 msgid "Couldn't change the tags"
-msgstr ""
+msgstr "Impossible de modifier les étiquettes"
 #: crates/glint-views/src/dialogs/tags.rs
 msgid "Couldn't change the marks"
-msgstr ""
+msgstr "Impossible de modifier les marques"
 #: crates/glint-views/src/dialogs/tags.rs
 msgid "Couldn't tag “{name}”"
-msgstr ""
+msgstr "Impossible d’ajouter des étiquettes à « {name} »"
 #: crates/glint-views/src/dialogs/tags.rs
 msgid "Couldn't tag {n}"
-msgstr ""
+msgstr "Impossible d’ajouter des étiquettes à {n}"
 #: crates/glint-views/src/dialogs/tags.rs
 msgid "Couldn't mark “{name}”"
-msgstr ""
+msgstr "Impossible de marquer « {name} »"
 #: crates/glint-views/src/dialogs/tags.rs
 msgid "Couldn't mark {n}"
-msgstr ""
+msgstr "Impossible de marquer {n}"
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 msgid "The newest {n} of {files} touched"
-msgstr ""
+msgstr "Les {n} modifications les plus récentes parmi {files} fichiers"
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 msgid ""
 "Changes to files in folders open in Glint show here. Make some, then click "
@@ -15738,187 +15738,187 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 msgid "No files modified in this time window"
-msgstr ""
+msgstr "Aucun fichier modifié pendant cette période"
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "Changed files"
-msgstr ""
+msgstr "Fichiers modifiés"
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 msgid "Last change: {when}"
-msgstr ""
+msgstr "Dernière modification : {when}"
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 msgid "Changes Glint saw in folders open in its tabs since it started."
-msgstr ""
+msgstr "Modifications détectées par Glint depuis son démarrage dans les dossiers ouverts dans ses onglets."
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 msgid "No changes seen in this folder yet"
-msgstr ""
+msgstr "Aucune modification détectée dans ce dossier pour le moment"
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "Live"
-msgstr ""
+msgstr "En direct"
 #: crates/glint-views/src/dialogs/timeline/cards.rs
 msgid "Looked at {files} in {time}"
-msgstr ""
+msgstr "{files} examinés en {time}"
 #: crates/glint-views/src/dialogs/timeline/cards.rs
 msgid "stopped there: the folder has more"
-msgstr ""
+msgstr "arrêt ici : le dossier en contient davantage"
 #: crates/glint-views/src/dialogs/timeline/cards.rs
 msgid "{files} touched ({size})"
-msgstr ""
+msgstr "{files} modifiés ({size})"
 #: crates/glint-views/src/dialogs/timeline/cards.rs
 msgid "Busiest folders (by bytes changed)"
-msgstr ""
+msgstr "Dossiers les plus actifs (en octets modifiés)"
 #: crates/glint-views/src/dialogs/timeline/cards.rs
 msgid "Only changes in {name}"
-msgstr ""
+msgstr "Uniquement les modifications dans {name}"
 #: crates/glint-views/src/dialogs/timeline/cards.rs
 msgid "Open folder in Glint"
-msgstr ""
+msgstr "Ouvrir le dossier dans Glint"
 #: crates/glint-views/src/dialogs/timeline/cards.rs
 msgid "Open folder in Glint: {name}"
-msgstr ""
+msgstr "Ouvrir le dossier dans Glint : {name}"
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "Time window"
-msgstr ""
+msgstr "Période"
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "In: {name}"
-msgstr ""
+msgstr "Dans : {name}"
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "Clear subfolder filter"
-msgstr ""
+msgstr "Effacer le filtre de sous-dossier"
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "Clear subfolder filter: {label}"
-msgstr ""
+msgstr "Effacer le filtre de sous-dossier : {label}"
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "Couldn't scan folder timeline"
-msgstr ""
+msgstr "Impossible d’analyser la chronologie du dossier"
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 #: crates/glint-views/src/dialogs/timeline.rs
 msgid "Filter files by name or path…"
-msgstr ""
+msgstr "Filtrer les fichiers par nom ou chemin…"
 #. the last 15 minutes, in short, on a small button.
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "15m"
-msgstr ""
+msgstr "15 min"
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "Last 15 minutes"
-msgstr ""
+msgstr "Les 15 dernières minutes"
 #. the last hour, in short, on a small button.
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "1h"
-msgstr ""
+msgstr "1 h"
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "Last hour"
-msgstr ""
+msgstr "La dernière heure"
 #. the last 6 hours, in short, on a small button.
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "6h"
-msgstr ""
+msgstr "6 h"
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "Last 6 hours"
-msgstr ""
+msgstr "Les 6 dernières heures"
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "Last 24 hours"
-msgstr ""
+msgstr "Les dernières 24 heures"
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "Last 7 days"
-msgstr ""
+msgstr "Les 7 derniers jours"
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "Last 30 days"
-msgstr ""
+msgstr "Les 30 derniers jours"
 #: crates/glint-views/src/dialogs/timeline/rows.rs
 msgid "Open file location of {name}"
-msgstr ""
+msgstr "Ouvrir l’emplacement du fichier {name}"
 #: crates/glint-views/src/dialogs/timeline/rows.rs
 msgid "Show in File Explorer: {name}"
-msgstr ""
+msgstr "Afficher dans l’Explorateur de fichiers : {name}"
 #: crates/glint-views/src/dialogs/timeline/rows.rs
 msgid "created"
-msgstr ""
+msgstr "créé"
 #: crates/glint-views/src/dialogs/timeline/rows.rs
 msgid "deleted"
-msgstr ""
+msgstr "supprimé"
 #: crates/glint-views/src/dialogs/timeline/rows.rs
 msgid "modified"
-msgstr ""
+msgstr "modifié"
 #: crates/glint-views/src/dialogs/timeline.rs
 msgid "Scanning modification timestamps across {name}…"
-msgstr ""
+msgstr "Analyse des dates de modification dans {name}…"
 #: crates/glint-views/src/dialogs/timeline.rs
 msgid "Recent changes in “{name}”"
-msgstr ""
+msgstr "Modifications récentes dans « {name} »"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "When isn't known"
-msgstr ""
+msgstr "Date inconnue"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Copying out “{name}”…"
-msgstr ""
+msgstr "Copie de « {name} » vers un autre emplacement…"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Couldn't open System Protection"
-msgstr ""
+msgstr "Impossible d’ouvrir Protection du système"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "{drive} on {when}"
-msgstr ""
+msgstr "{drive} le {when}"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "{drive} (shadow copy)"
-msgstr ""
+msgstr "{drive} (copie instantanée)"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Couldn't restore it"
-msgstr ""
+msgstr "Impossible de le restaurer"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Restored “{name}”"
-msgstr ""
+msgstr "« {name} » restauré"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Restored a copy: “{name}”"
-msgstr ""
+msgstr "Une copie a été restaurée : « {name} »"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "What was there is in the Recycle Bin."
-msgstr ""
+msgstr "L’élément qui s’y trouvait est dans la Corbeille."
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Replace what's there now? It goes to the Recycle Bin."
-msgstr ""
+msgstr "Remplacer l’élément actuel ? Il sera déplacé vers la Corbeille."
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Open the folder as it was, in a new tab"
-msgstr ""
+msgstr "Ouvrir le dossier tel qu’il était, dans un nouvel onglet"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Open a read-only copy of it"
-msgstr ""
+msgstr "Ouvrir une copie en lecture seule"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "This folder now beside how it was, compared"
-msgstr ""
+msgstr "Comparer ce dossier actuel avec son état antérieur"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "What changed in it since"
-msgstr ""
+msgstr "Modifications survenues depuis"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Restore a copy"
-msgstr ""
+msgstr "Restaurer une copie"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Copy it out beside what's there now, under a new name"
-msgstr ""
+msgstr "Copier à côté de l’élément actuel sous un nouveau nom"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Put it back where it was"
-msgstr ""
+msgstr "Le remettre à son emplacement d’origine"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Put it back in place of what's there now"
-msgstr ""
+msgstr "Le remettre à la place de l’élément actuel"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "The folder as it was"
-msgstr ""
+msgstr "Le dossier dans son état antérieur"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "{size} · modified {date}"
-msgstr ""
+msgstr "{size} · modifié le {date}"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "gone now"
-msgstr ""
+msgstr "n’existe plus"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Looking for earlier versions…"
-msgstr ""
+msgstr "Recherche de versions antérieures…"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "No earlier version of “{name}” is kept on this PC."
-msgstr ""
+msgstr "Aucune version antérieure de « {name} » n’est conservée sur ce PC."
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "System Protection…"
-msgstr ""
+msgstr "Protection du système…"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid ""
 "As Windows' shadow copies kept it: restore points and backups. They're "
@@ -15926,10 +15926,10 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Previous versions"
-msgstr ""
+msgstr "Versions précédentes"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid "Previous versions of “{name}”"
-msgstr ""
+msgstr "Versions précédentes de « {name} »"
 #: crates/glint-views/src/dialogs/versions.rs
 msgid ""
 "Times marked ≈ are when the copy last changed, close to when it was taken. "
@@ -15937,65 +15937,65 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Paste a checksum to compare"
-msgstr ""
+msgstr "Collez une somme de contrôle à comparer"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "{algo} matches"
-msgstr ""
+msgstr "Correspondance {algo}"
 #. said of what was pasted, such as an MD5 or a part of a checksum.
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Not a SHA-256, BLAKE3 or CRC32 checksum"
-msgstr ""
+msgstr "Ce n’est pas une somme de contrôle SHA-256, BLAKE3 ou CRC32"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Doesn't match"
-msgstr ""
+msgstr "Ne correspond pas"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Not checked: hash the whole file first"
-msgstr ""
+msgstr "Non vérifié : calculez d’abord le hachage du fichier entier"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Copied {name}"
-msgstr ""
+msgstr "{name} copié"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Of the whole file, in {time}"
-msgstr ""
+msgstr "Du fichier entier, en {time}"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Of the first 256 MB, in {time}"
-msgstr ""
+msgstr "Des 256 premiers Mo, en {time}"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Hash the whole file"
-msgstr ""
+msgstr "Calculer le hachage du fichier entier"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Hashing the whole file…"
-msgstr ""
+msgstr "Calcul du hachage du fichier entier…"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Reading the file…"
-msgstr ""
+msgstr "Lecture du fichier…"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Couldn't X-Ray this item. {reason}"
-msgstr ""
+msgstr "Impossible d’analyser cet élément avec X-Ray. {reason}"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Couldn't X-Ray this item"
-msgstr ""
+msgstr "Impossible d’analyser cet élément avec X-Ray"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "A SHA-256, BLAKE3 or CRC32 checksum, as a download page publishes it"
-msgstr ""
+msgstr "Une somme de contrôle SHA-256, BLAKE3 ou CRC32, telle qu’indiquée sur une page de téléchargement"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Checksums"
-msgstr ""
+msgstr "Sommes de contrôle"
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "File X-Ray: {name}"
-msgstr ""
+msgstr "Analyse du fichier (X-Ray) : {name}"
 #: crates/glint-views/src/drops.rs
 msgid "Copy to %1"
-msgstr ""
+msgstr "Copier vers %1"
 #: crates/glint-views/src/drops.rs
 msgid "Move to %1"
-msgstr ""
+msgstr "Déplacer vers %1"
 #: crates/glint-views/src/marking.rs
 msgid "“{name}” has no marks to copy"
-msgstr ""
+msgstr "« {name} » ne contient aucune marque à copier"
 #: crates/glint-views/src/marking.rs
 msgid "Couldn't copy the marks"
-msgstr ""
+msgstr "Impossible de copier les marques"
 #: crates/glint-views/src/marking.rs
 msgid "Copy an item's marks first (More → Marks → Copy marks)."
 msgstr ""
