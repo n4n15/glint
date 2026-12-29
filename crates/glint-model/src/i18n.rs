@@ -66,8 +66,8 @@ impl Language {
     pub const OFFERED: [Language; 11] = [
         Language::De,
         Language::En,
-        Language::Fr,
         Language::Es,
+        Language::Fr,
         Language::Pl,
         Language::PtBr,
         Language::Tr,
@@ -1183,14 +1183,14 @@ mod tests {
             [
                 "Deutsch",
                 "English",
-                "Français",
                 "Español",
+                "Français",
                 "Polski",
                 "Português (Brasil)",
                 "Türkçe"
             ]
         );
-        assert_eq!(names[6..], ["Русский", "עברית", "العربية", "简体中文"]);
+        assert_eq!(names[7..], ["Русский", "עברית", "العربية", "简体中文"]);
         for language in Language::OFFERED {
             assert_eq!(language.own_name().contains(is_rtl_letter), is_rtl(language));
         }
