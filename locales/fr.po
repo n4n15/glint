@@ -17029,42 +17029,42 @@ msgid "{items} no longer always kept on this device"
 msgstr "{items} ne sont plus conservés en permanence sur cet appareil"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't open the file"
-msgstr ""
+msgstr "Impossible d’ouvrir le fichier"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't open the app picker"
-msgstr ""
+msgstr "Impossible d’ouvrir le sélecteur d’applications"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't open File Explorer"
-msgstr ""
+msgstr "Impossible d’ouvrir l’Explorateur de fichiers"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't take it out of Recent"
-msgstr ""
+msgstr "Impossible de le retirer des éléments récents"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't free up space"
-msgstr ""
+msgstr "Impossible de libérer de l’espace"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't change what's kept on this device"
-msgstr ""
+msgstr "Impossible de modifier les éléments conservés sur cet appareil"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't calculate folder sizes"
-msgstr ""
+msgstr "Impossible de calculer les tailles des dossiers"
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't rotate {what}"
-msgstr ""
+msgstr "Impossible de faire pivoter {what}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices.rs
 msgid "{n} picture"
-msgstr ""
+msgstr "{n} image"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices.rs
 msgid "{n} pictures"
-msgstr ""
+msgstr "{n} images"
 #: crates/glint-views/src/notices.rs
 msgid "Took “{name}” out of Recent"
-msgstr ""
+msgstr "« {name} » retiré des éléments récents"
 #: crates/glint-views/src/notices.rs
 msgid "Took {what} out of Recent"
-msgstr ""
+msgstr "{what} retiré des éléments récents"
 #: crates/glint-views/src/plugins/engine.rs
 msgid ""
 "Plugins run in {name}: a {size} program from its GitHub release, which Glint "
@@ -17072,84 +17072,84 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/plugins/making.rs
 msgid "Couldn't open the code"
-msgstr ""
+msgstr "Impossible d’ouvrir le code"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/plugins/making.rs
 msgid "{name}: {n} fault"
-msgstr ""
+msgstr "{name} : {n} erreur"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/plugins/making.rs
 msgid "{name}: {n} faults"
-msgstr ""
+msgstr "{name} : {n} erreurs"
 #: crates/glint-views/src/plugins/making.rs
 msgid "Open the code"
-msgstr ""
+msgstr "Ouvrir le code"
 #: crates/glint-views/src/plugins/page/compare.rs
 msgid "Before and after"
-msgstr ""
+msgstr "Avant et après"
 #: crates/glint-views/src/plugins/page/draw.rs
 msgid "{name} ({keys})"
-msgstr ""
+msgstr "{name} ({keys})"
 #: crates/glint-views/src/plugins/page/draw.rs
 msgid "Run again"
-msgstr ""
+msgstr "Exécuter de nouveau"
 #: crates/glint-views/src/plugins/page/draw.rs
 msgid "The plugin has changed since this began."
-msgstr ""
+msgstr "Le plug-in a été modifié depuis le début de cette opération."
 #: crates/glint-views/src/plugins/page/draw.rs
 msgid "{what} · {n}%"
-msgstr ""
+msgstr "{what} · {n} %"
 #: crates/glint-views/src/plugins/page/draw.rs
 msgid "A newer version of Glint shows more here."
-msgstr ""
+msgstr "Une version plus récente de Glint affiche davantage d’informations ici."
 #: crates/glint-views/src/plugins/page/form.rs
 msgid "{name}: {color}"
-msgstr ""
+msgstr "{name} : {color}"
 #: crates/glint-views/src/plugins/page/moves.rs
 msgid "The arrow keys move it, and + and − make it larger or smaller."
-msgstr ""
+msgstr "Les flèches directionnelles permettent de le déplacer ; + et − de l’agrandir ou de le réduire."
 #: crates/glint-views/src/plugins/page/moves.rs
 msgid "The arrow keys move it."
-msgstr ""
+msgstr "Les flèches directionnelles permettent de le déplacer."
 #: crates/glint-views/src/plugins/page/moves.rs
 msgid "+ and − make it larger or smaller."
-msgstr ""
+msgstr "+ et − permettent de l’agrandir ou de le réduire."
 #: crates/glint-views/src/plugins/page/moves.rs
 msgid "With Ctrl the arrow keys move it aside."
-msgstr ""
+msgstr "Avec Ctrl, les flèches directionnelles permettent de le déplacer sur le côté."
 #: crates/glint-views/src/plugins/page/moves.rs
 msgid "{x}% from the left, {y}% from the top"
-msgstr ""
+msgstr "À {x} % depuis la gauche et {y} % depuis le haut"
 #: crates/glint-views/src/plugins/page/picture.rs
 msgid "This picture can't be shown."
-msgstr ""
+msgstr "Impossible d’afficher cette image."
 #: crates/glint-views/src/plugins/page/table.rs
 msgid "{n} of {total} ticked"
-msgstr ""
+msgstr "{n} sur {total} cochés"
 #: crates/glint-views/src/plugins/page/table.rs
 msgid "Rows"
-msgstr ""
+msgstr "Lignes"
 #: crates/glint-views/src/plugins/page/table.rs
 msgid "All rows"
-msgstr ""
+msgstr "Toutes les lignes"
 #: crates/glint-views/src/plugins/page/table.rs
 msgid "Ticked"
-msgstr ""
+msgstr "Cochés"
 #: crates/glint-views/src/plugins/page/text.rs
 msgid "Open this link?"
-msgstr ""
+msgstr "Ouvrir ce lien ?"
 #: crates/glint-views/src/plugins/page/tiles/draw.rs
 msgid "{shown} of {n} items"
-msgstr ""
+msgstr "{shown} sur {n} éléments"
 #: crates/glint-views/src/plugins/page/tiles/draw.rs
 msgid "An arrow with Alt+Shift moves an item"
-msgstr ""
+msgstr "Une flèche avec Alt+Maj permet de déplacer un élément"
 #: crates/glint-views/src/plugins/page/wishes/address.rs
 msgid "Let “{name}” reach this server?"
-msgstr ""
+msgstr "Autoriser « {name} » à accéder à ce serveur ?"
 #: crates/glint-views/src/plugins/page/wishes/address.rs
 msgid "Open this web page?"
-msgstr ""
+msgstr "Ouvrir cette page Web ?"
 #: crates/glint-views/src/plugins/page/wishes/address.rs
 msgid ""
 "“{name}” wants to exchange data with this server, now and later. You can "
@@ -17157,14 +17157,14 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/plugins/page/wishes/address.rs
 msgid "“{name}” wants to open this page in your browser:"
-msgstr ""
+msgstr "« {name} » souhaite ouvrir cette page dans votre navigateur :"
 #: crates/glint-views/src/plugins/page/wishes/address.rs
 msgid "What they exchange isn't encrypted, so others on the way can read it."
-msgstr ""
+msgstr "Les données échangées ne sont pas chiffrées ; des tiers peuvent donc les intercepter et les lire."
 #. a count of one: {n} is 1
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "“{name}” wants to change {n} item."
-msgstr ""
+msgstr "« {name} » souhaite modifier {n} élément."
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid ""
@@ -17173,60 +17173,60 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "Make these changes"
-msgstr ""
+msgstr "Appliquer ces modifications"
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "Goes to"
-msgstr ""
+msgstr "Destination"
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "What happens"
-msgstr ""
+msgstr "Opération"
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "Goes to the Recycle Bin"
-msgstr ""
+msgstr "Déplacer vers la Corbeille"
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "Is then called “{name}”"
-msgstr ""
+msgstr "Renommer ensuite en « {name} »"
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "Goes to {folder}"
-msgstr ""
+msgstr "Déplacer vers {folder}"
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "A copy goes to {folder}"
-msgstr ""
+msgstr "Une copie est créée dans {folder}"
 #: crates/glint-views/src/plugins/page/wishes.rs
 msgid "Pick a folder for “{name}”"
-msgstr ""
+msgstr "Choisir un dossier pour « {name} »"
 #: crates/glint-views/src/plugins/page/wishes.rs
 msgid "Pick a file for “{name}”"
-msgstr ""
+msgstr "Choisir un fichier pour « {name} »"
 #: crates/glint-views/src/plugins/page/wishes.rs
 msgid "Files that “{name}” can use"
-msgstr ""
+msgstr "Fichiers que « {name} » peut utiliser"
 #: crates/glint-views/src/plugins/page/wishes.rs
 msgid "{n} of {total} done"
-msgstr ""
+msgstr "{n} sur {total} terminés"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/plugins/page/wishes.rs
 msgid "“{name}” changed {n} item"
-msgstr ""
+msgstr "« {name} » a modifié {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/plugins/page/wishes.rs
 msgid "“{name}” changed {n} items"
-msgstr ""
+msgstr "« {name} » a modifié {n} éléments"
 #: crates/glint-views/src/plugins/page/wishes.rs
 msgid "Nothing was changed"
-msgstr ""
+msgstr "Aucune modification effectuée"
 #: crates/glint-views/src/plugins/page/wishes.rs
 msgid "Not everything was done"
-msgstr ""
+msgstr "Tout n’a pas été effectué"
 #: crates/glint-views/src/plugins/showing.rs
 msgid "There was nothing to show."
-msgstr ""
+msgstr "Il n’y avait rien à afficher."
 #: crates/glint-views/src/plugins/showing.rs
 msgid "Download…"
-msgstr ""
+msgstr "Télécharger…"
 #: crates/glint-views/src/plugins/showing.rs
 msgid "Allow…"
-msgstr ""
+msgstr "Autoriser…"
 #: crates/glint-views/src/plugins/showing.rs
 msgid "The plugin “{name}” needs {engine}, which runs its code."
-msgstr ""
+msgstr "Le plug-in « {name} » a besoin de {engine}, qui exécute son code."
