@@ -3,6 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Glint\n"
+"Language: fr\n"
 "Report-Msgid-Bugs-To: https://github.com/shadijhade/glint/issues\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
