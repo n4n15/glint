@@ -14455,16 +14455,16 @@ msgid "How far back"
 msgstr "Jusqu’où remonter"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "This comes from instant search, which isn't on"
-msgstr ""
+msgstr "Cela provient de la recherche instantanée, qui n’est pas activée"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "on"
-msgstr ""
+msgstr "activée"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "The instant search service running is from before this history"
-msgstr ""
+msgstr "Le service de recherche instantanée en cours d’exécution est antérieur à cet historique"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "updated"
-msgstr ""
+msgstr "mis à jour"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid ""
 "Its service reads each drive's change journal, which Windows keeps anyway: "
@@ -14473,25 +14473,25 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "Couldn't read the history"
-msgstr ""
+msgstr "Impossible de lire l’historique"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "{changes} (the newest {max}; a search finds older ones)"
-msgstr ""
+msgstr "{changes} (les plus récents {max} ; une recherche permet de trouver les plus anciens)"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "kept since {date}"
-msgstr ""
+msgstr "conservé depuis le {date}"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "What is moved or deleted on a network drive isn't known here"
-msgstr ""
+msgstr "Les déplacements et suppressions sur un lecteur réseau ne sont pas connus ici"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "Nothing renamed, moved or deleted"
-msgstr ""
+msgstr "Aucun élément renommé, déplacé ou supprimé"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "Nothing with “{query}” in it"
-msgstr ""
+msgstr "Aucun élément ne contient « {query} »"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "in this time"
-msgstr ""
+msgstr "pendant cette période"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid ""
 "What programs do with their own files (AppData, caches, temporary and "
@@ -14499,253 +14499,253 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/history/list.rs
 msgid "Renamed"
-msgstr ""
+msgstr "Renommé"
 #: crates/glint-views/src/dialogs/history/list.rs
 msgid "Moved"
-msgstr ""
+msgstr "Déplacé"
 #: crates/glint-views/src/dialogs/history/list.rs
 msgid "Recycled"
-msgstr ""
+msgstr "Mis à la Corbeille"
 #: crates/glint-views/src/dialogs/history/list.rs
 msgid "Restored"
-msgstr ""
+msgstr "Restauré"
 #: crates/glint-views/src/dialogs/history/list.rs
 msgid "Emptied"
-msgstr ""
+msgstr "Vidée"
 #. the last 24 hours, in short, on a small button.
 #: crates/glint-views/src/dialogs/history/model.rs
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "24h"
-msgstr ""
+msgstr "24 h"
 #. the last 7 days, in short, on a small button.
 #: crates/glint-views/src/dialogs/history/model.rs
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "7d"
-msgstr ""
+msgstr "7 j"
 #. the last 30 days, in short, on a small button.
 #: crates/glint-views/src/dialogs/history/model.rs
 #: crates/glint-views/src/dialogs/timeline/model.rs
 msgid "30d"
-msgstr ""
+msgstr "30 j"
 #: crates/glint-views/src/dialogs/history/model.rs
 msgid "The last 24 hours"
-msgstr ""
+msgstr "Les dernières 24 heures"
 #: crates/glint-views/src/dialogs/history/model.rs
 msgid "The last 7 days"
-msgstr ""
+msgstr "Les 7 derniers jours"
 #: crates/glint-views/src/dialogs/history/model.rs
 msgid "The last 30 days: all that's kept"
-msgstr ""
+msgstr "Les 30 derniers jours : tout ce qui est conservé"
 #: crates/glint-views/src/dialogs/history/model.rs
 msgid "Everything"
-msgstr ""
+msgstr "Tout"
 #: crates/glint-views/src/dialogs/history/model.rs
 msgid "Moved and renamed"
-msgstr ""
+msgstr "Déplacé et renommé"
 #: crates/glint-views/src/dialogs/history/rows.rs
 msgid "now in {folder}"
-msgstr ""
+msgstr "maintenant dans {folder}"
 #: crates/glint-views/src/dialogs/history/rows.rs
 msgid "Show it where it is now: {now}"
-msgstr ""
+msgstr "Afficher à son emplacement actuel : {now}"
 #: crates/glint-views/src/dialogs/history/rows.rs
 msgid "Open the folder it was in: {folder}"
-msgstr ""
+msgstr "Ouvrir le dossier où il se trouvait : {folder}"
 #. the heading over up to three items, on the page of a search that found nothing.
 #: crates/glint-views/src/dialogs/history/where_it_went.rs
 msgid "Moved or deleted in the last 30 days"
-msgstr ""
+msgstr "Déplacés ou supprimés au cours des 30 derniers jours"
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "{name} and {items} in it"
-msgstr ""
+msgstr "{name} et {items} qu’il contient"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "{n} more item"
-msgstr ""
+msgstr "{n} élément supplémentaire"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "{n} more items"
-msgstr ""
+msgstr "{n} éléments supplémentaires"
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "To the Recycle Bin from {folder}"
-msgstr ""
+msgstr "Vers la Corbeille depuis {folder}"
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "Back in {folder}"
-msgstr ""
+msgstr "De retour dans {folder}"
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "Deleted from the Recycle Bin"
-msgstr ""
+msgstr "Supprimé de la Corbeille"
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "Deleted from the Recycle Bin; it was in {folder}"
-msgstr ""
+msgstr "Supprimé de la Corbeille ; il se trouvait dans {folder}"
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "Deleted in {folder}"
-msgstr ""
+msgstr "Supprimé dans {folder}"
 #: crates/glint-views/src/dialogs/history.rs
 msgid "Loading"
-msgstr ""
+msgstr "Chargement"
 #: crates/glint-views/src/dialogs/history.rs
 msgid "Moved and deleted"
-msgstr ""
+msgstr "Déplacé et supprimé"
 #: crates/glint-views/src/dialogs/history.rs
 msgid "What was renamed, moved and deleted on the drives instant search covers"
-msgstr ""
+msgstr "Éléments renommés, déplacés et supprimés sur les lecteurs couverts par la recherche instantanée"
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "Export marks"
-msgstr ""
+msgstr "Exporter les marques"
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "Everything marked in “{name}” and below it, into one file."
-msgstr ""
+msgstr "Exporter dans un seul fichier tous les éléments marqués dans « {name} » et ses sous-dossiers."
 #: crates/glint-views/src/dialogs/marks_export.rs
 #: crates/glint-views/src/dialogs/password.rs
 msgid "Format"
-msgstr ""
+msgstr "Format"
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "Text that Import marks… reads on any PC"
-msgstr ""
+msgstr "Format texte lisible par Importer les marques… sur n’importe quel PC"
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "XYplorer"
-msgstr ""
+msgstr "XYplorer"
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "A file XYplorer's tagload brings in"
-msgstr ""
+msgstr "Fichier importé par tagload de XYplorer"
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "Exporting…"
-msgstr ""
+msgstr "Exportation…"
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "Nothing below “{name}” is marked"
-msgstr ""
+msgstr "Aucun élément n’est marqué dans « {name} » ni dans ses sous-dossiers"
 #: crates/glint-views/src/dialogs/marks_export.rs
 msgid "Exported the marks of {n}"
-msgstr ""
+msgstr "Marques de {n} exportées"
 #: crates/glint-views/src/dialogs/marks_import/backend.rs
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "Import marks"
-msgstr ""
+msgstr "Importer les marques"
 #: crates/glint-views/src/dialogs/marks_import/backend.rs
 msgid "Marks files"
-msgstr ""
+msgstr "Fichiers de marques"
 #: crates/glint-views/src/dialogs/marks_import/backend.rs
 msgid "XYplorer's folder"
-msgstr ""
+msgstr "Dossier de XYplorer"
 #: crates/glint-views/src/dialogs/marks_import/happened.rs
 #: crates/glint-views/src/dialogs/marks_import/run.rs
 msgid "What happened"
-msgstr ""
+msgstr "Résultat"
 #: crates/glint-views/src/dialogs/marks_import/happened.rs
 #: crates/glint-views/src/plugins/page/tiles/draw.rs
 msgid "Items"
-msgstr ""
+msgstr "Éléments"
 #: crates/glint-views/src/dialogs/marks_import/happened.rs
 msgid "Couldn't copy the list"
-msgstr ""
+msgstr "Impossible de copier la liste"
 #: crates/glint-views/src/dialogs/marks_import/run.rs
 msgid "Another import is running. Import these marks once it ends."
-msgstr ""
+msgstr "Une autre importation est en cours. Importez ces marques lorsqu’elle sera terminée."
 #: crates/glint-views/src/dialogs/marks_import/run.rs
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "Couldn't import the marks"
-msgstr ""
+msgstr "Impossible d’importer les marques"
 #: crates/glint-views/src/dialogs/marks_import/run.rs
 msgid "Importing marks… {percent}%"
-msgstr ""
+msgstr "Importation des marques… {percent} %"
 #: crates/glint-views/src/dialogs/marks_import/run.rs
 msgid "Importing marks…"
-msgstr ""
+msgstr "Importation des marques…"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "As a tag"
-msgstr ""
+msgstr "Comme étiquette"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Bring extra columns in"
-msgstr ""
+msgstr "Importer les colonnes supplémentaires"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Extra columns"
-msgstr ""
+msgstr "Colonnes supplémentaires"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Here"
-msgstr ""
+msgstr "Ici"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Moved since: found where they are now"
-msgstr ""
+msgstr "Déplacés depuis : emplacement actuel trouvé"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "On a drive that is not connected: they wait"
-msgstr ""
+msgstr "Sur un lecteur non connecté : en attente"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Not found: they wait"
-msgstr ""
+msgstr "Introuvables : en attente"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Already marked in Glint"
-msgstr ""
+msgstr "Déjà marqués dans Glint"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Their folder's marks file can't be read: they're left as they are"
-msgstr ""
+msgstr "Impossible de lire le fichier de marques de leur dossier : ils restent inchangés"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Where the items are"
-msgstr ""
+msgstr "Emplacement des éléments"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Fill what is empty"
-msgstr ""
+msgstr "Compléter les champs vides"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "The file's marks replace Glint's"
-msgstr ""
+msgstr "Les marques du fichier remplacent celles de Glint"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Glint couldn't tell where XYplorer is"
-msgstr ""
+msgstr "Glint n’a pas pu localiser XYplorer"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Choose its folder…"
-msgstr ""
+msgstr "Choisir son dossier…"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "A newer format than Glint knows: read by the same rules"
-msgstr ""
+msgstr "Format plus récent que celui connu par Glint : lecture selon les mêmes règles"
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 msgid "Keep following this file"
-msgstr ""
+msgstr "Continuer à suivre ce fichier"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "comes in as a tag"
-msgstr ""
+msgstr "est importé comme étiquette"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "is {label}, which Glint will then call {name}"
-msgstr ""
+msgstr "est {label}, que Glint appellera ensuite {name}"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "is {label}"
-msgstr ""
+msgstr "est {label}"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "becomes the tag {caption}"
-msgstr ""
+msgstr "devient l’étiquette {caption}"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "becomes tags like {caption}: 4"
-msgstr ""
+msgstr "devient des étiquettes comme {caption} : 4"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "becomes tags like {caption}: value"
-msgstr ""
+msgstr "devient des étiquettes comme {caption} : valeur"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "left out"
-msgstr ""
+msgstr "ignoré"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "becomes a line of the comment"
-msgstr ""
+msgstr "devient une ligne du commentaire"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Marked"
-msgstr ""
+msgstr "Marqué"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Marked where it is now: {now}"
-msgstr ""
+msgstr "Marqué à son emplacement actuel : {now}"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Kept its own comment"
-msgstr ""
+msgstr "Son propre commentaire a été conservé"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Already had these marks"
-msgstr ""
+msgstr "Possédait déjà ces marques"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Waiting for its drive"
-msgstr ""
+msgstr "En attente de son lecteur"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Not found: its marks wait"
-msgstr ""
+msgstr "Introuvable : ses marques sont en attente"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Couldn't mark: {why}"
-msgstr ""
+msgstr "Impossible de marquer : {why}"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid ""
 "Glint follows XYplorer: what you mark there shows here when Glint comes to "
@@ -14763,67 +14763,67 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Marked {marked}"
-msgstr ""
+msgstr "{marked} marqués"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "{waiting} waiting"
-msgstr ""
+msgstr "{waiting} en attente"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "{missing} not found"
-msgstr ""
+msgstr "{missing} introuvables"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "{failed} couldn't be marked"
-msgstr ""
+msgstr "{failed} impossibles à marquer"
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "Nothing to bring in: everything is marked already"
-msgstr ""
+msgstr "Rien à importer : tout est déjà marqué"
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "version {v}"
-msgstr ""
+msgstr "version {v}"
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "changed {when}"
-msgstr ""
+msgstr "modifié {when}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "{n} tag"
-msgstr ""
+msgstr "{n} étiquette"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "{n} tags"
-msgstr ""
+msgstr "{n} étiquettes"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "{n} comment"
-msgstr ""
+msgstr "{n} commentaire"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "{n} comments"
-msgstr ""
+msgstr "{n} commentaires"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "{n} extra column"
-msgstr ""
+msgstr "{n} colonne supplémentaire"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "{n} extra columns"
-msgstr ""
+msgstr "{n} colonnes supplémentaires"
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "Labels are kept by the main Glint window. Import the marks there."
-msgstr ""
+msgstr "Les étiquettes sont gérées par la fenêtre principale de Glint. Importez les marques depuis celle-ci."
 #: crates/glint-views/src/dialogs/media_tools.rs
 msgid "This video doesn't play here as it is"
-msgstr ""
+msgstr "Cette vidéo ne peut pas être lue ici dans son format actuel"
 #: crates/glint-views/src/dialogs/media_tools.rs
 msgid "This recording doesn't play here as it is"
-msgstr ""
+msgstr "Cet enregistrement ne peut pas être lu ici dans son format actuel"
 #: crates/glint-views/src/dialogs/media_tools.rs
 msgid "FFmpeg makes a copy that plays here, usually in seconds."
-msgstr ""
+msgstr "FFmpeg crée une copie lisible ici, généralement en quelques secondes."
 #: crates/glint-views/src/dialogs/media_tools.rs
 msgid "Making a copy that plays · {n}%"
-msgstr ""
+msgstr "Création d’une copie lisible · {n} %"
 #: crates/glint-views/src/dialogs/media_tools.rs
 msgid "Make a copy that plays"
-msgstr ""
+msgstr "Créer une copie lisible"
 #: crates/glint-views/src/dialogs/password.rs
 msgid ""
 "The password is forgotten when Glint's window closes, when the PC sleeps, "
@@ -14831,22 +14831,22 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/password.rs
 msgid "“{name}” is password-protected"
-msgstr ""
+msgstr "« {name} » est protégé par mot de passe"
 #: crates/glint-views/src/dialogs/password.rs
 msgid "7z (names hidden too)"
-msgstr ""
+msgstr "7z (noms également masqués)"
 #: crates/glint-views/src/dialogs/password.rs
 msgid "zip (names show)"
-msgstr ""
+msgstr "zip (noms visibles)"
 #: crates/glint-views/src/dialogs/password.rs
 msgid "The password again"
-msgstr ""
+msgstr "Confirmez le mot de passe"
 #: crates/glint-views/src/dialogs/password.rs
 msgid "The two aren't the same."
-msgstr ""
+msgstr "Les deux mots de passe ne correspondent pas."
 #: crates/glint-views/src/dialogs/password.rs
 msgid "Compress with a password"
-msgstr ""
+msgstr "Compresser avec un mot de passe"
 #: crates/glint-views/src/dialogs/password.rs
 msgid ""
 "AES-256. Glint doesn't keep the password: without it, nothing in the archive "
@@ -14854,32 +14854,32 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/password.rs
 msgid "Compress"
-msgstr ""
+msgstr "Compresser"
 #: crates/glint-views/src/dialogs/password.rs
 msgid "Compress “{name}” with a password"
-msgstr ""
+msgstr "Compresser « {name} » avec un mot de passe"
 #: crates/glint-views/src/dialogs/password.rs
 msgid "Compress {what} with a password"
-msgstr ""
+msgstr "Compresser {what} avec un mot de passe"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "There is no {file} in this folder"
-msgstr ""
+msgstr "Aucun fichier {file} dans ce dossier"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Its {file} is over {size}"
-msgstr ""
+msgstr "Son fichier {file} dépasse {size}"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Its {file} isn't saved as UTF-8"
-msgstr ""
+msgstr "Son fichier {file} n’est pas enregistré en UTF-8"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Couldn't read its {file}: {reason}"
-msgstr ""
+msgstr "Impossible de lire son fichier {file} : {reason}"
 #. {reason} is in English, and says what isn't as JSON has it, and in which line.
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Its {file} is wrong: {reason}"
-msgstr ""
+msgstr "Son fichier {file} est incorrect : {reason}"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "It needs Glint {version} or later"
-msgstr ""
+msgstr "Nécessite Glint {version} ou une version ultérieure"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid ""
 "“{key}”: “{written}” isn't a version. Write three numbers, such as 1.0.0."
@@ -14891,44 +14891,44 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "“{key}” has {count} entries at most"
-msgstr ""
+msgstr "« {key} » peut contenir {count} entrées au maximum"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Entry {number} of “{key}”: {problem}"
-msgstr ""
+msgstr "Entrée {number} de « {key} » : {problem}"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Give it a name"
-msgstr ""
+msgstr "Donnez-lui un nom"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Its name is {count} characters at most"
-msgstr ""
+msgstr "Son nom ne peut pas dépasser {count} caractères"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Another one is called that"
-msgstr ""
+msgstr "Un autre élément porte déjà ce nom"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid ""
 "Give it either “run”, a line that starts a program, or “call”, a function"
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "“call” needs the plugin to have code: name its file as “main”"
-msgstr ""
+msgstr "« call » nécessite du code dans le plug-in : nommez son fichier « main »"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "“{written}” can't be the name of a function"
-msgstr ""
+msgstr "« {written} » ne peut pas être le nom d’une fonction"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Say in “types” which files it is for"
-msgstr ""
+msgstr "Indiquez dans « types » les fichiers concernés"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "“types” are for files, and “kinds” says that it is for folders"
-msgstr ""
+msgstr "« types » concerne les fichiers et « kinds » indique que cela concerne les dossiers"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "“within”: nothing can be called “{written}”"
-msgstr ""
+msgstr "« within » : aucun élément ne peut être nommé « {written} »"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "“within” has {count} names at most"
-msgstr ""
+msgstr "« within » peut contenir {count} noms au maximum"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "“atLeast” is more than “atMost”"
-msgstr ""
+msgstr "« atLeast » est supérieur à « atMost »"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid ""
 "“{written}” can't be a keyword. Write up to {count} small letters and digits."
@@ -14944,19 +14944,19 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Glint has no “{written}” to give"
-msgstr ""
+msgstr "Glint ne dispose d’aucun « {written} » à fournir"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "Say in “why” what the plugin needs it for"
-msgstr ""
+msgstr "Indiquez dans « why » à quoi sert le plug-in"
 #: crates/glint-views/src/dialogs/plugin/faults.rs
 msgid "“why” has {count} characters at most"
-msgstr ""
+msgstr "« why » ne peut pas dépasser {count} caractères"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Read the files and folders you choose it for"
-msgstr ""
+msgstr "Lire les fichiers et dossiers pour lesquels vous l’avez choisi"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Read the files beside those you choose it for, and in the folders there"
-msgstr ""
+msgstr "Lire les fichiers situés à côté de ceux pour lesquels vous l’avez choisi, ainsi que ceux de leurs dossiers"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Read the files in the folders you open"
 msgstr ""
