@@ -13490,29 +13490,29 @@ msgid "Find and replace"
 msgstr "Rechercher et remplacer"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Name pattern"
-msgstr ""
+msgstr "Motif du nom"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Start #"
-msgstr ""
+msgstr "Numéro de départ"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Step"
-msgstr ""
+msgstr "Incrément"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Reading the files' details…"
-msgstr ""
+msgstr "Lecture des informations des fichiers…"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Letter case"
-msgstr ""
+msgstr "Casse"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Pattern and case"
-msgstr ""
+msgstr "Motif et casse"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Case"
-msgstr ""
+msgstr "Casse"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "New names, one on each line"
-msgstr ""
+msgstr "Nouveaux noms, un par ligne"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid ""
 "Each file keeps its extension. Two columns of a table work too: the old "
@@ -13520,47 +13520,47 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Rename by example (FlashFill)"
-msgstr ""
+msgstr "Renommer par exemple (FlashFill)"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Inferred rule: {rule}"
-msgstr ""
+msgstr "Règle déduite : {rule}"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Example 1"
-msgstr ""
+msgstr "Exemple 1"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Example 1 new name"
-msgstr ""
+msgstr "Nouveau nom de l’exemple 1"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Example 2"
-msgstr ""
+msgstr "Exemple 2"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Example 2 new name"
-msgstr ""
+msgstr "Nouveau nom de l’exemple 2"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Refine with 2nd example"
-msgstr ""
+msgstr "Affiner avec un deuxième exemple"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "No shared pattern yet — adjust or add a 2nd example"
-msgstr ""
+msgstr "Aucun motif commun pour le moment — ajustez ou ajoutez un deuxième exemple"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Rename mode"
-msgstr ""
+msgstr "Mode de renommage"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Rules"
-msgstr ""
+msgstr "Règles"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "By example"
-msgstr ""
+msgstr "Par exemple"
 #. a way to rename many files at once: their names are the lines of a text, which is edited or pasted over.
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "As text"
-msgstr ""
+msgstr "Comme texte"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Undo last batch"
-msgstr ""
+msgstr "Annuler le dernier lot"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Undo last batch: {what}"
-msgstr ""
+msgstr "Annuler le dernier lot : {what}"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid ""
 "Couldn't read the items' labels and tags, so the names leave them out: "
@@ -13569,52 +13569,52 @@ msgstr ""
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 #: crates/glint-views/src/dialogs/batch_rename/dialog.rs
 msgid "Rename {what}"
-msgstr ""
+msgstr "Renommer {what}"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Show the next conflict"
-msgstr ""
+msgstr "Afficher le conflit suivant"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "{what} detected — resolve before renaming"
-msgstr ""
+msgstr "{what} détecté — résolvez le conflit avant de renommer"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "{n} conflict"
-msgstr ""
+msgstr "{n} conflit"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "{n} conflicts"
-msgstr ""
+msgstr "{n} conflits"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "The find pattern isn't valid — fix it before renaming"
-msgstr ""
+msgstr "Le motif de recherche n’est pas valide — corrigez-le avant de renommer"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Change Find, Name or Case above to see the new names"
-msgstr ""
+msgstr "Modifiez les champs Rechercher, Nom ou Casse ci-dessus pour voir les nouveaux noms"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Edit an example name above to infer the rename pattern automatically"
-msgstr ""
+msgstr "Modifiez un nom d’exemple ci-dessus pour déduire automatiquement le motif de renommage"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "Edit the names above, or paste a list over them"
-msgstr ""
+msgstr "Modifiez les noms ci-dessus ou remplacez-les en collant une liste"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "None of the old names is among these items"
-msgstr ""
+msgstr "Aucun des anciens noms ne figure parmi ces éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "{n} name is missing: each item needs a line of its own"
-msgstr ""
+msgstr "Il manque {n} nom : chaque élément doit avoir sa propre ligne"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "{n} names are missing: each item needs a line of its own"
-msgstr ""
+msgstr "Il manque {n} noms : chaque élément doit avoir sa propre ligne"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "{n} name too many: there is one line for each item"
-msgstr ""
+msgstr "{n} nom en trop : une ligne est prévue pour chaque élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid "{n} names too many: there is one line for each item"
-msgstr ""
+msgstr "{n} noms en trop : une ligne est prévue pour chaque élément"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/batch_rename/dialog/chrome.rs
 msgid ""
@@ -13627,245 +13627,245 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/batch_rename/dialog/rows.rs
 msgid "Current name"
-msgstr ""
+msgstr "Nom actuel"
 #. a name or a folder before a change and after it, as "a.txt → b.txt".
 #: crates/glint-views/src/dialogs/batch_rename/dialog/rows.rs
 #: crates/glint-views/src/dialogs/history/words.rs
 msgid "{old} → {new}"
-msgstr ""
+msgstr "{old} → {new}"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/rows.rs
 msgid "Edit this row to disambiguate"
-msgstr ""
+msgstr "Modifiez cette ligne pour lever l’ambiguïté"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/shared.rs
 msgid "Regex (e.g. ^IMG_(\\d+))"
-msgstr ""
+msgstr "Expression régulière (par ex. ^IMG_(\\d+))"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/shared.rs
 msgid "Find text…"
-msgstr ""
+msgstr "Rechercher le texte…"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/shared.rs
 msgid "Replace (e.g. Photo_$1)"
-msgstr ""
+msgstr "Remplacer (par ex. Photo_$1)"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/shared.rs
 msgid "Replace with…"
-msgstr ""
+msgstr "Remplacer par…"
 #: crates/glint-views/src/dialogs/batch_rename/dialog.rs
 #: crates/glint-views/src/dialogs/batch_rename/quick.rs
 msgid "Couldn't rename the items"
-msgstr ""
+msgstr "Impossible de renommer les éléments"
 #: crates/glint-views/src/dialogs/batch_rename/dialog.rs
 msgid "Rename items"
-msgstr ""
+msgstr "Renommer les éléments"
 #: crates/glint-views/src/dialogs/batch_rename/dialog.rs
 msgid "Every item is renamed, or none is, and Undo puts the names back"
-msgstr ""
+msgstr "Tous les éléments sont renommés ou aucun ne l’est ; Annuler restaure les noms précédents"
 #: crates/glint-views/src/dialogs/batch_rename/dialog.rs
 msgid "New names"
-msgstr ""
+msgstr "Nouveaux noms"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Same case"
-msgstr ""
+msgstr "Même casse"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "lowercase"
-msgstr ""
+msgstr "minuscules"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "UPPERCASE"
-msgstr ""
+msgstr "MAJUSCULES"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Title Case"
-msgstr ""
+msgstr "Première Lettre En Majuscule"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "snake_case"
-msgstr ""
+msgstr "snake_case"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "kebab-case"
-msgstr ""
+msgstr "kebab-case"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Original stem"
-msgstr ""
+msgstr "Nom de base d’origine"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Extension"
-msgstr ""
+msgstr "Extension"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "1, 2, 3…"
-msgstr ""
+msgstr "1, 2, 3…"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "01, 02, 03…"
-msgstr ""
+msgstr "01, 02, 03…"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "001, 002…"
-msgstr ""
+msgstr "001, 002…"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Date modified, YYYY-MM-DD; with a format of your own: {example}"
-msgstr ""
+msgstr "Date de modification, AAAA-MM-JJ ; avec votre propre format : {example}"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Today, YYYY-MM-DD; the time now with a format of your own: {example}"
-msgstr ""
+msgstr "Aujourd’hui, AAAA-MM-JJ ; heure actuelle avec votre propre format : {example}"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "The item's label"
-msgstr ""
+msgstr "Étiquette de l’élément"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "The item's tags, with a space between"
-msgstr ""
+msgstr "Étiquettes de l’élément, séparées par un espace"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Date a photo or video was taken (YYYY-MM-DD), else its date"
-msgstr ""
+msgstr "Date de prise de vue d’une photo ou vidéo (AAAA-MM-JJ), sinon sa date"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "The camera a photo was taken with"
-msgstr ""
+msgstr "Appareil photo utilisé pour la prise de vue"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "A song's artist"
-msgstr ""
+msgstr "Artiste du morceau"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "A song's album"
-msgstr ""
+msgstr "Album du morceau"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "A song's title"
-msgstr ""
+msgstr "Titre du morceau"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "A song's track number: 01, 02…"
-msgstr ""
+msgstr "Numéro de piste : 01, 02…"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Name cannot be empty"
-msgstr ""
+msgstr "Le nom ne peut pas être vide"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Longer than 255 characters"
-msgstr ""
+msgstr "Plus de 255 caractères"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Cannot end with space or period"
-msgstr ""
+msgstr "Ne peut pas se terminer par une espace ou un point"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Contains invalid Windows characters"
-msgstr ""
+msgstr "Contient des caractères interdits par Windows"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Reserved Windows device name"
-msgstr ""
+msgstr "Nom de périphérique réservé par Windows"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Duplicate target name in batch"
-msgstr ""
+msgstr "Nom de destination en double dans le lot"
 #: crates/glint-views/src/dialogs/batch_rename/engine.rs
 msgid "Already exists in folder"
-msgstr ""
+msgstr "Existe déjà dans le dossier"
 #: crates/glint-views/src/dialogs/batch_rename/model.rs
 msgid "Renamed {what} in {time}"
-msgstr ""
+msgstr "{what} renommé en {time}"
 #: crates/glint-views/src/dialogs/batch_rename/quick.rs
 msgid "Couldn't read the items' labels and tags: {reason}"
-msgstr ""
+msgstr "Impossible de lire les étiquettes et marques des éléments : {reason}"
 #: crates/glint-views/src/dialogs/batch_rename/quick.rs
 msgid "The names are like that already"
-msgstr ""
+msgstr "Les noms sont déjà identiques"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "Checking the files {name} lists…"
-msgstr ""
+msgstr "Vérification des fichiers répertoriés par {name}…"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "Couldn't check the files"
-msgstr ""
+msgstr "Impossible de vérifier les fichiers"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "Nothing to check"
-msgstr ""
+msgstr "Rien à vérifier"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{name} lists no files Glint could check"
-msgstr ""
+msgstr "{name} ne répertorie aucun fichier que Glint puisse vérifier"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "The file matches {name}"
-msgstr ""
+msgstr "Le fichier correspond à {name}"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "All {files} match {name}"
-msgstr ""
+msgstr "Tous les fichiers {files} correspondent à {name}"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "The file matches {name}."
-msgstr ""
+msgstr "Le fichier correspond à {name}."
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "All {files} match {name}."
-msgstr ""
+msgstr "Tous les fichiers {files} correspondent à {name}."
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{n} line wasn't checked"
-msgstr ""
+msgstr "{n} ligne n’a pas été vérifiée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{n} lines weren't checked"
-msgstr ""
+msgstr "{n} lignes n’ont pas été vérifiées"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "Checksums match"
-msgstr ""
+msgstr "Les sommes de contrôle correspondent"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{n} file doesn't match: {names}"
-msgstr ""
+msgstr "{n} fichier ne correspond pas : {names}"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{n} files don't match: {names}"
-msgstr ""
+msgstr "{n} fichiers ne correspondent pas : {names}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{n} file is missing: {names}"
-msgstr ""
+msgstr "{n} fichier manquant : {names}"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{n} files are missing: {names}"
-msgstr ""
+msgstr "{n} fichiers manquants : {names}"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{files} couldn't be read: {names}"
-msgstr ""
+msgstr "Impossible de lire {files} : {names}"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "No file matches"
-msgstr ""
+msgstr "Aucun fichier ne correspond"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{n} file matches"
-msgstr ""
+msgstr "{n} fichier correspond"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "{n} files match"
-msgstr ""
+msgstr "{n} fichiers correspondent"
 #: crates/glint-views/src/dialogs/check_sums.rs
 msgid "Checksums don't all match"
-msgstr ""
+msgstr "Les sommes de contrôle ne correspondent pas toutes"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Change folder…"
-msgstr ""
+msgstr "Changer de dossier…"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Clean up another folder"
-msgstr ""
+msgstr "Nettoyer un autre dossier"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 #: crates/glint-views/src/dialogs/history/chrome.rs
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 #: crates/glint-views/src/dialogs/versions.rs
 #: crates/glint-views/src/dialogs/xray.rs
 msgid "Refresh (F5)"
-msgstr ""
+msgstr "Actualiser (F5)"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "What to look for"
-msgstr ""
+msgstr "Éléments à rechercher"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Minimum size"
-msgstr ""
+msgstr "Taille minimale"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Descending: press for ascending"
-msgstr ""
+msgstr "Décroissant : cliquer pour passer en croissant"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Ascending: press for descending"
-msgstr ""
+msgstr "Croissant : cliquer pour passer en décroissant"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Search the results by path"
-msgstr ""
+msgstr "Rechercher dans les résultats par chemin"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Show everything"
-msgstr ""
+msgstr "Tout afficher"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "List everything found: {n} more than is listed"
-msgstr ""
+msgstr "Afficher tous les résultats : {n} de plus que la liste"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Recycle"
-msgstr ""
+msgstr "Mettre à la Corbeille"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Recycle {count} · {size}"
-msgstr ""
+msgstr "Mettre {count} éléments à la Corbeille · {size}"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Recycle {what}"
-msgstr ""
+msgstr "Mettre {what} à la Corbeille"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid ""
 "There is no Recycle Bin on this drive: they can't be restored afterwards"
@@ -13878,107 +13878,107 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Select none"
-msgstr ""
+msgstr "Ne rien sélectionner"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Check for folders that are now empty"
-msgstr ""
+msgstr "Rechercher les dossiers désormais vides"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid ""
 "Looks below this folder for folders that are empty now, after the recycle"
 msgstr ""
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Stop ignoring it"
-msgstr ""
+msgstr "Ne plus l’ignorer"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Move {what} ({size}) to the Recycle Bin?"
-msgstr ""
+msgstr "Déplacer {what} ({size}) vers la Corbeille ?"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 #: crates/glint-views/src/notices.rs
 msgid "Move {what} to the Recycle Bin?"
-msgstr ""
+msgstr "Déplacer {what} vers la Corbeille ?"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 #: crates/glint-views/src/notices.rs
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "Move to the Recycle Bin"
-msgstr ""
+msgstr "Déplacer vers la Corbeille"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 #: crates/glint-views/src/notices.rs
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "Move"
-msgstr ""
+msgstr "Déplacer"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "{chosen} of {total} chosen"
-msgstr ""
+msgstr "{chosen} sur {total} sélectionnés"
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "{chosen} of {total} chosen · {chosen_size} of {total_size}"
-msgstr ""
+msgstr "{chosen} sur {total} sélectionnés · {chosen_size} sur {total_size}"
 #: crates/glint-views/src/dialogs/cleanup/dialog/lines.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Ignore this folder"
-msgstr ""
+msgstr "Ignorer ce dossier"
 #: crates/glint-views/src/dialogs/cleanup/dialog/lines.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Ignore this file"
-msgstr ""
+msgstr "Ignorer ce fichier"
 #: crates/glint-views/src/dialogs/cleanup/dialog/lines.rs
 msgid "Found"
-msgstr ""
+msgstr "Trouvé"
 #: crates/glint-views/src/dialogs/cleanup/dialog/lines.rs
 msgid "{n} chosen"
-msgstr ""
+msgstr "{n} sélectionnés"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Stopping…"
-msgstr ""
+msgstr "Arrêt…"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Look again"
-msgstr ""
+msgstr "Rechercher de nouveau"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Couldn't look below “{folder}”: {reason}"
-msgstr ""
+msgstr "Impossible d’examiner le contenu de « {folder} » : {reason}"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Couldn't look below “{folder}”"
-msgstr ""
+msgstr "Impossible d’examiner le contenu de « {folder} »"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 #: crates/glint-views/src/dialogs/history/chrome.rs
 #: crates/glint-views/src/dialogs/timeline/bodies.rs
 msgid "Nothing matches"
-msgstr ""
+msgstr "Aucune correspondance"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "No file or folder has “{query}” in its path."
-msgstr ""
+msgstr "Aucun fichier ou dossier ne contient « {query} » dans son chemin."
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Deleted {what} for good"
-msgstr ""
+msgstr "{what} supprimé définitivement"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Recycled {what}"
-msgstr ""
+msgstr "{what} déplacé vers la Corbeille"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Deleted {what} for good · {size}"
-msgstr ""
+msgstr "{what} supprimé définitivement · {size}"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Recycled {what} · {size}"
-msgstr ""
+msgstr "{what} déplacé vers la Corbeille · {size}"
 #. a count of one: {n} is 1
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "{n} stayed; still chosen"
-msgstr ""
+msgstr "{n} conservés ; toujours sélectionnés"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Measuring sizes…"
-msgstr ""
+msgstr "Calcul des tailles…"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Finishing…"
-msgstr ""
+msgstr "Finalisation…"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Looking below “{folder}”…"
-msgstr ""
+msgstr "Examen du contenu de « {folder} »…"
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Looked through in {time}."
-msgstr ""
+msgstr "Analyse terminée en {time}."
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Looked through in {time}; {n} file a program has open was left out."
-msgstr ""
+msgstr "Analyse terminée en {time} ; {n} fichier ouvert par un programme a été ignoré."
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Looked through in {time}; {n} files a program has open were left out."
