@@ -15998,40 +15998,40 @@ msgid "Couldn't copy the marks"
 msgstr "Impossible de copier les marques"
 #: crates/glint-views/src/marking.rs
 msgid "Copy an item's marks first (More → Marks → Copy marks)."
-msgstr ""
+msgstr "Copiez d’abord les marques d’un élément (Plus → Marques → Copier les marques)."
 #: crates/glint-views/src/marking.rs
 msgid "There are no marks on the clipboard"
-msgstr ""
+msgstr "Aucune marque dans le presse-papiers"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't pin it"
-msgstr ""
+msgstr "Impossible de l’épingler"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't unpin it"
-msgstr ""
+msgstr "Impossible de le désépingler"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't rename it in the sidebar"
-msgstr ""
+msgstr "Impossible de le renommer dans la barre latérale"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't move it in the sidebar"
-msgstr ""
+msgstr "Impossible de le déplacer dans la barre latérale"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't save the search"
-msgstr ""
+msgstr "Impossible d’enregistrer la recherche"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't remove the saved search"
-msgstr ""
+msgstr "Impossible de supprimer la recherche enregistrée"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't delete the workspace"
-msgstr ""
+msgstr "Impossible de supprimer l’espace de travail"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't save the connection"
-msgstr ""
+msgstr "Impossible d’enregistrer la connexion"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't remove the connection"
-msgstr ""
+msgstr "Impossible de supprimer la connexion"
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't remove it from the recent searches"
-msgstr ""
+msgstr "Impossible de le retirer des recherches récentes"
 #: crates/glint-views/src/notices/kept.rs
 msgid ""
 "Pins, saved searches, workspaces, connections and recent searches are kept "
@@ -16040,451 +16040,451 @@ msgstr ""
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the copy of {n} item"
-msgstr ""
+msgstr "Copie de {n} item annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the copy of {n} items"
-msgstr ""
+msgstr "Copie de {n} items annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the move of {n} item"
-msgstr ""
+msgstr "Déplacement de {n} item annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the move of {n} items"
-msgstr ""
+msgstr "Déplacement de {n} items annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the sync of {n} item"
-msgstr ""
+msgstr "Synchronisation de {n} item annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the sync of {n} items"
-msgstr ""
+msgstr "Synchronisation de {n} items annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the restore of {n} item"
-msgstr ""
+msgstr "Restauration de {n} item annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the restore of {n} items"
-msgstr ""
+msgstr "Restauration de {n} items annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the deletion of {n} item"
-msgstr ""
+msgstr "Suppression de {n} item annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the deletion of {n} items"
-msgstr ""
+msgstr "Suppression de {n} items annulée"
 #. said once Undo (Ctrl+Z) has taken back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the rename to “{name}”"
-msgstr ""
+msgstr "Renommage en « {name} » annulé"
 #. said once Undo (Ctrl+Z) has taken back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the paste of “{name}”"
-msgstr ""
+msgstr "Collage de « {name} » annulé"
 #. said once Undo (Ctrl+Z) has taken back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the new folder “{name}”"
-msgstr ""
+msgstr "Création du dossier « {name} » annulée"
 #. said once Undo (Ctrl+Z) has taken back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the new file “{name}”"
-msgstr ""
+msgstr "Création du fichier « {name} » annulée"
 #. said once Undo (Ctrl+Z) has taken back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the link “{name}”"
-msgstr ""
+msgstr "Création du lien « {name} » annulée"
 #. said once Undo (Ctrl+Z) has taken back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the extraction of “{name}”"
-msgstr ""
+msgstr "Extraction de « {name} » annulée"
 #. said once Undo (Ctrl+Z) has taken back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the compression into “{name}”"
-msgstr ""
+msgstr "Compression dans « {name} » annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the conversion of {n} file to UTF-8"
-msgstr ""
+msgstr "Conversion de {n} fichier en UTF-8 annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the conversion of {n} files to UTF-8"
-msgstr ""
+msgstr "Conversion de {n} fichiers en UTF-8 annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the rename of {n} item"
-msgstr ""
+msgstr "Renommage de {n} élément annulé"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the rename of {n} items"
-msgstr ""
+msgstr "Renommage de {n} éléments annulé"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the label of {n} item"
-msgstr ""
+msgstr "Étiquetage de {n} élément annulé"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the label of {n} items"
-msgstr ""
+msgstr "Étiquetage de {n} éléments annulé"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the tags of {n} item"
-msgstr ""
+msgstr "Modification des étiquettes de {n} élément annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the tags of {n} items"
-msgstr ""
+msgstr "Modification des étiquettes de {n} éléments annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the comment of {n} item"
-msgstr ""
+msgstr "Modification du commentaire de {n} élément annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the comment of {n} items"
-msgstr ""
+msgstr "Modification des commentaires de {n} éléments annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the marks of {n} item"
-msgstr ""
+msgstr "Modification des marques de {n} élément annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the marks of {n} items"
-msgstr ""
+msgstr "Modification des marques de {n} éléments annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the import of {n} item"
-msgstr ""
+msgstr "Importation de {n} élément annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the import of {n} items"
-msgstr ""
+msgstr "Importation de {n} éléments annulée"
 #. said once Undo (Ctrl+Z) has taken back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid the import of labels"
-msgstr ""
+msgstr "Importation des étiquettes annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid what “{name}” did with {n} item"
-msgstr ""
+msgstr "Action de « {name} » sur {n} élément annulée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undid what “{name}” did with {n} items"
-msgstr ""
+msgstr "Action de « {name} » sur {n} éléments annulée"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the copy of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler la copie de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the copy of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler la copie de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the move of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler la déplacement de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the move of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler la déplacement de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the sync of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler la synchronisation de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the sync of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler la synchronisation de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the restore of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler la restauration de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the restore of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler la restauration de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the deletion of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler la suppression de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the deletion of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler la suppression de {n} items"
 #. the title of an error, when Undo (Ctrl+Z) couldn't take back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the rename to “{name}”"
-msgstr ""
+msgstr "Impossible d’annuler le renommage en « {name} »"
 #. the title of an error, when Undo (Ctrl+Z) couldn't take back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the paste of “{name}”"
-msgstr ""
+msgstr "Impossible d’annuler le collage de « {name} »"
 #. the title of an error, when Undo (Ctrl+Z) couldn't take back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the new folder “{name}”"
-msgstr ""
+msgstr "Impossible d’annuler la création du dossier « {name} »"
 #. the title of an error, when Undo (Ctrl+Z) couldn't take back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the new file “{name}”"
-msgstr ""
+msgstr "Impossible d’annuler la création du fichier « {name} »"
 #. the title of an error, when Undo (Ctrl+Z) couldn't take back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the link “{name}”"
-msgstr ""
+msgstr "Impossible d’annuler la création du lien « {name} »"
 #. the title of an error, when Undo (Ctrl+Z) couldn't take back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the extraction of “{name}”"
-msgstr ""
+msgstr "Impossible d’annuler l’extraction de « {name} »"
 #. the title of an error, when Undo (Ctrl+Z) couldn't take back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the compression into “{name}”"
-msgstr ""
+msgstr "Impossible d’annuler la compression dans « {name} »"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the conversion of {n} file to UTF-8"
-msgstr ""
+msgstr "Impossible d’annuler la conversion de {n} fichier en UTF-8"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the conversion of {n} files to UTF-8"
-msgstr ""
+msgstr "Impossible d’annuler la conversion de {n} fichiers en UTF-8"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the rename of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler le renommage de {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the rename of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler le renommage de {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the label of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler l’étiquetage de {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the label of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler l’étiquetage de {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the tags of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler la modification des étiquettes de {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the tags of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler la modification des étiquettes de {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the comment of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler la modification du commentaire de {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the comment of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler la modification des commentaires de {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the marks of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler la modification des marques de {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the marks of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler la modification des marques de {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the import of {n} item"
-msgstr ""
+msgstr "Impossible d’annuler l’importation de {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the import of {n} items"
-msgstr ""
+msgstr "Impossible d’annuler l’importation de {n} éléments"
 #. the title of an error, when Undo (Ctrl+Z) couldn't take back what was done. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo the import of labels"
-msgstr ""
+msgstr "Impossible d’annuler l’importation des étiquettes"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo what “{name}” did with {n} item"
-msgstr ""
+msgstr "Impossible d’annuler l’action de « {name} » sur {n} élément"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Couldn't undo what “{name}” did with {n} items"
-msgstr ""
+msgstr "Impossible d’annuler l’action de « {name} » sur {n} éléments"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the copy of {n} item…"
-msgstr ""
+msgstr "Annulation de la copie de {n} item…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the copy of {n} items…"
-msgstr ""
+msgstr "Annulation de la copie de {n} items…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the move of {n} item…"
-msgstr ""
+msgstr "Annulation de la déplacement de {n} item…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the move of {n} items…"
-msgstr ""
+msgstr "Annulation de la déplacement de {n} items…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the sync of {n} item…"
-msgstr ""
+msgstr "Annulation de la synchronisation de {n} item…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the sync of {n} items…"
-msgstr ""
+msgstr "Annulation de la synchronisation de {n} items…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the restore of {n} item…"
-msgstr ""
+msgstr "Annulation de la restauration de {n} item…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the restore of {n} items…"
-msgstr ""
+msgstr "Annulation de la restauration de {n} items…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the deletion of {n} item…"
-msgstr ""
+msgstr "Annulation de la suppression de {n} item…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the deletion of {n} items…"
-msgstr ""
+msgstr "Annulation de la suppression de {n} items…"
 #. shown while Undo (Ctrl+Z) takes back what was done, when that takes a while. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the rename to “{name}”…"
-msgstr ""
+msgstr "Annulation du renommage en « {name} »…"
 #. shown while Undo (Ctrl+Z) takes back what was done, when that takes a while. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the paste of “{name}”…"
-msgstr ""
+msgstr "Annulation du collage de « {name} »…"
 #. shown while Undo (Ctrl+Z) takes back what was done, when that takes a while. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the new folder “{name}”…"
-msgstr ""
+msgstr "Annulation de la création du dossier « {name} »…"
 #. shown while Undo (Ctrl+Z) takes back what was done, when that takes a while. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the new file “{name}”…"
-msgstr ""
+msgstr "Annulation de la création du fichier « {name} »…"
 #. shown while Undo (Ctrl+Z) takes back what was done, when that takes a while. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the link “{name}”…"
-msgstr ""
+msgstr "Annulation de la création du lien « {name} »…"
 #. shown while Undo (Ctrl+Z) takes back what was done, when that takes a while. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the extraction of “{name}”…"
-msgstr ""
+msgstr "Annulation de l’extraction de « {name} »…"
 #. shown while Undo (Ctrl+Z) takes back what was done, when that takes a while. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the compression into “{name}”…"
-msgstr ""
+msgstr "Annulation de la compression dans « {name} »…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the conversion of {n} file to UTF-8…"
-msgstr ""
+msgstr "Annulation de la conversion de {n} fichier en UTF-8…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the conversion of {n} files to UTF-8…"
-msgstr ""
+msgstr "Annulation de la conversion de {n} fichiers en UTF-8…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the rename of {n} item…"
-msgstr ""
+msgstr "Annulation du renommage de {n} élément…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the rename of {n} items…"
-msgstr ""
+msgstr "Annulation du renommage de {n} éléments…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the label of {n} item…"
-msgstr ""
+msgstr "Annulation de l’étiquetage de {n} élément…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the label of {n} items…"
-msgstr ""
+msgstr "Annulation de l’étiquetage de {n} éléments…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the tags of {n} item…"
-msgstr ""
+msgstr "Annulation de la modification des étiquettes de {n} élément…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the tags of {n} items…"
-msgstr ""
+msgstr "Annulation de la modification des étiquettes de {n} éléments…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the comment of {n} item…"
-msgstr ""
+msgstr "Annulation de la modification du commentaire de {n} élément…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the comment of {n} items…"
-msgstr ""
+msgstr "Annulation de la modification des commentaires de {n} éléments…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the marks of {n} item…"
-msgstr ""
+msgstr "Annulation de la modification des marques de {n} élément…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the marks of {n} items…"
-msgstr ""
+msgstr "Annulation de la modification des marques de {n} éléments…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the import of {n} item…"
-msgstr ""
+msgstr "Annulation de l’importation de {n} élément…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the import of {n} items…"
-msgstr ""
+msgstr "Annulation de l’importation de {n} éléments…"
 #. shown while Undo (Ctrl+Z) takes back what was done, when that takes a while. {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing the import of labels…"
-msgstr ""
+msgstr "Annulation de l’importation des étiquettes…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing what “{name}” did with {n} item…"
-msgstr ""
+msgstr "Annulation de l’action de « {name} » sur {n} élément…"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undoing what “{name}” did with {n} items…"
-msgstr ""
+msgstr "Annulation de l’action de « {name} » sur {n} éléments…"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the copy of {n} item"
-msgstr ""
+msgstr "Annuler la copie de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the copy of {n} items"
-msgstr ""
+msgstr "Annuler la copie de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the move of {n} item"
-msgstr ""
+msgstr "Annuler la déplacement de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the move of {n} items"
-msgstr ""
+msgstr "Annuler la déplacement de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the sync of {n} item"
-msgstr ""
+msgstr "Annuler la synchronisation de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the sync of {n} items"
-msgstr ""
+msgstr "Annuler la synchronisation de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the restore of {n} item"
-msgstr ""
+msgstr "Annuler la restauration de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the restore of {n} items"
-msgstr ""
+msgstr "Annuler la restauration de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the deletion of {n} item"
-msgstr ""
+msgstr "Annuler la suppression de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the deletion of {n} items"
-msgstr ""
+msgstr "Annuler la suppression de {n} items"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the rename to “{name}”"
@@ -16524,51 +16524,51 @@ msgstr ""
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the rename of {n} item"
-msgstr ""
+msgstr "Annuler du renommage de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the rename of {n} items"
-msgstr ""
+msgstr "Annuler du renommage de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the label of {n} item"
-msgstr ""
+msgstr "Annuler de l’étiquetage de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the label of {n} items"
-msgstr ""
+msgstr "Annuler de l’étiquetage de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the tags of {n} item"
-msgstr ""
+msgstr "Annuler de modification des étiquettes de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the tags of {n} items"
-msgstr ""
+msgstr "Annuler de modification des étiquettes de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the comment of {n} item"
-msgstr ""
+msgstr "Annuler de modification du commentaire de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the comment of {n} items"
-msgstr ""
+msgstr "Annuler de modification du commentaire de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the marks of {n} item"
-msgstr ""
+msgstr "Annuler de modification des marques de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the marks of {n} items"
-msgstr ""
+msgstr "Annuler de modification des marques de {n} items"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the import of {n} item"
-msgstr ""
+msgstr "Annuler de l’importation de {n} item"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the import of {n} items"
-msgstr ""
+msgstr "Annuler de l’importation de {n} items"
 #. a command that takes back what was done (Ctrl+Z). {n} is a count of items or files, {name} a file's or folder's name.
 #: crates/glint-views/src/notices/undo.rs
 msgid "Undo the import of labels"
