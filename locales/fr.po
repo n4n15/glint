@@ -12984,30 +12984,30 @@ msgstr "Déplacement en cours"
 #. a button that makes up other themes in the place of those that are shown.
 #: crates/glint-views/src/components/theme_gallery/foot.rs
 msgid "Others"
-msgstr ""
+msgstr "Autres"
 #: crates/glint-views/src/components/theme_gallery/foot.rs
 #: crates/glint-views/src/components/theme_gallery/menu.rs
 msgid "Order of the themes"
-msgstr ""
+msgstr "Ordre des thèmes"
 #: crates/glint-views/src/components/theme_gallery/foot.rs
 #: crates/glint-views/src/components/time_machine/draw.rs
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "All"
-msgstr ""
+msgstr "Tous"
 #: crates/glint-views/src/components/theme_gallery/foot.rs
 msgid "Saved themes"
-msgstr ""
+msgstr "Thèmes enregistrés"
 #: crates/glint-views/src/components/theme_gallery/foot.rs
 msgid "Favorites"
-msgstr ""
+msgstr "Favoris"
 #. the themes that were on in the last weeks.
 #: crates/glint-views/src/components/theme_gallery/foot.rs
 msgid "Worn lately"
-msgstr ""
+msgstr "Utilisés récemment"
 #. the name on a poster that has no theme yet. Whoever presses it makes one.
 #: crates/glint-views/src/components/theme_gallery/ideas.rs
 msgid "Make your own"
-msgstr ""
+msgstr "Créer le vôtre"
 #: crates/glint-views/src/components/theme_gallery/ideas.rs
 msgid ""
 "Glint can think of some for you. Keep the one you like, or change it in the "
@@ -13017,110 +13017,110 @@ msgstr ""
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 #: crates/glint-views/src/components/theme_gallery/room.rs
 msgid "Try it on"
-msgstr ""
+msgstr "Essayer"
 #: crates/glint-views/src/components/theme_gallery/menu.rs
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "Show its page on the web"
-msgstr ""
+msgstr "Afficher sa page sur le Web"
 #: crates/glint-views/src/components/theme_gallery/menu.rs
 #: crates/glint-views/src/components/theme_gallery/room.rs
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "Submit to the gallery"
-msgstr ""
+msgstr "Proposer à la galerie"
 #: crates/glint-views/src/components/theme_gallery/menu.rs
 msgid "Deleted {name}"
-msgstr ""
+msgstr "{name} supprimé"
 #: crates/glint-views/src/components/theme_gallery/mod.rs
 #: crates/glint-views/src/components/theme_gallery/title.rs
 msgid "Search the themes"
-msgstr ""
+msgstr "Rechercher des thèmes"
 #. over the theme that the gallery shows large, another one every day.
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "Theme of the day"
-msgstr ""
+msgstr "Thème du jour"
 #. over a theme that Glint has made up this moment.
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "Thought of just now"
-msgstr ""
+msgstr "Créé à l’instant"
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "On since {date}"
-msgstr ""
+msgstr "Activé depuis le {date}"
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "No theme is like that"
-msgstr ""
+msgstr "Aucun thème ne correspond"
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "{name} by {author}"
-msgstr ""
+msgstr "{name} par {author}"
 #. of a theme that has come to the community's list since the gallery was open last.
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "Just added"
-msgstr ""
+msgstr "Ajouté récemment"
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "One of your favorites"
-msgstr ""
+msgstr "L’un de vos favoris"
 #. a button. It shows themes that Glint makes up itself.
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "See some ideas"
-msgstr ""
+msgstr "Voir quelques idées"
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 #: crates/glint-views/src/components/theme_gallery/room.rs
 msgid "by {author}"
-msgstr ""
+msgstr "par {author}"
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "Remove from your favorites"
-msgstr ""
+msgstr "Retirer des favoris"
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "Add to your favorites"
-msgstr ""
+msgstr "Ajouter aux favoris"
 #: crates/glint-views/src/components/theme_gallery/room.rs
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "The previous theme"
-msgstr ""
+msgstr "Thème précédent"
 #: crates/glint-views/src/components/theme_gallery/room.rs
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "The next theme"
-msgstr ""
+msgstr "Thème suivant"
 #. when a theme came to the community's list, after who made it: "by Ada · added Oct 3, 2026".
 #: crates/glint-views/src/components/theme_gallery/room.rs
 msgid "added {date}"
-msgstr ""
+msgstr "ajouté le {date}"
 #. over the half of a picture with Glint as it looks now. The other half is in another theme.
 #: crates/glint-views/src/components/theme_gallery/stage.rs
 msgid "Now"
-msgstr ""
+msgstr "Maintenant"
 #. the line between the halves of a picture. It can be moved.
 #: crates/glint-views/src/components/theme_gallery/stage.rs
 msgid "The line between the two"
-msgstr ""
+msgstr "La transition entre les deux"
 #: crates/glint-views/src/components/theme_gallery/stage.rs
 msgid "Light or dark"
-msgstr ""
+msgstr "Clair ou sombre"
 #. the light and the dark side of a theme, both at once.
 #: crates/glint-views/src/components/theme_gallery/stage.rs
 msgid "Both"
-msgstr ""
+msgstr "Les deux"
 #: crates/glint-views/src/components/theme_gallery/stage.rs
 msgid "Beside mine"
-msgstr ""
+msgstr "À côté du mien"
 #: crates/glint-views/src/components/theme_gallery/stage.rs
 msgid "What the picture shows"
-msgstr ""
+msgstr "Ce que montre l’image"
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "Show the themes with “{word}”"
-msgstr ""
+msgstr "Afficher les thèmes contenant « {word} »"
 #. a button. All parts of the theme are taken again, after some were left out or changed.
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "All of it again"
-msgstr ""
+msgstr "Tout rétablir"
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "What it is made of"
-msgstr ""
+msgstr "De quoi il est composé"
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "Any part of it can be taken from another theme."
-msgstr ""
+msgstr "Chaque élément peut provenir d’un autre thème."
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "What it changes"
-msgstr ""
+msgstr "Ce qu’il modifie"
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid ""
 "Untick what is to stay as you have it, or take a part from another theme."
@@ -13128,24 +13128,24 @@ msgstr ""
 #. a part of the theme, such as its colors, is taken from the other one that is named.
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "From {name}"
-msgstr ""
+msgstr "Depuis {name}"
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "Stays as you have it"
-msgstr ""
+msgstr "Conserver tel quel"
 #. a part of the theme, such as its shapes, that is as Glint has it before anything is changed.
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "As Glint comes"
-msgstr ""
+msgstr "Valeur par défaut de Glint"
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "As you have it"
-msgstr ""
+msgstr "Selon votre configuration"
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "Take it from another theme"
-msgstr ""
+msgstr "Reprendre depuis un autre thème"
 #. over other themes that are like the one that is shown.
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "More like it"
-msgstr ""
+msgstr "Similaires"
 #: crates/glint-views/src/components/theme_gallery/title.rs
 msgid ""
 "The community's themes can't be reached: these are from the last time. Press "
@@ -13154,51 +13154,51 @@ msgstr ""
 #: crates/glint-views/src/components/theme_gallery/title.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Community"
-msgstr ""
+msgstr "Communauté"
 #. themes that Glint makes up by itself, of the words that were typed or by chance.
 #: crates/glint-views/src/components/theme_gallery/title.rs
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "Ideas"
-msgstr ""
+msgstr "Idées"
 #. said where somebody changed the look that they were only trying on: it isn't taken off again.
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "The look you have now stays on"
-msgstr ""
+msgstr "L’apparence actuelle reste activée"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "{name} is on, and saved with your themes"
-msgstr ""
+msgstr "{name} est activé et enregistré parmi vos thèmes"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "{name} is on"
-msgstr ""
+msgstr "{name} est activé"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 #: crates/glint-views/src/components/theme_gallery/whole.rs
 msgid "Couldn't get the drawings of {name}"
-msgstr ""
+msgstr "Impossible de récupérer les dessins de {name}"
 #. a button that shows how Glint looked before the theme was tried on.
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "How it was"
-msgstr ""
+msgstr "État précédent"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Shows how it was before (F8)"
-msgstr ""
+msgstr "Affiche l’état précédent (F8)"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "See it in the light"
-msgstr ""
+msgstr "Afficher en mode clair"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "See it in the dark"
-msgstr ""
+msgstr "Afficher en mode sombre"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Make the bar larger (F9)"
-msgstr ""
+msgstr "Agrandir la barre (F9)"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Make the bar smaller (F9)"
-msgstr ""
+msgstr "Réduire la barre (F9)"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "The bar's size"
-msgstr ""
+msgstr "Taille de la barre"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "How it was before"
-msgstr ""
+msgstr "État antérieur"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid ""
 "Trying it on. Use Glint as you like: it comes off again unless you keep it."
@@ -13206,81 +13206,81 @@ msgstr ""
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 #: crates/glint-views/src/components/theme_gallery/whole.rs
 msgid "Getting its drawings…"
-msgstr ""
+msgstr "Récupération de ses dessins…"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Its drawings can't be reached just now"
-msgstr ""
+msgstr "Ses dessins sont momentanément inaccessibles"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Put it back as it was"
-msgstr ""
+msgstr "Rétablir l’état précédent"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Take it off"
-msgstr ""
+msgstr "Désactiver"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Back to the look from before (Esc)"
-msgstr ""
+msgstr "Revenir à l’apparence précédente (Échap)"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Keep it"
-msgstr ""
+msgstr "Conserver"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "Keep it (Enter)"
-msgstr ""
+msgstr "Conserver (Entrée)"
 #: crates/glint-views/src/components/theme_gallery/trial.rs
 msgid "The theme you are trying on"
-msgstr ""
+msgstr "Thème que vous essayez"
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "Getting the themes…"
-msgstr ""
+msgstr "Récupération des thèmes…"
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "The community's themes can't be reached"
-msgstr ""
+msgstr "Les thèmes de la communauté sont inaccessibles"
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "No themes are here yet"
-msgstr ""
+msgstr "Aucun thème pour le moment"
 #. Glint is making up themes.
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "Thinking of some…"
-msgstr ""
+msgstr "Recherche d’idées…"
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "None of yours is called that"
-msgstr ""
+msgstr "Aucun de vos thèmes ne porte ce nom"
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "Press the heart of a theme, and it hangs here"
-msgstr ""
+msgstr "Cliquez sur le cœur d’un thème pour l’ajouter ici"
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "Themes that you wore for a day or longer hang here"
-msgstr ""
+msgstr "Les thèmes que vous avez utilisés pendant au moins une journée apparaissent ici"
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "Make a look and save it, and it hangs here"
-msgstr ""
+msgstr "Créez une apparence et enregistrez-la pour la retrouver ici"
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "See some ideas instead"
-msgstr ""
+msgstr "Voir plutôt quelques idées"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/theme_gallery/works.rs
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "{n} download"
-msgstr ""
+msgstr "{n} téléchargement"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/theme_gallery/works.rs
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "{n} downloads"
-msgstr ""
+msgstr "{n} téléchargements"
 #: crates/glint-views/src/components/theme_gallery/works.rs
 msgid "{downloads}, {n} this week"
-msgstr ""
+msgstr "{downloads}, {n} cette semaine"
 #: crates/glint-views/src/components/theme_gallery/works.rs
 msgid "As it is now"
-msgstr ""
+msgstr "Tel quel"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Not ready"
-msgstr ""
+msgstr "Pas prêt"
 #. a phone, a camera or a music player that is plugged in.
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Portable device"
-msgstr ""
+msgstr "Appareil portable"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid ""
 "Turn on instant search to find files on every drive in milliseconds and see "
@@ -13288,78 +13288,78 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Instant search is starting…"
-msgstr ""
+msgstr "Démarrage de la recherche instantanée…"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "{volume} couldn't be indexed"
-msgstr ""
+msgstr "Impossible d’indexer {volume}"
 #: crates/glint-views/src/components/this_pc/mod.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Retry"
-msgstr ""
+msgstr "Réessayer"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Don't offer this again"
-msgstr ""
+msgstr "Ne plus proposer cette option"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Don't offer this again (Settings → Instant search)"
-msgstr ""
+msgstr "Ne plus proposer cette option (Paramètres → Recherche instantanée)"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Devices and drives"
-msgstr ""
+msgstr "Périphériques et lecteurs"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Total: {used} used of {capacity}"
-msgstr ""
+msgstr "Total : {used} utilisés sur {capacity}"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "{free} free"
-msgstr ""
+msgstr "{free} libres"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Safely ejected {name}"
-msgstr ""
+msgstr "{name} éjecté en toute sécurité"
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Couldn't eject {name}"
-msgstr ""
+msgstr "Impossible d’éjecter {name}"
 #: crates/glint-views/src/components/this_pc/tiles.rs
 msgid "Windows Subsystem for Linux distribution"
-msgstr ""
+msgstr "Distribution du sous-système Windows pour Linux"
 #: crates/glint-views/src/components/this_pc/tiles.rs
 msgid "Map disk usage"
-msgstr ""
+msgstr "Cartographier l’utilisation du disque"
 #: crates/glint-views/src/components/time_machine/draw.rs
 #: crates/glint-views/src/components/time_machine/mod.rs
 msgid "Time Machine"
-msgstr ""
+msgstr "Time Machine"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Older snapshot"
-msgstr ""
+msgstr "Instantané précédent"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Older snapshot (Left arrow)"
-msgstr ""
+msgstr "Instantané précédent (flèche gauche)"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Newer snapshot"
-msgstr ""
+msgstr "Instantané suivant"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Newer snapshot (Right arrow)"
-msgstr ""
+msgstr "Instantané suivant (flèche droite)"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Scanning snapshots…"
-msgstr ""
+msgstr "Analyse des instantanés…"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Still looking for more…"
-msgstr ""
+msgstr "Recherche d’autres éléments…"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Time Machine position"
-msgstr ""
+msgstr "Position dans Time Machine"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Timeline"
-msgstr ""
+msgstr "Chronologie"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "{deleted} deleted · {modified} modified · {unchanged} unchanged"
-msgstr ""
+msgstr "{deleted} supprimés · {modified} modifiés · {unchanged} inchangés"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Changes only"
-msgstr ""
+msgstr "Modifications uniquement"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Reading snapshot…"
-msgstr ""
+msgstr "Lecture de l’instantané…"
 #: crates/glint-views/src/components/time_machine/draw.rs
 #: crates/glint-views/src/dialogs/versions.rs
 msgid ""
@@ -13369,125 +13369,125 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "No past versions yet"
-msgstr ""
+msgstr "Aucune version antérieure pour le moment"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "No matching items in this snapshot"
-msgstr ""
+msgstr "Aucun élément correspondant dans cet instantané"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Switch filters or pick another point on the timeline above."
-msgstr ""
+msgstr "Modifiez les filtres ou choisissez un autre point sur la chronologie ci-dessus."
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Quick Look {name}"
-msgstr ""
+msgstr "Coup d’œil {name}"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Quick Look (Space)"
-msgstr ""
+msgstr "Coup d’œil (Espace)"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Compare {name} with today"
-msgstr ""
+msgstr "Comparer {name} avec aujourd’hui"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Restore {name}"
-msgstr ""
+msgstr "Restaurer {name}"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Windows Restore"
-msgstr ""
+msgstr "Restauration Windows"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Journal"
-msgstr ""
+msgstr "Journal"
 #: crates/glint-views/src/components/time_machine/draw.rs
 msgid "Deleted since"
-msgstr ""
+msgstr "Supprimé depuis"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} minute ago"
-msgstr ""
+msgstr "Il y a {n} minute"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} minutes ago"
-msgstr ""
+msgstr "Il y a {n} minutes"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} hour ago"
-msgstr ""
+msgstr "Il y a {n} heure"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} hours ago"
-msgstr ""
+msgstr "Il y a {n} heures"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} day ago"
-msgstr ""
+msgstr "Il y a {n} jour"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} days ago"
-msgstr ""
+msgstr "Il y a {n} jours"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} month ago"
-msgstr ""
+msgstr "Il y a {n} mois"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} months ago"
-msgstr ""
+msgstr "Il y a {n} mois"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} year ago"
-msgstr ""
+msgstr "Il y a {n} an"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "{n} years ago"
-msgstr ""
+msgstr "Il y a {n} ans"
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "Restore point"
-msgstr ""
+msgstr "Point de restauration"
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "Shadow copy"
-msgstr ""
+msgstr "Copie instantanée"
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "Journal activity"
-msgstr ""
+msgstr "Activité du journal"
 #. a stop on the Time Machine's rail as a screen reader names it, with its drive.
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "Windows restore point of {drive}"
-msgstr ""
+msgstr "Point de restauration Windows de {drive}"
 #. a stop on the Time Machine's rail as a screen reader names it, with its drive.
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "Windows shadow copy of {drive}"
-msgstr ""
+msgstr "Copie instantanée Windows de {drive}"
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "Journal activity, {changes}"
-msgstr ""
+msgstr "Activité du journal, {changes}"
 #: crates/glint-views/src/components/time_machine/view.rs
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't restore"
-msgstr ""
+msgstr "Impossible de restaurer"
 #: crates/glint-views/src/components/time_machine/view.rs
 msgid "Couldn't open historical version"
-msgstr ""
+msgstr "Impossible d’ouvrir la version antérieure"
 #: crates/glint-views/src/components/wallpaper/set.rs
 msgid "These pictures take turns as Glint's wallpaper now"
-msgstr ""
+msgstr "Ces images défilent maintenant comme fond d’écran de Glint"
 #: crates/glint-views/src/components/wallpaper/set.rs
 msgid "This picture is Glint's wallpaper now"
-msgstr ""
+msgstr "Cette image est maintenant le fond d’écran de Glint"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Regex"
-msgstr ""
+msgstr "Expression régulière"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Use regular expressions (supports $1, $2 capture groups)"
-msgstr ""
+msgstr "Utiliser les expressions régulières (groupes de capture $1, $2 pris en charge)"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Match case"
-msgstr ""
+msgstr "Respecter la casse"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Find text"
-msgstr ""
+msgstr "Rechercher le texte"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Replace with"
-msgstr ""
+msgstr "Remplacer par"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Find and replace"
-msgstr ""
+msgstr "Rechercher et remplacer"
 #: crates/glint-views/src/dialogs/batch_rename/dialog/cards.rs
 msgid "Name pattern"
 msgstr ""
