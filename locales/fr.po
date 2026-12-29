@@ -12022,39 +12022,39 @@ msgid "Take off “{tag}”"
 msgstr "Retirer « {tag} »"
 #: crates/glint-views/src/components/sidebar/tag_dialogs.rs
 msgid "Take “{tag}” off {n}?"
-msgstr ""
+msgstr "Retirer « {tag} » de {n} ?"
 #: crates/glint-views/src/components/sidebar/tag_dialogs.rs
 msgid "Take off"
-msgstr ""
+msgstr "Retirer"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "A workspace needs a name"
-msgstr ""
+msgstr "Un espace de travail doit avoir un nom"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "There are no tabs to keep"
-msgstr ""
+msgstr "Aucun onglet à conserver"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "There are too many workspaces: delete one first"
-msgstr ""
+msgstr "Il y a trop d’espaces de travail : supprimez-en un d’abord"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Saved workspace {name}"
-msgstr ""
+msgstr "Espace de travail {name} enregistré"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't save the workspace"
-msgstr ""
+msgstr "Impossible d’enregistrer l’espace de travail"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Rename workspace “{name}”"
-msgstr ""
+msgstr "Renommer l’espace de travail « {name} »"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Another workspace has that name"
-msgstr ""
+msgstr "Un autre espace de travail porte déjà ce nom"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 #: crates/glint-views/src/notices/kept.rs
 msgid "Couldn't rename the workspace"
-msgstr ""
+msgstr "Impossible de renommer l’espace de travail"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Delete workspace “{name}”?"
-msgstr ""
+msgstr "Supprimer l’espace de travail « {name} » ?"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid ""
 "Its tabs and layout are forgotten. The folders and the tabs on screen are "
@@ -12062,25 +12062,25 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Switched to workspace {name}"
-msgstr ""
+msgstr "Passage à l’espace de travail {name}"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "That workspace is gone or has no tabs"
-msgstr ""
+msgstr "Cet espace de travail n’existe plus ou ne contient aucun onglet"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Couldn't switch"
-msgstr ""
+msgstr "Impossible de basculer"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Work, Photos, Release"
-msgstr ""
+msgstr "Travail, Photos, Publication"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "A workspace with this name will be replaced"
-msgstr ""
+msgstr "Un espace de travail portant ce nom sera remplacé"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Another workspace has this name"
-msgstr ""
+msgstr "Un autre espace de travail porte ce nom"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Name the workspace"
-msgstr ""
+msgstr "Nommez l’espace de travail"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid ""
 "A workspace keeps the tabs and their folders, the two panes and their split, "
@@ -12088,167 +12088,167 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Workspace name"
-msgstr ""
+msgstr "Nom de l’espace de travail"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Save the tabs and panes as a workspace, or switch to one"
-msgstr ""
+msgstr "Enregistrez les onglets et les volets dans un espace de travail, ou basculez vers l’un d’eux"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "No workspaces yet"
-msgstr ""
+msgstr "Aucun espace de travail pour le moment"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "{n} tab"
-msgstr ""
+msgstr "{n} onglet"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "{n} tabs"
-msgstr ""
+msgstr "{n} onglets"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "{n} pane"
-msgstr ""
+msgstr "{n} volet"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "{n} panes"
-msgstr ""
+msgstr "{n} volets"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Save current layout as…"
-msgstr ""
+msgstr "Enregistrer la disposition actuelle sous…"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Rename workspace"
-msgstr ""
+msgstr "Renommer l’espace de travail"
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Delete workspace"
-msgstr ""
+msgstr "Supprimer l’espace de travail"
 #: crates/glint-views/src/components/status_bar/activity.rs
 msgid "{files} being written"
-msgstr ""
+msgstr "{files} en cours d’écriture"
 #: crates/glint-views/src/components/status_bar/activity.rs
 #: crates/glint-views/src/components/time_machine/rail.rs
 msgid "just now"
-msgstr ""
+msgstr "À l’instant"
 #: crates/glint-views/src/components/status_bar/activity.rs
 msgid "{seconds} s ago"
-msgstr ""
+msgstr "Il y a {seconds} s"
 #: crates/glint-views/src/components/status_bar/activity.rs
 msgid "{minutes} min ago"
-msgstr ""
+msgstr "Il y a {minutes} min"
 #: crates/glint-views/src/components/status_bar/activity.rs
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Changing now"
-msgstr ""
+msgstr "Modification en cours"
 #: crates/glint-views/src/components/status_bar/activity.rs
 msgid "Nothing is being written right now"
-msgstr ""
+msgstr "Aucun fichier n’est en cours d’écriture"
 #: crates/glint-views/src/components/status_bar/activity.rs
 msgid "Files being written"
-msgstr ""
+msgstr "Fichiers en cours d’écriture"
 #: crates/glint-views/src/components/status_bar/activity.rs
 msgid "Freeze order"
-msgstr ""
+msgstr "Figer l’ordre"
 #: crates/glint-views/src/components/status_bar/activity.rs
 msgid "Keep every file where it is while the folder changes"
-msgstr ""
+msgstr "Conserver chaque fichier à sa place pendant que le dossier change"
 #: crates/glint-views/src/components/status_bar/activity.rs
 msgid "and {count} more"
-msgstr ""
+msgstr "et {count} autres"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/status_bar/chips.rs
 msgid "{n} file changed since yesterday {when}"
-msgstr ""
+msgstr "{n} fichier modifié depuis hier {when}"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/status_bar/chips.rs
 msgid "{n} files changed since yesterday {when}"
-msgstr ""
+msgstr "{n} fichiers modifiés depuis hier {when}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/status_bar/chips.rs
 msgid "{n} file changed since {when}"
-msgstr ""
+msgstr "{n} fichier modifié depuis {when}"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/status_bar/chips.rs
 msgid "{n} files changed since {when}"
-msgstr ""
+msgstr "{n} fichiers modifiés depuis {when}"
 #: crates/glint-views/src/components/status_bar/index.rs
 msgid "Instant search isn't available here"
-msgstr ""
+msgstr "La recherche instantanée n’est pas disponible ici"
 #: crates/glint-views/src/components/status_bar/mod.rs
 msgid "How long it took"
-msgstr ""
+msgstr "Durée de l’opération"
 #: crates/glint-views/src/components/status_bar/mod.rs
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Indexing {volume} {percent}%…"
-msgstr ""
+msgstr "Indexation de {volume} : {percent} %…"
 #: crates/glint-views/src/components/status_bar/mod.rs
 #: crates/glint-views/src/components/this_pc/mod.rs
 msgid "Indexing {volume}…"
-msgstr ""
+msgstr "Indexation de {volume}…"
 #: crates/glint-views/src/components/status_bar/mod.rs
 msgid "Copied {paths}"
-msgstr ""
+msgstr "{paths} copiés"
 #: crates/glint-views/src/components/status_bar/mod.rs
 msgid "Status bar"
-msgstr ""
+msgstr "Barre d’état"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Copy selected paths ({0})"
-msgstr ""
+msgstr "Copier les chemins sélectionnés ({0})"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "A page of the plugin “{name}”"
-msgstr ""
+msgstr "Une page du plug-in « {name} »"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "X-Ray"
-msgstr ""
+msgstr "Radiographie"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Rename the selected items ({0})"
-msgstr ""
+msgstr "Renommer les éléments sélectionnés ({0})"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Compress the selected items to a .zip archive"
-msgstr ""
+msgstr "Compresser les éléments sélectionnés dans une archive .zip"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Changing"
-msgstr ""
+msgstr "Modification en cours"
 #. how many files changed, on a small button.
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "{n} changed"
-msgstr ""
+msgstr "{n} modifiés"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "{drive} nearly full"
-msgstr ""
+msgstr "{drive} presque plein"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Files in this folder are changing. Press to see what."
-msgstr ""
+msgstr "Les fichiers de ce dossier sont en cours de modification. Cliquez pour voir lesquels."
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Written to since you last had this folder open. Press to select them."
-msgstr ""
+msgstr "Modifiés depuis votre dernière visite dans ce dossier. Cliquez pour les sélectionner."
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "{drive} is nearly full"
-msgstr ""
+msgstr "{drive} est presque plein"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "See what takes the space"
-msgstr ""
+msgstr "Voir ce qui occupe l’espace"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Order frozen · {count} new"
-msgstr ""
+msgstr "Ordre figé · {count} nouveaux"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Order frozen"
-msgstr ""
+msgstr "Ordre figé"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Frozen · {count} new"
-msgstr ""
+msgstr "Figé · {count} nouveaux"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Frozen"
-msgstr ""
+msgstr "Figé"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid ""
 "The list keeps its order while the folder changes. Press to sort it again."
 msgstr ""
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Folder details"
-msgstr ""
+msgstr "Détails du dossier"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Turning on instant search…"
-msgstr ""
+msgstr "Activation de la recherche instantanée…"
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid ""
 "Find files on every drive in milliseconds (Windows asks for administrator "
@@ -12256,94 +12256,94 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "Show everything again"
-msgstr ""
+msgstr "Tout afficher de nouveau"
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "“{name}” is {size} bigger"
-msgstr ""
+msgstr "« {name} » est plus volumineux de {size}"
 #. {time} is how much newer, such as "3 days" or "1 h 30 min", and {size} how much bigger, "14 KB".
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "“{name}” is {time} newer and the same size"
-msgstr ""
+msgstr "« {name} » est plus récent de {time} et de même taille"
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "“{name}” is {time} newer and {size} bigger"
-msgstr ""
+msgstr "« {name} » est plus récent de {time} et plus volumineux de {size}"
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "“{name}” is {time} newer and {size} smaller"
-msgstr ""
+msgstr "« {name} » est plus récent de {time} et plus petit de {size}"
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{h} h"
-msgstr ""
+msgstr "{h} h"
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{m} min"
-msgstr ""
+msgstr "{m} min"
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{m} min {s} s"
-msgstr ""
+msgstr "{m} min {s} s"
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{s} s"
-msgstr ""
+msgstr "{s} s"
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{files} inside"
-msgstr ""
+msgstr "{files} à l’intérieur"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{engine} sized {size} in {time}"
-msgstr ""
+msgstr "{engine} a calculé la taille de {size} en {time}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{n} hidden item"
-msgstr ""
+msgstr "{n} élément masqué"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{n} hidden items"
-msgstr ""
+msgstr "{n} éléments masqués"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "searching… {found} found"
-msgstr ""
+msgstr "recherche… {found} trouvés"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "fuzzy"
-msgstr ""
+msgstr "approximatif"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{found} found"
-msgstr ""
+msgstr "{found} trouvés"
 #: crates/glint-views/src/components/status_bar/summary.rs
 #: crates/glint-views/src/dialogs/timeline/cards.rs
 msgid "from the index"
-msgstr ""
+msgstr "depuis l’index"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "from the drive"
-msgstr ""
+msgstr "depuis le lecteur"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Folder read"
-msgstr ""
+msgstr "Dossier analysé"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "On screen"
-msgstr ""
+msgstr "À l’écran"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Folder sizes ({engine})"
-msgstr ""
+msgstr "Tailles des dossiers ({engine})"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{n} thumbnail"
-msgstr ""
+msgstr "{n} miniature"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{n} thumbnails"
-msgstr ""
+msgstr "{n} miniatures"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{thumbnails}…"
-msgstr ""
+msgstr "{thumbnails}…"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{thumbnails} in {time}"
-msgstr ""
+msgstr "{thumbnails} en {time}"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{count} from Windows' thumbnail cache"
-msgstr ""
+msgstr "{count} depuis le cache de miniatures de Windows"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{count} made from their files ({each} each)"
-msgstr ""
+msgstr "{count} créées à partir de leurs fichiers ({each} chacune)"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{count} from memory"
-msgstr ""
+msgstr "{count} depuis la mémoire"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid ""
 "Thumbnails of the items on screen, {time} from the first request to the last "
@@ -12356,16 +12356,16 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Thumbnails ({count})"
-msgstr ""
+msgstr "Miniatures ({count})"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{count} cached"
-msgstr ""
+msgstr "{count} en cache"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{format} · read in {time} ·"
-msgstr ""
+msgstr "{format} · lu en {time} ·"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{format} · {items} read in {time} ·"
-msgstr ""
+msgstr "{format} · {items} lus en {time} ·"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid ""
 "Glint already had the list of what's in {name} ({items}) in memory, and "
@@ -12380,7 +12380,7 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "index · listed in {time} ·"
-msgstr ""
+msgstr "index · répertorié en {time} ·"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid ""
 "Windows keeps this folder closed to your account, so Glint listed what "
@@ -12389,10 +12389,10 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid " The {sized}."
-msgstr ""
+msgstr " Le {sized}."
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "read in {time} ·"
-msgstr ""
+msgstr "lu en {time} ·"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid ""
 "Glint read this folder in {time}; it was on screen {shown} after the "
@@ -12400,127 +12400,127 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{name}: {count} ({size})"
-msgstr ""
+msgstr "{name} : {count} ({size})"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{name}: {count} (click to filter)"
-msgstr ""
+msgstr "{name} : {count} (cliquer pour filtrer)"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to folders"
-msgstr ""
+msgstr "Cliquer pour filtrer les dossiers"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to images"
-msgstr ""
+msgstr "Cliquer pour filtrer les images"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to videos"
-msgstr ""
+msgstr "Cliquer pour filtrer les vidéos"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to audio"
-msgstr ""
+msgstr "Cliquer pour filtrer les fichiers audio"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to archives"
-msgstr ""
+msgstr "Cliquer pour filtrer les archives"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to documents"
-msgstr ""
+msgstr "Cliquer pour filtrer les documents"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to code and text"
-msgstr ""
+msgstr "Cliquer pour filtrer le code et le texte"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to programs"
-msgstr ""
+msgstr "Cliquer pour filtrer les programmes"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to system files"
-msgstr ""
+msgstr "Cliquer pour filtrer les fichiers système"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to disk images"
-msgstr ""
+msgstr "Cliquer pour filtrer les images disque"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to databases"
-msgstr ""
+msgstr "Cliquer pour filtrer les bases de données"
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "Click to filter to fonts"
-msgstr ""
+msgstr "Cliquer pour filtrer les polices"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "Signs"
-msgstr ""
+msgstr "Symboles"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "Emoji"
-msgstr ""
+msgstr "Émojis"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "Words"
-msgstr ""
+msgstr "Mots"
 #: crates/glint-views/src/components/style/choose.rs
 #: crates/glint-views/src/components/theme_gallery/title.rs
 msgid "Yours"
-msgstr ""
+msgstr "Les vôtres"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "Cat, moon, rocket…"
-msgstr ""
+msgstr "Chat, lune, fusée…"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "What to choose from"
-msgstr ""
+msgstr "Éléments disponibles"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "Find one by its name"
-msgstr ""
+msgstr "Rechercher par nom"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "An emoji"
-msgstr ""
+msgstr "Un émoji"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "Add an SVG drawing"
-msgstr ""
+msgstr "Ajouter un dessin SVG"
 #: crates/glint-views/src/components/style/choose.rs
 msgid "Nothing is called that"
-msgstr ""
+msgstr "Aucun élément ne porte ce nom"
 #: crates/glint-views/src/components/style/keep.rs
 #: crates/glint-views/src/components/theme_gallery/door.rs
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 msgid "A look of your own"
-msgstr ""
+msgstr "Une apparence personnalisée"
 #. what a theme is called that is saved without a name.
 #: crates/glint-views/src/components/style/keep.rs
 msgid "My theme"
-msgstr ""
+msgstr "Mon thème"
 #. the kind of file that Import and Export list, a look of Glint's window.
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Glint theme"
-msgstr ""
+msgstr "Thème Glint"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Imported {name}"
-msgstr ""
+msgstr "{name} importé"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Import a theme"
-msgstr ""
+msgstr "Importer un thème"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Couldn't import the theme"
-msgstr ""
+msgstr "Impossible d’importer le thème"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "New theme"
-msgstr ""
+msgstr "Nouveau thème"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "There's no theme on the clipboard"
-msgstr ""
+msgstr "Aucun thème dans le presse-papiers"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Couldn't export the theme"
-msgstr ""
+msgstr "Impossible d’exporter le thème"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Export the theme"
-msgstr ""
+msgstr "Exporter le thème"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Exported {name}"
-msgstr ""
+msgstr "{name} exporté"
 #: crates/glint-views/src/components/style/keep.rs
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "Submit"
-msgstr ""
+msgstr "Envoyer"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Sends the theme to the gallery, where everyone can have it"
-msgstr ""
+msgstr "Envoie le thème dans la galerie, où chacun pourra l’utiliser"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Copies the theme and opens GitHub, where you offer it to everyone"
-msgstr ""
+msgstr "Copie le thème et ouvre GitHub, où vous pouvez le proposer à tout le monde"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "Couldn't copy the theme"
-msgstr ""
+msgstr "Impossible de copier le thème"
 #: crates/glint-views/src/components/style/keep.rs
 msgid "The theme is copied"
 msgstr ""
