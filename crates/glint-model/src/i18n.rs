@@ -56,14 +56,17 @@ pub enum Language {
     PtBr = 9,
     /// Hebrew, from locales/he.po: written right to left, with a form for 2.
     He = 10,
+    /// French, from locales/fr.po.
+    Fr = 11,
 }
 
 impl Language {
     /// The languages Settings offers: all but the pseudo-language, in the order of their own names ([`Self::own_name`]),
     /// the Latin ones first.
-    pub const OFFERED: [Language; 10] = [
+    pub const OFFERED: [Language; 11] = [
         Language::De,
         Language::En,
+        Language::Fr,
         Language::Es,
         Language::Pl,
         Language::PtBr,
@@ -89,6 +92,7 @@ impl Language {
             Language::Pl => "Polski",
             Language::PtBr => "Português (Brasil)",
             Language::He => "עברית",
+            Language::Fr => "Français",
         }
     }
 
@@ -108,6 +112,7 @@ impl Language {
             Language::Pl => "pl",
             Language::PtBr => "pt-BR",
             Language::He => "he",
+            Language::Fr => "fr",
         }
     }
 
@@ -133,6 +138,7 @@ impl Language {
         let mut parts = code.split('-');
         match parts.next()? {
             "en" => Some(Language::En),
+            "fr" => Some(Language::Fr),
             "de" => Some(Language::De),
             "ar" => Some(Language::Ar),
             "ru" => Some(Language::Ru),
@@ -218,6 +224,7 @@ fn from_byte(byte: u8) -> Language {
         8 => Language::Pl,
         9 => Language::PtBr,
         10 => Language::He,
+        11 => Language::Fr,
         _ => Language::En,
     }
 }
@@ -241,7 +248,8 @@ pub fn is_rtl(language: Language) -> bool {
         | Language::Es
         | Language::Tr
         | Language::Pl
-        | Language::PtBr => false,
+        | Language::PtBr
+        | Language::Fr => false,
     }
 }
 
@@ -286,7 +294,8 @@ pub fn count_form(language: Language, n: usize) -> Option<&'static str> {
         | Language::De
         | Language::Es
         | Language::Tr
-        | Language::PtBr => None,
+        | Language::PtBr
+        | Language::Fr => None,
     }
 }
 
@@ -344,6 +353,7 @@ fn catalog(language: Language) -> &'static [(&'static str, &'static str)] {
         Language::Pl => catalogs::PL,
         Language::PtBr => catalogs::PT_BR,
         Language::He => catalogs::HE,
+        Language::Fr => catalogs::FR,
     }
 }
 
@@ -1131,7 +1141,7 @@ mod tests {
         assert_eq!(language_of(&["zh-CN", "en-US"]), Language::ZhHans);
         assert_eq!(language_of(&["en-US", "zh-CN"]), Language::En);
         assert_eq!(language_of(&["de-DE", "zh-Hans-CN"]), Language::De);
-        assert_eq!(language_of(&["fr-FR", "de-CH", "en-US"]), Language::De);
+        assert_eq!(language_of(&["fr-FR", "de-CH", "en-US"]), Language::Fr);
         assert_eq!(language_of(&["ar-SA", "en-US"]), Language::Ar);
         assert_eq!(language_of(&["ar-EG"]), Language::Ar);
         assert_eq!(language_of(&["ru-RU", "en-US"]), Language::Ru);
@@ -1151,7 +1161,7 @@ mod tests {
         // Traditional Chinese has no catalog: English, not Simplified, unless Simplified comes next.
         assert_eq!(language_of(&["zh-TW"]), Language::En);
         assert_eq!(language_of(&["zh-Hant-HK", "zh-Hans-CN"]), Language::ZhHans);
-        assert_eq!(language_of(&["fr-FR", "it-IT"]), Language::En);
+        assert_eq!(language_of(&["fr-FR", "it-IT"]), Language::Fr);
         assert_eq!(language_of(&[]), Language::En);
         assert_eq!(
             language_of(&["qps-ploc"]),
@@ -1173,6 +1183,7 @@ mod tests {
             [
                 "Deutsch",
                 "English",
+                "Français",
                 "Español",
                 "Polski",
                 "Português (Brasil)",
@@ -1199,6 +1210,7 @@ mod tests {
             Language::Pl,
             Language::PtBr,
             Language::He,
+            Language::Fr,
         ] {
             assert_eq!(Language::from_code(language.code()), Some(language));
             // The language in use is kept as one byte: each must come back as itself.
@@ -1214,6 +1226,7 @@ mod tests {
         assert_eq!(Language::from_code("es-MX"), Some(Language::Es));
         assert_eq!(Language::from_code("pl-PL"), Some(Language::Pl));
         assert_eq!(Language::from_code("he-IL"), Some(Language::He));
+        assert_eq!(Language::from_code("fr-FR"), Some(Language::Fr));
         assert_eq!(Language::from_code("zh-MO"), None);
         assert_eq!(Language::from_code("qps"), None);
         assert_eq!(Language::from_code(""), None);
@@ -1224,6 +1237,7 @@ mod tests {
         assert!(!is_rtl(Language::Tr));
         assert!(!is_rtl(Language::Pl));
         assert!(!is_rtl(Language::PtBr));
+        assert!(!is_rtl(Language::Fr));
         assert!(is_rtl(Language::Ar));
         assert!(is_rtl(Language::He));
     }
@@ -1323,6 +1337,7 @@ mod tests {
             catalogs::PL,
             catalogs::PT_BR,
             catalogs::HE,
+            catalogs::FR,
         ] {
             for pair in catalog.windows(2) {
                 assert!(pair[0].0 < pair[1].0, "{:?} comes before {:?}", pair[0].0, pair[1].0);
