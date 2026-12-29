@@ -13982,47 +13982,47 @@ msgstr "Analyse terminée en {time} ; {n} fichier ouvert par un programme a ét�
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Looked through in {time}; {n} files a program has open were left out."
-msgstr ""
+msgstr "Analyse terminée en {time} ; {n} fichiers ouverts par un programme ont été ignorés."
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Search by path…"
-msgstr ""
+msgstr "Rechercher par chemin…"
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Couldn't recycle the folders"
-msgstr ""
+msgstr "Impossible de déplacer les dossiers vers la Corbeille"
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Couldn't recycle the files"
-msgstr ""
+msgstr "Impossible de déplacer les fichiers vers la Corbeille"
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Couldn't check what was recycled"
-msgstr ""
+msgstr "Impossible de vérifier les éléments déplacés vers la Corbeille"
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Clean up can only look in a folder on a disk"
-msgstr ""
+msgstr "Le nettoyage ne peut examiner qu’un dossier situé sur un disque"
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Clean up “{folder}”"
-msgstr ""
+msgstr "Nettoyer « {folder} »"
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Deselect"
-msgstr ""
+msgstr "Désélectionner"
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 #: crates/glint-views/src/plugins/page/menu.rs
 msgid "Actions"
-msgstr ""
+msgstr "Actions"
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Clean up {folder}"
-msgstr ""
+msgstr "Nettoyer {folder}"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Developer junk"
-msgstr ""
+msgstr "Fichiers inutiles de développement"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Empty folders"
-msgstr ""
+msgstr "Dossiers vides"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Temporary files"
-msgstr ""
+msgstr "Fichiers temporaires"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Big files"
-msgstr ""
+msgstr "Gros fichiers"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid ""
 "Build output and package caches that a project's own tools make again, each "
@@ -14046,47 +14046,47 @@ msgstr ""
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "{n} empty folder"
-msgstr ""
+msgstr "{n} dossier vide"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "{n} empty folders"
-msgstr ""
+msgstr "{n} dossiers vides"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "When its project last changed, leaving out its build output and caches"
-msgstr ""
+msgstr "Date de dernière modification du projet, en excluant les fichiers de compilation et les caches"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Last changed"
-msgstr ""
+msgstr "Dernière modification"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "{size} left behind"
-msgstr ""
+msgstr "{size} laissés sur place"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "{size} in big files"
-msgstr ""
+msgstr "{size} dans les gros fichiers"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "No developer junk here"
-msgstr ""
+msgstr "Aucun fichier inutile de développement ici"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "No empty folders here"
-msgstr ""
+msgstr "Aucun dossier vide ici"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Nothing left behind here"
-msgstr ""
+msgstr "Aucun fichier résiduel ici"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "No files of {size} or more here"
-msgstr ""
+msgstr "Aucun fichier de {size} ou plus ici"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Select untouched for 30 days"
-msgstr ""
+msgstr "Sélectionner les éléments inchangés depuis 30 jours"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Select older than a week"
-msgstr ""
+msgstr "Sélectionner les éléments datant de plus d’une semaine"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Select unchanged for a year"
-msgstr ""
+msgstr "Sélectionner les éléments inchangés depuis un an"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Choose everything listed"
-msgstr ""
+msgstr "Sélectionner tous les éléments répertoriés"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid ""
 "Only junk of projects nothing has changed in for 30 days (their build output "
@@ -14094,298 +14094,298 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Only what hasn't changed in a week"
-msgstr ""
+msgstr "Uniquement les éléments inchangés depuis une semaine"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Only files that haven't changed in a year"
-msgstr ""
+msgstr "Uniquement les fichiers inchangés depuis un an"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "the index"
-msgstr ""
+msgstr "l’index"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "found by {engine} in {time}"
-msgstr ""
+msgstr "trouvés par {engine} en {time}"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "the first {n} listed"
-msgstr ""
+msgstr "les {n} premiers répertoriés"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "the {n} biggest listed"
-msgstr ""
+msgstr "les {n} plus volumineux répertoriés"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "{files} in use left out"
-msgstr ""
+msgstr "{files} en cours d’utilisation ignorés"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Ecosystem"
-msgstr ""
+msgstr "Écosystème"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Project"
-msgstr ""
+msgstr "Projet"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Node.js packages and builds"
-msgstr ""
+msgstr "Paquets et compilations Node.js"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Rust builds"
-msgstr ""
+msgstr "Compilations Rust"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Maven and sbt builds"
-msgstr ""
+msgstr "Compilations Maven et sbt"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Gradle builds"
-msgstr ""
+msgstr "Compilations Gradle"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Android native builds"
-msgstr ""
+msgstr "Compilations natives Android"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Unity caches"
-msgstr ""
+msgstr "Caches Unity"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid ".NET builds"
-msgstr ""
+msgstr "Compilations .NET"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Python virtual environments"
-msgstr ""
+msgstr "Environnements virtuels Python"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Python and Jupyter caches"
-msgstr ""
+msgstr "Caches Python et Jupyter"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Python coverage reports"
-msgstr ""
+msgstr "Rapports de couverture de code Python"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Python packages"
-msgstr ""
+msgstr "Paquets Python"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "CocoaPods packages"
-msgstr ""
+msgstr "Paquets CocoaPods"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Composer packages"
-msgstr ""
+msgstr "Paquets Composer"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Ruby gems"
-msgstr ""
+msgstr "Gems Ruby"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Cabal builds"
-msgstr ""
+msgstr "Compilations Cabal"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "MSVC builds"
-msgstr ""
+msgstr "Compilations MSVC"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Unreal Engine caches"
-msgstr ""
+msgstr "Caches Unreal Engine"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "CMake builds"
-msgstr ""
+msgstr "Compilations CMake"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Terraform providers"
-msgstr ""
+msgstr "Fournisseurs Terraform"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Dart and Flutter builds"
-msgstr ""
+msgstr "Compilations Dart et Flutter"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Swift builds"
-msgstr ""
+msgstr "Compilations Swift"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Elixir builds"
-msgstr ""
+msgstr "Compilations Elixir"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Haskell Stack builds"
-msgstr ""
+msgstr "Compilations Haskell Stack"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Zig caches and builds"
-msgstr ""
+msgstr "Caches et compilations Zig"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Godot caches"
-msgstr ""
+msgstr "Caches Godot"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Elm packages"
-msgstr ""
+msgstr "Paquets Elm"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Office owner files"
-msgstr ""
+msgstr "Fichiers propriétaires Office"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "LibreOffice lock files"
-msgstr ""
+msgstr "Fichiers de verrouillage LibreOffice"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Thumbnail caches"
-msgstr ""
+msgstr "Caches de miniatures"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "macOS folder settings"
-msgstr ""
+msgstr "Paramètres de dossiers macOS"
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "macOS resource forks"
-msgstr ""
+msgstr "Fourches de ressources macOS"
 #: crates/glint-views/src/dialogs/comment.rs
 msgid "{used} of 64 KB"
-msgstr ""
+msgstr "{used} sur 64 Ko"
 #: crates/glint-views/src/dialogs/comment.rs
 msgid "Couldn't read the comment: {reason}"
-msgstr ""
+msgstr "Impossible de lire le commentaire : {reason}"
 #: crates/glint-views/src/dialogs/comment.rs
 msgid "Comment of “{name}”"
-msgstr ""
+msgstr "Commentaire de « {name} »"
 #: crates/glint-views/src/dialogs/comment.rs
 msgid "Comment of {n}"
-msgstr ""
+msgstr "Commentaire de {n}"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "Go to 0x…"
-msgstr ""
+msgstr "Aller à 0x…"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "No more differences after this one"
-msgstr ""
+msgstr "Aucune autre différence après celle-ci"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "No earlier differences before this one"
-msgstr ""
+msgstr "Aucune différence précédente avant celle-ci"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 #: crates/glint-views/src/dialogs/compare_files/text/draw.rs
 msgid "{left} | {right}"
-msgstr ""
+msgstr "{left} | {right}"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "Looking for where they differ…"
-msgstr ""
+msgstr "Recherche des différences…"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "The same, byte for byte"
-msgstr ""
+msgstr "Identiques octet par octet"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "At 0x{offset}"
-msgstr ""
+msgstr "À 0x{offset}"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "First difference at 0x{offset}"
-msgstr ""
+msgstr "Première différence à 0x{offset}"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "Previous difference ({0})"
-msgstr ""
+msgstr "Différence précédente ({0})"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "Next difference ({0})"
-msgstr ""
+msgstr "Différence suivante ({0})"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Comparison"
-msgstr ""
+msgstr "Comparaison"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "Go to byte offset"
-msgstr ""
+msgstr "Aller à l’offset d’octet"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "Reading the files…"
-msgstr ""
+msgstr "Lecture des fichiers…"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "Bytes side by side"
-msgstr ""
+msgstr "Octets côte à côte"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "{left} and {right}"
-msgstr ""
+msgstr "{left} et {right}"
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "{sizes} ({bytes} apart)"
-msgstr ""
+msgstr "{sizes} ({bytes} d’écart)"
 #: crates/glint-views/src/dialogs/compare_files/dialog.rs
 msgid "Compare as"
-msgstr ""
+msgstr "Comparer en tant que"
 #: crates/glint-views/src/dialogs/compare_files/dialog.rs
 msgid "Swap the sides"
-msgstr ""
+msgstr "Inverser les côtés"
 #: crates/glint-views/src/dialogs/compare_files/dialog.rs
 msgid "Compare {a} and {b}"
-msgstr ""
+msgstr "Comparer {a} et {b}"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Less: {what}"
-msgstr ""
+msgstr "Moins : {what}"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "More: {what}"
-msgstr ""
+msgstr "Plus : {what}"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "This image can't be shown here"
-msgstr ""
+msgstr "Impossible d’afficher cette image ici"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Show them"
-msgstr ""
+msgstr "Les afficher"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Swipe"
-msgstr ""
+msgstr "Balayage"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Onion skin"
-msgstr ""
+msgstr "Pelure d’oignon"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Pixel diff"
-msgstr ""
+msgstr "Différence de pixels"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Where the swipe is"
-msgstr ""
+msgstr "Position du balayage"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "How much of the second shows"
-msgstr ""
+msgstr "Partie visible de la deuxième image"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Identical pixels"
-msgstr ""
+msgstr "Pixels identiques"
 #. said of two pictures compared pixel by pixel. "The tolerance" is how much a pixel may differ and still count as the same, which is set right beside this.
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "No difference found above the tolerance"
-msgstr ""
+msgstr "Aucune différence détectée au-delà du seuil de tolérance"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "{percent}% ({count} px) differ"
-msgstr ""
+msgstr "{percent} % ({count} px) différents"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Pixel difference tolerance"
-msgstr ""
+msgstr "Seuil de différence des pixels"
 #: crates/glint-views/src/dialogs/compare_files/pictures.rs
 msgid "Reset zoom and pan"
-msgstr ""
+msgstr "Réinitialiser le zoom et le déplacement"
 #: crates/glint-views/src/dialogs/compare_files/text/body.rs
 msgid "They aren't text: their bytes can be compared."
-msgstr ""
+msgstr "Ce ne sont pas des fichiers texte : leurs octets peuvent être comparés."
 #: crates/glint-views/src/dialogs/compare_files/text/body.rs
 msgid "Too big to compare as text here (over 8 MB)."
-msgstr ""
+msgstr "Fichier trop volumineux pour être comparé comme texte ici (plus de 8 Mo)."
 #: crates/glint-views/src/dialogs/compare_files/text/body.rs
 msgid "Compare their bytes"
-msgstr ""
+msgstr "Comparer leurs octets"
 #: crates/glint-views/src/dialogs/compare_files/text/find.rs
 msgid "{n} of {matches}"
-msgstr ""
+msgstr "{n} sur {matches}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/compare_files/text/find.rs
 msgid "{n} matching row"
-msgstr ""
+msgstr "{n} ligne correspondante"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/compare_files/text/find.rs
 msgid "{n} matching rows"
-msgstr ""
+msgstr "{n} lignes correspondantes"
 #: crates/glint-views/src/dialogs/compare_files/text/find.rs
 msgid "Find in files"
-msgstr ""
+msgstr "Rechercher dans les fichiers"
 #: crates/glint-views/src/dialogs/compare_files/text/find.rs
 #: crates/glint-views/src/dialogs/compare_files/text.rs
 msgid "Find text in either file…"
-msgstr ""
+msgstr "Rechercher du texte dans l’un ou l’autre fichier…"
 #: crates/glint-views/src/dialogs/compare_files/text/find.rs
 msgid "Diff minimap — click to jump to change"
-msgstr ""
+msgstr "Mini-carte des différences — cliquez pour accéder à une modification"
 #: crates/glint-views/src/dialogs/compare_files/text/options.rs
 msgid "By the code's structure"
-msgstr ""
+msgstr "Selon la structure du code"
 #: crates/glint-views/src/dialogs/compare_files/text/options.rs
 msgid "Ignore spaces at the ends of lines"
-msgstr ""
+msgstr "Ignorer les espaces en fin de ligne"
 #: crates/glint-views/src/dialogs/compare_files/text/options.rs
 msgid "Ignore all spaces"
-msgstr ""
+msgstr "Ignorer tous les espaces"
 #: crates/glint-views/src/dialogs/compare_files/text/options.rs
 msgid "Ignore case differences"
-msgstr ""
+msgstr "Ignorer les différences de casse"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "lines"
-msgstr ""
+msgstr "lignes"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "The same code"
-msgstr ""
+msgstr "Code identique"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "The same text"
-msgstr ""
+msgstr "Texte identique"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Difftastic, as {language}"
-msgstr ""
+msgstr "Difftastic, en tant que {language}"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "line by line"
-msgstr ""
+msgstr "ligne par ligne"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid ""
 "Difftastic compared them by the code's structure: a change of layout alone "
@@ -14393,10 +14393,10 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Compared line by line with intra-line word & character highlighting"
-msgstr ""
+msgstr "Comparaison ligne par ligne avec mise en évidence des mots et caractères modifiés"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "{engine} in {time}"
-msgstr ""
+msgstr "{engine} en {time}"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid ""
 "Difftastic compares code by its structure: what changed in it, not its "
@@ -14404,55 +14404,55 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Rows to show"
-msgstr ""
+msgstr "Lignes à afficher"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Every line"
-msgstr ""
+msgstr "Toutes les lignes"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Context"
-msgstr ""
+msgstr "Contexte"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "The changes and the lines around them"
-msgstr ""
+msgstr "Les modifications et les lignes qui les entourent"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Changes"
-msgstr ""
+msgstr "Modifications"
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Only the lines that changed"
-msgstr ""
+msgstr "Uniquement les lignes modifiées"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Find in files ({0})"
-msgstr ""
+msgstr "Rechercher dans les fichiers ({0})"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Previous change ({0})"
-msgstr ""
+msgstr "Modification précédente ({0})"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 msgid "Next change ({0})"
-msgstr ""
+msgstr "Modification suivante ({0})"
 #: crates/glint-views/src/dialogs/compare_files/text.rs
 msgid "Comparing the files…"
-msgstr ""
+msgstr "Comparaison des fichiers…"
 #: crates/glint-views/src/dialogs/compare_files/text.rs
 msgid "{lines} — click to expand"
-msgstr ""
+msgstr "{lines} — cliquer pour développer"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/compare_files/text.rs
 msgid "{n} unchanged line"
-msgstr ""
+msgstr "{n} ligne inchangée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/compare_files/text.rs
 msgid "{n} unchanged lines"
-msgstr ""
+msgstr "{n} lignes inchangées"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 #: crates/glint-views/src/dialogs/history.rs
 msgid "Part of a name or a path…"
-msgstr ""
+msgstr "Partie d’un nom ou d’un chemin…"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "How far back"
-msgstr ""
+msgstr "Jusqu’où remonter"
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "This comes from instant search, which isn't on"
 msgstr ""
