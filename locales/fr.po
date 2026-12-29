@@ -7106,17 +7106,17 @@ msgstr ""
 
 #: crates/glint-views/src/components/command_bar/groups.rs
 msgid "View: hidden items, preview pane, dual pane, compare panes"
-msgstr ""
+msgstr "Affichage : éléments masqués, volet d’aperçu, double volet, comparaison des volets"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/command_bar/groups.rs
 msgid "Rename {items} ({0})"
-msgstr ""
+msgstr "Renommer {items} ({0})"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/command_bar/groups.rs
 msgid "Rename ({0}) · {1} renames many"
-msgstr ""
+msgstr "Renommer ({0}) · {1} renomme plusieurs éléments"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 msgid "Position"
@@ -7185,7 +7185,7 @@ msgstr "Afficher les éléments masqués"
 #: crates/glint-views/src/components/menus/item/rows.rs
 #: crates/glint-views/src/components/preview/frame.rs
 msgid "Compare “{a}” and “{b}”"
-msgstr ""
+msgstr "Comparer « {a} » et « {b} »"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 msgid "Cut, copy, paste, rename, delete"
@@ -7193,11 +7193,11 @@ msgstr "Couper, copier, coller, renommer, supprimer"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 msgid "Rename {items}"
-msgstr ""
+msgstr "Renommer {items}"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 msgid "Stop calculating folder sizes"
-msgstr ""
+msgstr "Arrêter le calcul de la taille des dossiers"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 #: crates/glint-views/src/components/menus/folder.rs
@@ -7225,7 +7225,7 @@ msgstr "Modifications récentes dans ce dossier"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 msgid "Clean up this folder…"
-msgstr ""
+msgstr "Nettoyer ce dossier…"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 #: crates/glint-views/src/components/style/keep.rs
@@ -7245,7 +7245,7 @@ msgstr "et {n} de plus"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 msgid "What is in it ({n})"
-msgstr ""
+msgstr "Contenu ({n})"
 
 #: crates/glint-views/src/components/command_bar/menus.rs
 msgid "Empty the basket"
@@ -7255,184 +7255,184 @@ msgstr "Vider la sélection"
 #: crates/glint-views/src/components/menus/running.rs
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Couldn't open a terminal"
-msgstr ""
+msgstr "Impossible d’ouvrir un terminal"
 
 #: crates/glint-views/src/components/command_bar/mod.rs
 #: crates/glint-views/src/components/menus/folder.rs
 msgid "New"
-msgstr ""
+msgstr "Nouveau"
 
 #: crates/glint-views/src/components/command_bar/mod.rs
 #: crates/glint-views/src/components/settings/files.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Tile size in the grid"
-msgstr ""
+msgstr "Taille des vignettes dans la grille"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/command_bar/mod.rs
 msgid "{0} puts the selection in it, from any folder."
-msgstr ""
+msgstr "{0} y place la sélection, depuis n’importe quel dossier."
 
 #: crates/glint-views/src/components/command_bar/mod.rs
 msgid "The basket is empty"
-msgstr ""
+msgstr "Le panier est vide"
 
 #: crates/glint-views/src/components/command_bar/mod.rs
 msgid "Add to the basket"
-msgstr ""
+msgstr "Ajouter au panier"
 
 #: crates/glint-views/src/components/command_bar/mod.rs
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Commands"
-msgstr ""
+msgstr "Commandes"
 
 #. files that were copied in Outlook or in a Remote Desktop window. How many isn't known.
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste files"
-msgstr ""
+msgstr "Coller les fichiers"
 
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste picture"
-msgstr ""
+msgstr "Coller l’image"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste {n} file"
-msgstr ""
+msgstr "Coller {n} fichier"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste {n} files"
-msgstr ""
+msgstr "Coller {n} fichiers"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Move {n} file here"
-msgstr ""
+msgstr "Déplacer {n} fichier ici"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Move {n} files here"
-msgstr ""
+msgstr "Déplacer {n} fichiers ici"
 
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste picture as a new PNG file ({keys})"
-msgstr ""
+msgstr "Coller l’image dans un nouveau fichier PNG ({keys})"
 
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste text as a new file ({keys})"
-msgstr ""
+msgstr "Coller le texte dans un nouveau fichier ({keys})"
 
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste ({keys})"
-msgstr ""
+msgstr "Coller ({keys})"
 
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste ({keys}): {names}, from {folder}"
-msgstr ""
+msgstr "Coller ({keys}) : {names}, depuis {folder}"
 
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Paste ({keys}): {names}"
-msgstr ""
+msgstr "Coller ({keys}) : {names}"
 
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Move here ({keys}): {names}, from {folder}"
-msgstr ""
+msgstr "Déplacer ici ({keys}) : {names}, depuis {folder}"
 
 #: crates/glint-views/src/components/command_bar/paste.rs
 msgid "Move here ({keys}): {names}"
-msgstr ""
+msgstr "Déplacer ici ({keys}) : {names}"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Subfolders too"
-msgstr ""
+msgstr "Sous-dossiers également"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Subfolders too (skipping {names})"
-msgstr ""
+msgstr "Sous-dossiers également (en ignorant {names})"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "File contents, not only sizes and dates"
-msgstr ""
+msgstr "Contenu des fichiers, pas seulement tailles et dates"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Only the differences"
-msgstr ""
+msgstr "Différences uniquement"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "{n} only here"
-msgstr ""
+msgstr "{n} uniquement ici"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "{n} newer"
-msgstr ""
+msgstr "{n} plus récents"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "{n} different"
-msgstr ""
+msgstr "{n} différents"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "{n} older"
-msgstr ""
+msgstr "{n} plus anciens"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "{n} not compared"
-msgstr ""
+msgstr "{n} non comparés"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "All match"
-msgstr ""
+msgstr "Tout correspond"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "{n} same"
-msgstr ""
+msgstr "{n} identiques"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "· {n} same"
-msgstr ""
+msgstr "· {n} identiques"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Comparing deeper"
-msgstr ""
+msgstr "Comparaison approfondie"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Couldn't compare deeper: {error}"
-msgstr ""
+msgstr "Impossible d’effectuer une comparaison approfondie : {error}"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 #: crates/glint-views/src/dialogs/compare_files/text/options.rs
 msgid "Compare options"
-msgstr ""
+msgstr "Options de comparaison"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Compare “{a}” ↔ “{b}”"
-msgstr ""
+msgstr "Comparer « {a} » ↔ « {b} »"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Selected across panes: “{a}” ↔ “{b}”"
-msgstr ""
+msgstr "Sélection dans les deux volets : « {a} » ↔ « {b} »"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Selected across panes:"
-msgstr ""
+msgstr "Sélection dans les deux volets :"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 #: crates/glint-views/src/dialogs/compare_files/dialog.rs
 msgid "Compare files"
-msgstr ""
+msgstr "Comparer les fichiers"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Compare the two files selected across both panes ({0})"
-msgstr ""
+msgstr "Comparer les deux fichiers sélectionnés dans les deux volets ({0})"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Compare subfolders too, file contents, or show only the differences"
-msgstr ""
+msgstr "Comparer aussi les sous-dossiers et le contenu des fichiers, ou afficher uniquement les différences"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Comparing “{a}” and “{b}” in this folder"
-msgstr ""
+msgstr "Comparaison de « {a} » et « {b} » dans ce dossier"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid ""
@@ -7442,36 +7442,36 @@ msgstr ""
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Open a folder in the other pane to compare"
-msgstr ""
+msgstr "Ouvrez un dossier dans l’autre volet pour le comparer"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Sync {n} →"
-msgstr ""
+msgstr "Synchroniser {n} →"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "← Sync {n}"
-msgstr ""
+msgstr "← Synchroniser {n}"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Sync {n}"
-msgstr ""
+msgstr "Synchroniser {n}"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Stop comparing panes"
-msgstr ""
+msgstr "Arrêter la comparaison des volets"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Stop comparing panes ({0})"
-msgstr ""
+msgstr "Arrêter la comparaison des volets ({0})"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Select differences ({n})"
-msgstr ""
+msgstr "Sélectionner les différences ({n})"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Select all items that differ in this pane"
-msgstr ""
+msgstr "Sélectionner tous les éléments différents dans ce volet"
 
 #. why Sync is off while two folders are compared: the folder of this name is in both of them, and the person has opened it on one side only.
 #: crates/glint-views/src/components/compare_bar/mod.rs
@@ -7482,31 +7482,31 @@ msgstr ""
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Copy what's missing or newer here, in subfolders too, to the other pane"
-msgstr ""
+msgstr "Copier vers l’autre volet les éléments manquants ou plus récents ici, y compris dans les sous-dossiers"
 
 #: crates/glint-views/src/components/compare_bar/mod.rs
 msgid "Copy unique and newer items from this pane to the other pane"
-msgstr ""
+msgstr "Copier les éléments uniques et plus récents de ce volet vers l’autre volet"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Waiting its turn"
-msgstr ""
+msgstr "En attente de son tour"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Looking at what's to copy…"
-msgstr ""
+msgstr "Analyse des éléments à copier…"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Checking the copy"
-msgstr ""
+msgstr "Vérification de la copie"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Paused"
-msgstr ""
+msgstr "En pause"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Asks you"
-msgstr ""
+msgstr "En attente de votre réponse"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/components/settings/custom_menu.rs
@@ -7514,54 +7514,54 @@ msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "Done"
-msgstr ""
+msgstr "Terminé"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Failed"
-msgstr ""
+msgstr "Échec"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{n} s left"
-msgstr ""
+msgstr "Encore {n} s"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{n} min left"
-msgstr ""
+msgstr "Encore {n} min"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{h} h {m} min left"
-msgstr ""
+msgstr "Encore {h} h {m} min"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "{n} min"
-msgstr ""
+msgstr "{n} min"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{h} h {m} min"
-msgstr ""
+msgstr "{h} h {m} min"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{state}: {files} ({size})"
-msgstr ""
+msgstr "{state} : {files} ({size})"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "in {took}"
-msgstr ""
+msgstr "en {took}"
 
 #. after how a copy ended, "Done: 3 files (12 MB) in 2 s · 5 skipped". {n} counts the files left as they were because their name was taken.
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{n} skipped"
-msgstr ""
+msgstr "{n} ignorés"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "each one checked"
-msgstr ""
+msgstr "chacun vérifié"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{n} checked"
-msgstr ""
+msgstr "{n} vérifiés"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/components/disk_usage/words.rs
@@ -7575,190 +7575,190 @@ msgstr ""
 #: crates/glint-views/src/plugins/page/compare.rs
 #: crates/glint-views/src/plugins/page/form.rs
 msgid "{n}%"
-msgstr ""
+msgstr "{n} %"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "{done} of {total}"
-msgstr ""
+msgstr "{done} sur {total}"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{speed}/s"
-msgstr ""
+msgstr "{speed}/s"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{what} didn't go"
-msgstr ""
+msgstr "{what} n’a pas été transféré"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "{what} went without marks"
-msgstr ""
+msgstr "{what} a été transféré sans ses marqueurs"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Moving “{name}” to “{dest}”"
-msgstr ""
+msgstr "Déplacement de « {name} » vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Copying “{name}” to “{dest}”"
-msgstr ""
+msgstr "Copie de « {name} » vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Moved “{name}” to “{dest}”"
-msgstr ""
+msgstr "« {name} » déplacé vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Copied “{name}” to “{dest}”"
-msgstr ""
+msgstr "« {name} » copié vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Stopped moving “{name}” to “{dest}”"
-msgstr ""
+msgstr "Déplacement de « {name} » vers « {dest} » interrompu"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Stopped copying “{name}” to “{dest}”"
-msgstr ""
+msgstr "Copie de « {name} » vers « {dest} » interrompue"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Couldn't move “{name}” to “{dest}”"
-msgstr ""
+msgstr "Impossible de déplacer « {name} » vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Couldn't copy “{name}” to “{dest}”"
-msgstr ""
+msgstr "Impossible de copier « {name} » vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Moving {what} to “{dest}”"
-msgstr ""
+msgstr "Déplacement de {what} vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Copying {what} to “{dest}”"
-msgstr ""
+msgstr "Copie de {what} vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/notices.rs
 msgid "Moved {what} to “{dest}”"
-msgstr ""
+msgstr "{what} déplacé vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/notices.rs
 msgid "Copied {what} to “{dest}”"
-msgstr ""
+msgstr "{what} copié vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/notices.rs
 msgid "Stopped moving {what} to “{dest}”"
-msgstr ""
+msgstr "Déplacement de {what} vers « {dest} » interrompu"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/notices.rs
 msgid "Stopped copying {what} to “{dest}”"
-msgstr ""
+msgstr "Copie de {what} vers « {dest} » interrompue"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Couldn't move {what} to “{dest}”"
-msgstr ""
+msgstr "Impossible de déplacer {what} vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Couldn't copy {what} to “{dest}”"
-msgstr ""
+msgstr "Impossible de copier {what} vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Nothing was copied to “{dest}”"
-msgstr ""
+msgstr "Aucun élément n’a été copié vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Nothing was moved to “{dest}”"
-msgstr ""
+msgstr "Aucun élément n’a été déplacé vers « {dest} »"
 
 #. some of the items didn't go; {total} is two or more. "Copied 17 of 31 items to “Backup”".
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Copied {done} of {total} items to “{dest}”"
-msgstr ""
+msgstr "{done} éléments sur {total} copiés vers « {dest} »"
 
 #. some of the items didn't go; {total} is two or more. "Moved 17 of 31 items to “Backup”".
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Moved {done} of {total} items to “{dest}”"
-msgstr ""
+msgstr "{done} éléments sur {total} déplacés vers « {dest} »"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "From {from} to {to}"
-msgstr ""
+msgstr "De {from} vers {to}"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Resume"
-msgstr ""
+msgstr "Reprendre"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 #: crates/glint-views/src/components/preview/picture/playback.rs
 #: crates/glint-views/src/components/preview/player/draw.rs
 msgid "Pause"
-msgstr ""
+msgstr "Mettre en pause"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Pause: a file half-copied waits where it is"
-msgstr ""
+msgstr "Pause : un fichier partiellement copié reste à son emplacement"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Cancel: what's copied stays, a file half-copied goes"
-msgstr ""
+msgstr "Annuler : les éléments copiés sont conservés, le fichier partiel est supprimé"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "{title}: {n}%"
-msgstr ""
+msgstr "{title} : {n} %"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "The copy queue asks you"
-msgstr ""
+msgstr "La file de copie attend votre réponse"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Copy queue · {n}%"
-msgstr ""
+msgstr "File de copie · {n} %"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "All done"
-msgstr ""
+msgstr "Tout est terminé"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Waiting for your answer"
-msgstr ""
+msgstr "En attente de votre réponse"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "{n} running"
-msgstr ""
+msgstr "{n} en cours"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Clear finished"
-msgstr ""
+msgstr "Effacer les tâches terminées"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Clear finished: take the ended jobs off the list"
-msgstr ""
+msgstr "Effacer les tâches terminées : retirer de la liste les opérations achevées"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Copy queue"
-msgstr ""
+msgstr "File de copie"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Hide the copy queue"
-msgstr ""
+msgstr "Masquer la file de copie"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "Jobs"
-msgstr ""
+msgstr "Tâches"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 #: crates/glint-views/src/notices.rs
 msgid "Replace it"
-msgstr ""
+msgstr "Remplacer"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 #: crates/glint-views/src/notices.rs
 msgid "Skip it"
-msgstr ""
+msgstr "Ignorer"
 
 #: crates/glint-views/src/components/copy_queue/mod.rs
 msgid "For the rest too"
-msgstr ""
+msgstr "Appliquer aussi aux suivants"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "New since the mark"
