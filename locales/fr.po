@@ -14959,38 +14959,38 @@ msgid "Read the files beside those you choose it for, and in the folders there"
 msgstr "Lire les fichiers situés à côté de ceux pour lesquels vous l’avez choisi, ainsi que ceux de leurs dossiers"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Read the files in the folders you open"
-msgstr ""
+msgstr "Lire les fichiers des dossiers que vous ouvrez"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Read the files and folders you pick for it"
-msgstr ""
+msgstr "Lire les fichiers et dossiers que vous sélectionnez"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Read {place}"
-msgstr ""
+msgstr "Lire {place}"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Put new files beside what you choose it for, or into it"
-msgstr ""
+msgstr "Placer les nouveaux fichiers à côté des éléments concernés ou à l’intérieur de ceux-ci"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Change the files you choose it for"
-msgstr ""
+msgstr "Modifier les fichiers concernés"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Change the files and folders you pick for it"
-msgstr ""
+msgstr "Modifier les fichiers et dossiers que vous sélectionnez"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid ""
 "Suggest what to move, rename or recycle. Glint does it only once you agree"
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Exchange data with {host}"
-msgstr ""
+msgstr "Échanger des données avec {host}"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Exchange data with the servers you let it reach"
-msgstr ""
+msgstr "Échanger des données avec les serveurs auxquels vous l’autorisez à accéder"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Exchange data with devices in your network"
-msgstr ""
+msgstr "Échanger des données avec les appareils de votre réseau"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Change how Glint looks, and save themes"
-msgstr ""
+msgstr "Modifier l’apparence de Glint et enregistrer des thèmes"
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid ""
 "Let your own agent, such as Claude Code, work on its pages. The agent uses "
@@ -14999,46 +14999,46 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/grants.rs
 msgid "Start {program}"
-msgstr ""
+msgstr "Démarrer {program}"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "{name}, picture {n} of {count}"
-msgstr ""
+msgstr "{name}, image {n} sur {count}"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Couldn't take it back"
-msgstr ""
+msgstr "Impossible d’annuler"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Couldn't open the folder"
-msgstr ""
+msgstr "Impossible d’ouvrir le dossier"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/ask.rs
 msgid "By {author}"
-msgstr ""
+msgstr "Par {author}"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/ask.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Version {version}"
-msgstr ""
+msgstr "Version {version}"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "In English"
-msgstr ""
+msgstr "En anglais"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Installed"
-msgstr ""
+msgstr "Installé"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "What's new in {version}"
-msgstr ""
+msgstr "Nouveautés de la version {version}"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Show the picture larger"
-msgstr ""
+msgstr "Afficher l’image en plus grand"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Its commands are in the right-click menus and the command palette"
-msgstr ""
+msgstr "Ses commandes figurent dans les menus contextuels et la palette de commandes"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Use it"
-msgstr ""
+msgstr "Utiliser"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid ""
 "Glint takes each change as soon as a file is saved, and says what is wrong "
@@ -15046,74 +15046,74 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "I'm working on it"
-msgstr ""
+msgstr "En cours de développement"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Open its folder"
-msgstr ""
+msgstr "Ouvrir son dossier"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "On this PC"
-msgstr ""
+msgstr "Sur ce PC"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "A server that it may reach"
-msgstr ""
+msgstr "Un serveur auquel il peut accéder"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "A password that it keeps"
-msgstr ""
+msgstr "Un mot de passe qu’il conserve"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Take back “{name}”"
-msgstr ""
+msgstr "Annuler « {name} »"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "You gave it"
-msgstr ""
+msgstr "Vous l’avez fourni"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Its source code"
-msgstr ""
+msgstr "Son code source"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Report it"
-msgstr ""
+msgstr "Le signaler"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "It adds nothing that this version of Glint knows."
-msgstr ""
+msgstr "Il n’ajoute rien que cette version de Glint puisse utiliser."
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "It adds"
-msgstr ""
+msgstr "Il ajoute"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "It may"
-msgstr ""
+msgstr "Il peut"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Shows {types} files"
-msgstr ""
+msgstr "Affiche les fichiers {types}"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "For {types}"
-msgstr ""
+msgstr "Pour les fichiers {types}"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "A column of the file list"
-msgstr ""
+msgstr "Une colonne de la liste des fichiers"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "In the file list"
-msgstr ""
+msgstr "Dans la liste des fichiers"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "In the command palette, after “{keyword}”"
-msgstr ""
+msgstr "Dans la palette de commandes, après « {keyword} »"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "A page of its own"
-msgstr ""
+msgstr "Une page dédiée"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "For {types} and folders"
-msgstr ""
+msgstr "Pour les fichiers {types} et les dossiers"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "For the folder that is open"
-msgstr ""
+msgstr "Pour le dossier ouvert"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "For files"
-msgstr ""
+msgstr "Pour les fichiers"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "For folders"
-msgstr ""
+msgstr "Pour les dossiers"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "For files and folders"
-msgstr ""
+msgstr "Pour les fichiers et les dossiers"
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid ""
 "There is a folder called “{name}” among your plugins already, so this one "
@@ -15121,43 +15121,43 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/ask.rs
 msgid "Update {name}?"
-msgstr ""
+msgstr "Mettre à jour {name} ?"
 #: crates/glint-views/src/dialogs/plugin/market/ask.rs
 msgid "Install {name}?"
-msgstr ""
+msgstr "Installer {name} ?"
 #: crates/glint-views/src/dialogs/plugin/market/ask.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "It wants more than you allowed before."
-msgstr ""
+msgstr "Il demande davantage d’autorisations que celles accordées précédemment."
 #: crates/glint-views/src/dialogs/plugin/market/large.rs
 msgid "Previous picture"
-msgstr ""
+msgstr "Image précédente"
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "Look for a sign"
-msgstr ""
+msgstr "Rechercher un symbole"
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "Your name, or one that people know you by"
-msgstr ""
+msgstr "Votre nom ou celui sous lequel vous êtes connu"
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "Use 2 to 40 small letters and digits, with single dashes between them."
-msgstr ""
+msgstr "Utilisez de 2 à 40 lettres minuscules et chiffres, séparés par des tirets simples."
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "This would be taken for something of Glint's own."
-msgstr ""
+msgstr "Ce nom pourrait être confondu avec un élément propre à Glint."
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "A plugin of the marketplace is called this already."
-msgstr ""
+msgstr "Un plug-in de la boutique porte déjà ce nom."
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "In the marketplace it can't be changed any more."
-msgstr ""
+msgstr "Il ne pourra plus être modifié dans la boutique."
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "Made by"
-msgstr ""
+msgstr "Créé par"
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "It begins with"
-msgstr ""
+msgstr "Commence par"
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid ""
 "Glint writes a small one that works, for you to change. More can come to it "
@@ -15165,40 +15165,40 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "No sign is called that. Their names are in English."
-msgstr ""
+msgstr "Aucun symbole ne porte ce nom. Leurs noms sont en anglais."
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "Sign"
-msgstr ""
+msgstr "Symbole"
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "Download and make"
-msgstr ""
+msgstr "Télécharger et créer"
 #: crates/glint-views/src/dialogs/plugin/market/make.rs
 msgid "Make"
-msgstr ""
+msgstr "Créer"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "{name} doesn't run anymore"
-msgstr ""
+msgstr "{name} ne fonctionne plus"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "It was taken out of the marketplace: {why}"
-msgstr ""
+msgstr "Il a été retiré de la boutique : {why}"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "Couldn't switch the plugin on"
-msgstr ""
+msgstr "Impossible d’activer le plug-in"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "Couldn't switch the plugin off"
-msgstr ""
+msgstr "Impossible de désactiver le plug-in"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "{name} is updated"
-msgstr ""
+msgstr "{name} est à jour"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "It adds: {names}"
-msgstr ""
+msgstr "Il ajoute : {names}"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "In the right-click menus: {commands}"
-msgstr ""
+msgstr "Dans les menus contextuels : {commands}"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "Replace the changed {name}?"
-msgstr ""
+msgstr "Remplacer {name} qui a été modifié ?"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid ""
 "Its files were changed since it was installed. The folder with the changes "
@@ -15206,75 +15206,75 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "Remove {name}?"
-msgstr ""
+msgstr "Supprimer {name} ?"
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "Everything the plugin has kept on this PC is deleted with it."
-msgstr ""
+msgstr "Toutes les données du plug-in conservées sur ce PC seront également supprimées."
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Wants more"
-msgstr ""
+msgstr "Demande davantage d’autorisations"
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Version {version}: {news}"
-msgstr ""
+msgstr "Version {version} : {news}"
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Taken out of the marketplace: {why}"
-msgstr ""
+msgstr "Retiré de la boutique : {why}"
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Thumbnails"
-msgstr ""
+msgstr "Miniatures"
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Marks on files"
-msgstr ""
+msgstr "Marques sur les fichiers"
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Stop installing {name}"
-msgstr ""
+msgstr "Arrêter l’installation de {name}"
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Update {name}"
-msgstr ""
+msgstr "Mettre à jour {name}"
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Use {name}"
-msgstr ""
+msgstr "Utiliser {name}"
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "Send it to the marketplace"
-msgstr ""
+msgstr "Envoyer à la boutique"
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid ""
 "The marketplace has version {version} of it. Give this one a higher number."
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "What the marketplace checks"
-msgstr ""
+msgstr "Vérifications effectuées par la boutique"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "{n} fault"
-msgstr ""
+msgstr "{n} erreur"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "{n} faults"
-msgstr ""
+msgstr "{n} erreurs"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "{n} test passed"
-msgstr ""
+msgstr "{n} test réussi"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "{n} tests passed"
-msgstr ""
+msgstr "{n} tests réussis"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "And {n} more fault"
-msgstr ""
+msgstr "Et {n} erreur supplémentaire"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 #: crates/glint-views/src/dialogs/submit_theme.rs
 msgid "And {n} more faults"
-msgstr ""
+msgstr "Et {n} erreurs supplémentaires"
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "Nothing is wrong"
-msgstr ""
+msgstr "Aucun problème détecté"
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid ""
 "Glint puts the plugin into one file and opens a form on GitHub that it goes "
@@ -15284,7 +15284,7 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "Open the form"
-msgstr ""
+msgstr "Ouvrir le formulaire"
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid ""
 "The form is open in your browser. Press the box under “The file” there, then "
@@ -15298,66 +15298,66 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "Show the file"
-msgstr ""
+msgstr "Afficher le fichier"
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "Open the form again"
-msgstr ""
+msgstr "Rouvrir le formulaire"
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "Not yet"
-msgstr ""
+msgstr "Pas encore"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Search plugins"
-msgstr ""
+msgstr "Rechercher des plug-ins"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Parts of the marketplace"
-msgstr ""
+msgstr "Rubriques de la boutique"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Plugins folder"
-msgstr ""
+msgstr "Dossier des plug-ins"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "{n} plugin found"
-msgstr ""
+msgstr "{n} plug-in trouvé"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "{n} plugins found"
-msgstr ""
+msgstr "{n} plug-ins trouvés"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "{n} plugin on this PC"
-msgstr ""
+msgstr "{n} plug-in sur ce PC"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "{n} plugins on this PC"
-msgstr ""
+msgstr "{n} plug-ins sur ce PC"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "{n} plugin"
-msgstr ""
+msgstr "{n} plug-in"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "{n} plugins"
-msgstr ""
+msgstr "{n} plug-ins"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Order"
-msgstr ""
+msgstr "Ordre"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "{n} more plugin needs a newer version of Glint."
-msgstr ""
+msgstr "{n} plug-in supplémentaire nécessite une version plus récente de Glint."
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "{n} more plugins need a newer version of Glint."
-msgstr ""
+msgstr "{n} plug-ins supplémentaires nécessitent une version plus récente de Glint."
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "The marketplace can't be reached"
-msgstr ""
+msgstr "Impossible d’accéder à la boutique"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Date of this list: {date}. {reason}"
-msgstr ""
+msgstr "Date de cette liste : {date}. {reason}"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "No plugin matches “{words}”"
-msgstr ""
+msgstr "Aucun plug-in ne correspond à « {words} »"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid ""
 "What you install from the marketplace is here, and what you put in the "
@@ -15365,108 +15365,108 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "No plugins yet"
-msgstr ""
+msgstr "Aucun plug-in pour le moment"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "All plugins are up to date"
-msgstr ""
+msgstr "Tous les plug-ins sont à jour"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "There is nothing here yet"
-msgstr ""
+msgstr "Il n’y a encore rien ici"
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Kinds"
-msgstr ""
+msgstr "Types"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Glint checks its code as soon as {name} is here."
-msgstr ""
+msgstr "Glint vérifie son code dès que {name} est disponible."
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "When it ran last: {error}"
-msgstr ""
+msgstr "Dernière exécution : {error}"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Send it in…"
-msgstr ""
+msgstr "L’envoyer…"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Couldn't copy the log"
-msgstr ""
+msgstr "Impossible de copier le journal"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Copy the log"
-msgstr ""
+msgstr "Copier le journal"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Log"
-msgstr ""
+msgstr "Journal"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Nothing is wrong with its code"
-msgstr ""
+msgstr "Aucun problème dans son code"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Try it"
-msgstr ""
+msgstr "Essayer"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Choose a file of these types and open the preview ({0}): {types}"
-msgstr ""
+msgstr "Choisissez un fichier de ces types et ouvrez l’aperçu ({0}) : {types}"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Look at files of these types in the grid ({0}): {types}"
-msgstr ""
+msgstr "Afficher les fichiers de ces types dans la grille ({0}) : {types}"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Right-click a column's head in the file list and tick it there"
-msgstr ""
+msgstr "Faites un clic droit sur l’en-tête d’une colonne de la liste des fichiers et cochez-la"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Look at the names in the file list"
-msgstr ""
+msgstr "Afficher les noms dans la liste des fichiers"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Press {0} and type “{keyword}” first"
-msgstr ""
+msgstr "Appuyez sur {0} et saisissez d’abord « {keyword} »"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Press {0} and type something"
-msgstr ""
+msgstr "Appuyez sur {0} et saisissez quelque chose"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Open it in the sidebar, under Plugins"
-msgstr ""
+msgstr "Ouvrez-le dans la barre latérale, sous Plug-ins"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Right-click a folder, or a file of these types: {types}"
-msgstr ""
+msgstr "Faites un clic droit sur un dossier ou sur un fichier de ces types : {types}"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Right-click a file of these types: {types}"
-msgstr ""
+msgstr "Faites un clic droit sur un fichier de ces types : {types}"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Right-click the empty space in a folder"
-msgstr ""
+msgstr "Faites un clic droit dans une zone vide du dossier"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Right-click a file"
-msgstr ""
+msgstr "Faites un clic droit sur un fichier"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Right-click a folder"
-msgstr ""
+msgstr "Faites un clic droit sur un dossier"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Right-click a file or a folder"
-msgstr ""
+msgstr "Faites un clic droit sur un fichier ou un dossier"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "Checking its code…"
-msgstr ""
+msgstr "Vérification de son code…"
 #: crates/glint-views/src/dialogs/plugin/market/workshop.rs
 msgid "You make it"
-msgstr ""
+msgstr "Créé par vous"
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Download {name}?"
-msgstr ""
+msgstr "Télécharger {name} ?"
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Run the plugin “{name}”?"
-msgstr ""
+msgstr "Exécuter le plug-in « {name} » ?"
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Download and run"
-msgstr ""
+msgstr "Télécharger et exécuter"
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Download and allow"
-msgstr ""
+msgstr "Télécharger et autoriser"
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Allow and run"
-msgstr ""
+msgstr "Autoriser et exécuter"
 #: crates/glint-views/src/dialogs/plugin/question.rs
 #: crates/glint-views/src/plugins/page/wishes/address.rs
 msgid "Allow"
-msgstr ""
+msgstr "Autoriser"
 #: crates/glint-views/src/dialogs/plugin/question.rs
 msgid "Its files have changed since you allowed it."
 msgstr ""
