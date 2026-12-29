@@ -1135,52 +1135,52 @@ msgstr "Impossible de lire le fichier qui les contient : {error}"
 #. where a photo or video was taken, under its preview (a link to the map).
 #: crates/glint-core/src/media.rs
 msgid "Place"
-msgstr ""
+msgstr "Lieu"
 
 #: crates/glint-core/src/media.rs
 #: crates/glint-views/src/components/copy_queue/job.rs
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "{n} s"
-msgstr ""
+msgstr "{n} s"
 
 #: crates/glint-core/src/media.rs
 msgid "1/{n} s"
-msgstr ""
+msgstr "1/{n} s"
 
 #: crates/glint-core/src/media.rs
 msgid "Taken"
-msgstr ""
+msgstr "Prise de vue"
 
 #: crates/glint-core/src/media.rs
 msgid "Camera"
-msgstr ""
+msgstr "Appareil photo"
 
 #: crates/glint-core/src/media.rs
 msgid "Lens"
-msgstr ""
+msgstr "Objectif"
 
 #: crates/glint-core/src/media.rs
 msgid "f/{n}"
-msgstr ""
+msgstr "f/{n}"
 
 #: crates/glint-core/src/media.rs
 msgid "ISO {iso}"
-msgstr ""
+msgstr "ISO {iso}"
 
 #. a photo's camera settings, under its preview: "1/250 s · f/2.8 · ISO 100".
 #: crates/glint-core/src/media.rs
 msgid "Exposure"
-msgstr ""
+msgstr "Exposition"
 
 #. when a video was recorded, under its preview.
 #: crates/glint-core/src/media.rs
 msgid "Recorded"
-msgstr ""
+msgstr "Enregistré"
 
 #. how long a video or song plays, under its preview: "3:07".
 #: crates/glint-core/src/media.rs
 msgid "Length"
-msgstr ""
+msgstr "Durée"
 
 #: crates/glint-core/src/media.rs crates/glint-model/src/columns.rs
 msgid "Dimensions"
@@ -1189,7 +1189,7 @@ msgstr "Dimensions"
 #. a lens's focal length and the one a full-frame camera needs for the same view, in a photo's Exposure row: "4 mm (26 mm full-frame)".
 #: crates/glint-core/src/media.rs
 msgid "{mm} mm ({full} mm full-frame)"
-msgstr ""
+msgstr "{mm} mm ({full} mm en plein format)"
 
 #. a song's place on its album, in the Track row of its preview: "3 of 12".
 #: crates/glint-core/src/media.rs
@@ -1199,46 +1199,46 @@ msgstr ""
 #: crates/glint-views/src/dialogs/compare_files/text/toolbar.rs
 #: crates/glint-views/src/dialogs/plugin/market/large.rs
 msgid "{n} of {total}"
-msgstr ""
+msgstr "{n} sur {total}"
 
 #. a song's bit rate, in the Quality row of its preview.
 #: crates/glint-core/src/media.rs
 msgid "{bitrate} kbps"
-msgstr ""
+msgstr "{bitrate} kbit/s"
 
 #. a song's sample rate, in the Quality row of its preview: "44.1 kHz".
 #: crates/glint-core/src/media.rs
 msgid "{rate} kHz"
-msgstr ""
+msgstr "{rate} kHz"
 
 #. a song's bit depth, in the Quality row of its preview: "16-bit".
 #: crates/glint-core/src/media.rs
 msgid "{depth}-bit"
-msgstr ""
+msgstr "{depth} bits"
 
 #. a recording with one sound channel, in the Quality row of a song's preview.
 #: crates/glint-core/src/media.rs
 msgid "mono"
-msgstr ""
+msgstr "mono"
 
 #. a recording with two sound channels, in the Quality row of a song's preview.
 #: crates/glint-core/src/media.rs
 msgid "stereo"
-msgstr ""
+msgstr "stéréo"
 
 #. a count of one: {n} is 1
 #: crates/glint-core/src/media.rs
 msgid "{n} channel"
-msgstr ""
+msgstr "{n} canal"
 
 #. a count other than one: {n} is the number
 #: crates/glint-core/src/media.rs
 msgid "{n} channels"
-msgstr ""
+msgstr "{n} canaux"
 
 #: crates/glint-core/src/media.rs
 msgid "Title"
-msgstr ""
+msgstr "Titre"
 
 #: crates/glint-core/src/media.rs crates/glint-model/src/columns.rs
 msgid "Artist"
@@ -1246,7 +1246,7 @@ msgstr "Artiste"
 
 #: crates/glint-core/src/media.rs
 msgid "{album} ({year})"
-msgstr ""
+msgstr "{album} ({year})"
 
 #: crates/glint-core/src/media.rs crates/glint-model/src/columns.rs
 msgid "Album"
@@ -1254,15 +1254,15 @@ msgstr "Album"
 
 #: crates/glint-core/src/media.rs
 msgid "Track"
-msgstr ""
+msgstr "Piste"
 
 #: crates/glint-core/src/media.rs
 msgid "Genre"
-msgstr ""
+msgstr "Genre"
 
 #: crates/glint-core/src/media.rs
 msgid "Quality"
-msgstr ""
+msgstr "Qualité"
 
 #: crates/glint-core/src/media_tools.rs
 msgid "FFmpeg finds no video or sound in it"
@@ -1613,31 +1613,31 @@ msgstr ""
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "Glint has no password for {share} on this PC"
-msgstr ""
+msgstr "Glint ne possède aucun mot de passe pour {share} sur ce PC"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "{server} didn't take that user name and password"
-msgstr ""
+msgstr "{server} a refusé ce nom d’utilisateur et ce mot de passe"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "{server} doesn't show that account what it shares"
-msgstr ""
+msgstr "{server} ne présente aucun partage à ce compte"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "{server} doesn't let that account into “{name}”"
-msgstr ""
+msgstr "{server} n’autorise pas ce compte à accéder à « {name} »"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "{server} locked that account after too many wrong passwords"
-msgstr ""
+msgstr "{server} a verrouillé ce compte après trop de mots de passe incorrects"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "That account is turned off on {server}"
-msgstr ""
+msgstr "Ce compte est désactivé sur {server}"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "That account's password has expired on {server}"
-msgstr ""
+msgstr "Le mot de passe de ce compte a expiré sur {server}"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid ""
@@ -1652,51 +1652,51 @@ msgstr ""
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "{server} doesn't sign what it sends, which Windows here requires"
-msgstr ""
+msgstr "{server} ne signe pas les données qu’il envoie, contrairement à ce qu’exige Windows sur ce PC"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "{server} has no share named “{name}”"
-msgstr ""
+msgstr "{server} ne possède aucun partage nommé « {name} »"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "This PC isn't on a network"
-msgstr ""
+msgstr "Ce PC n’est connecté à aucun réseau"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "{server} isn't answering: it may be asleep, off, or on another network"
-msgstr ""
+msgstr "{server} ne répond pas : il est peut-être en veille, éteint ou connecté à un autre réseau"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "Glint can't find {server} on this network"
-msgstr ""
+msgstr "Glint ne trouve pas {server} sur ce réseau"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "Glint can't reach {server}: {error}"
-msgstr ""
+msgstr "Glint ne parvient pas à joindre {server} : {error}"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "Windows couldn't open {share}: {error}"
-msgstr ""
+msgstr "Windows n’a pas pu ouvrir {share} : {error}"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "Glint hasn't seen {server}'s network card yet"
-msgstr ""
+msgstr "Glint n’a pas encore détecté la carte réseau de {server}"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "Glint hasn't seen {server}'s address yet"
-msgstr ""
+msgstr "Glint n’a pas encore détecté l’adresse de {server}"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "Glint couldn't send the wake-up: {error}"
-msgstr ""
+msgstr "Glint n’a pas pu envoyer le signal de réveil : {error}"
 
 #: crates/glint-core/src/remote/smb.rs
 msgid "Glint couldn't send the wake-up on this network"
-msgstr ""
+msgstr "Glint n’a pas pu envoyer le signal de réveil sur ce réseau"
 
 #: crates/glint-core/src/sheet.rs
 msgid "Glint doesn't read .{extension} files as spreadsheets."
-msgstr ""
+msgstr "Glint ne lit pas les fichiers .{extension} comme des feuilles de calcul."
 
 #: crates/glint-core/src/sheet.rs
 msgid ""
@@ -1711,11 +1711,11 @@ msgstr ""
 
 #: crates/glint-core/src/sheet.rs
 msgid "This workbook has too many cells to preview: open it to read it."
-msgstr ""
+msgstr "Ce classeur contient trop de cellules pour être prévisualisé : ouvrez-le pour le consulter."
 
 #: crates/glint-core/src/sheet.rs
 msgid "This workbook has no sheet to show."
-msgstr ""
+msgstr "Ce classeur ne contient aucune feuille à afficher."
 
 #: crates/glint-core/src/sheet.rs
 msgid ""
@@ -1730,15 +1730,15 @@ msgstr ""
 
 #: crates/glint-core/src/sheet.rs
 msgid "This sheet has too many fields, so it can't be saved as a CSV file."
-msgstr ""
+msgstr "Cette feuille contient trop de champs pour être enregistrée au format CSV."
 
 #: crates/glint-core/src/sheet.rs
 msgid "This workbook can't be read: {error}"
-msgstr ""
+msgstr "Impossible de lire ce classeur : {error}"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Previous versions are read-only: copy what you need out of them"
-msgstr ""
+msgstr "Les versions précédentes sont en lecture seule : copiez-en les éléments dont vous avez besoin"
 
 #: crates/glint-core/src/shell/error.rs
 msgid ""
@@ -1748,31 +1748,31 @@ msgstr ""
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Another app is using the clipboard. Try again."
-msgstr ""
+msgstr "Une autre application utilise le presse-papiers. Réessayez."
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Windows couldn't show the properties"
-msgstr ""
+msgstr "Windows n’a pas pu afficher les propriétés"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Windows doesn't let your account open it."
-msgstr ""
+msgstr "Windows n’autorise pas votre compte à l’ouvrir."
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Some of these items no longer exist"
-msgstr ""
+msgstr "Certains de ces éléments n’existent plus"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Couldn't open a terminal: {error}"
-msgstr ""
+msgstr "Impossible d’ouvrir un terminal : {error}"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "It runs once for each item, for up to {count} at a time. Select fewer."
-msgstr ""
+msgstr "Cette opération est exécutée pour chaque élément, jusqu’à {count} simultanément. Sélectionnez-en moins."
 
 #: crates/glint-core/src/shell/error.rs
 msgid "There are too many items for one command line. Select fewer."
-msgstr ""
+msgstr "La ligne de commande ne peut pas contenir autant d’éléments. Réduisez votre sélection."
 
 #: crates/glint-core/src/shell/error.rs
 msgid ""
@@ -1788,11 +1788,11 @@ msgstr ""
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Windows can't find the program {name}"
-msgstr ""
+msgstr "Windows ne trouve pas le programme {name}"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Only a drive with a letter can be ejected"
-msgstr ""
+msgstr "Seul un lecteur associé à une lettre peut être éjecté"
 
 #: crates/glint-core/src/shell/error.rs
 msgid ""
@@ -1802,80 +1802,80 @@ msgstr ""
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Windows didn't eject it: something on it may still be open"
-msgstr ""
+msgstr "Windows ne l’a pas éjecté : un élément est peut-être encore ouvert dessus"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "Image rotation failed"
-msgstr ""
+msgstr "La rotation de l’image a échoué"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "The photo's orientation couldn't be read"
-msgstr ""
+msgstr "Impossible de lire l’orientation de la photo"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "The window closed before it could do this"
-msgstr ""
+msgstr "La fenêtre s’est fermée avant que cette opération puisse être effectuée"
 
 #: crates/glint-core/src/shell/error.rs
 msgid "{path} has no name"
-msgstr ""
+msgstr "{path} ne possède aucun nom"
 
 #: crates/glint-core/src/shell/error.rs crates/glint-views/src/notices.rs
 msgid "Too big for the Recycle Bin"
-msgstr ""
+msgstr "Trop volumineux pour la Corbeille"
 
 #: crates/glint-core/src/sizes.rs
 msgid "Glint can't find its own program to measure with: {error}"
-msgstr ""
+msgstr "Glint ne trouve pas son propre programme de mesure : {error}"
 
 #: crates/glint-core/src/sizes.rs
 msgid "Couldn't start measuring: {error}"
-msgstr ""
+msgstr "Impossible de démarrer la mesure : {error}"
 
 #: crates/glint-core/src/sizes.rs
 msgid "Couldn't read the sizes."
-msgstr ""
+msgstr "Impossible de lire les tailles."
 
 #: crates/glint-core/src/sizes.rs
 msgid "The sizes measured couldn't be read: {error}"
-msgstr ""
+msgstr "Impossible de lire les tailles mesurées : {error}"
 
 #: crates/glint-core/src/text_search.rs
 msgid "Can't find “{path}”. Check the folder path and try again."
-msgstr ""
+msgstr "Impossible de trouver « {path} ». Vérifiez le chemin du dossier et réessayez."
 
 #: crates/glint-core/src/text_search.rs
 msgid "Couldn't read what {name} printed."
-msgstr ""
+msgstr "Impossible de lire la sortie de {name}."
 
 #: crates/glint-core/src/text_search.rs
 msgid "Windows couldn't start the search's thread: {error}"
-msgstr ""
+msgstr "Windows n’a pas pu démarrer le processus de recherche : {error}"
 
 #: crates/glint-core/src/textenc.rs
 msgid "Glint doesn't know the encoding “{encoding}”"
-msgstr ""
+msgstr "Glint ne reconnaît pas l’encodage « {encoding} »"
 
 #: crates/glint-core/src/textenc.rs
 #: crates/glint-views/src/components/preview/text/reading.rs
 msgid "It isn't a text file"
-msgstr ""
+msgstr "Ce n’est pas un fichier texte"
 
 #: crates/glint-core/src/textenc.rs
 msgid "It's UTF-8 already"
-msgstr ""
+msgstr "Il est déjà en UTF-8"
 
 #: crates/glint-core/src/textenc.rs crates/glint-core/src/versions.rs
 msgid "It has no file name"
-msgstr ""
+msgstr "Il ne possède aucun nom de fichier"
 
 #: crates/glint-core/src/themes/offering.rs
 msgid "Couldn't send the theme: {error}"
-msgstr ""
+msgstr "Impossible d’envoyer le thème : {error}"
 
 #: crates/glint-core/src/themes/offering.rs
 msgid "Something in the theme has to be changed first:"
-msgstr ""
+msgstr "Un élément du thème doit d’abord être modifié :"
 
 #: crates/glint-core/src/themes/offering.rs
 msgid ""
@@ -1884,11 +1884,11 @@ msgstr ""
 
 #: crates/glint-core/src/themes/offering.rs
 msgid "The gallery has a theme with this name already. Give yours another one."
-msgstr ""
+msgstr "La galerie contient déjà un thème portant ce nom. Choisissez un autre nom."
 
 #: crates/glint-core/src/themes/offering.rs
 msgid "The gallery has this theme already, just as it is."
-msgstr ""
+msgstr "La galerie contient déjà ce thème à l’identique."
 
 #: crates/glint-core/src/themes/offering.rs
 msgid ""
@@ -1898,31 +1898,31 @@ msgstr ""
 
 #: crates/glint-core/src/themes/offering.rs
 msgid "Many themes were sent from here today. Try again tomorrow."
-msgstr ""
+msgstr "Trop de thèmes ont été envoyés depuis cet emplacement aujourd’hui. Réessayez demain."
 
 #: crates/glint-core/src/themes/offering.rs
 msgid "The theme wasn't taken: {error}"
-msgstr ""
+msgstr "Le thème n’a pas été accepté : {error}"
 
 #: crates/glint-core/src/themes.rs
 msgid "Couldn't get the community's themes: {error}"
-msgstr ""
+msgstr "Impossible de récupérer les thèmes de la communauté : {error}"
 
 #: crates/glint-core/src/themes.rs
 msgid "The list of themes is bigger than expected"
-msgstr ""
+msgstr "La liste des thèmes est plus volumineuse que prévu"
 
 #: crates/glint-core/src/time_machine.rs
 msgid "This moment names no shadow copy to read from."
-msgstr ""
+msgstr "Cet instantané ne désigne aucune copie de volume à lire."
 
 #: crates/glint-core/src/time_machine.rs
 msgid "Couldn't read the shadow copy: {error}"
-msgstr ""
+msgstr "Impossible de lire la copie de volume : {error}"
 
 #: crates/glint-core/src/time_machine.rs
 msgid "Couldn't read the folder: {error}"
-msgstr ""
+msgstr "Impossible de lire le dossier : {error}"
 
 #: crates/glint-core/src/time_machine.rs
 msgid ""
@@ -1932,19 +1932,19 @@ msgstr ""
 
 #: crates/glint-core/src/time_machine.rs
 msgid "Copy a moved folder from where it is now."
-msgstr ""
+msgstr "Copiez le dossier déplacé depuis son emplacement actuel."
 
 #: crates/glint-core/src/time_machine.rs crates/glint-core/src/versions.rs
 msgid "Couldn't restore it: {error}"
-msgstr ""
+msgstr "Impossible de le restaurer : {error}"
 
 #: crates/glint-core/src/time_machine.rs
 msgid "Only files can be staged for preview or comparison."
-msgstr ""
+msgstr "Seuls les fichiers peuvent être préparés pour un aperçu ou une comparaison."
 
 #: crates/glint-core/src/time_machine.rs
 msgid "The file's content is no longer where the USN journal says it went."
-msgstr ""
+msgstr "Le contenu du fichier ne se trouve plus à l’emplacement indiqué par le journal USN."
 
 #. a count of one: {n} is 1
 #: crates/glint-core/src/time_machine.rs
@@ -1952,7 +1952,7 @@ msgstr ""
 #: crates/glint-views/src/dialogs/history/chrome.rs
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "{n} change"
-msgstr ""
+msgstr "{n} modification"
 
 #. a count other than one: {n} is the number
 #: crates/glint-core/src/time_machine.rs
@@ -1960,40 +1960,40 @@ msgstr ""
 #: crates/glint-views/src/dialogs/history/chrome.rs
 #: crates/glint-views/src/dialogs/timeline/chrome.rs
 msgid "{n} changes"
-msgstr ""
+msgstr "{n} modifications"
 
 #: crates/glint-core/src/timeline.rs
 msgid "This folder doesn't exist."
-msgstr ""
+msgstr "Ce dossier n’existe pas."
 
 #: crates/glint-core/src/tools/installs.rs
 msgid "Downloading"
-msgstr ""
+msgstr "Téléchargement"
 
 #: crates/glint-core/src/tools/installs.rs
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Unpacking"
-msgstr ""
+msgstr "Décompression"
 
 #: crates/glint-core/src/tools/installs.rs
 msgid "The download didn't work, so Glint tries winget"
-msgstr ""
+msgstr "Le téléchargement a échoué ; Glint essaie donc avec winget"
 
 #: crates/glint-core/src/tools/installs.rs
 msgid "Downloading with winget"
-msgstr ""
+msgstr "Téléchargement avec winget"
 
 #: crates/glint-core/src/tools/installs.rs
 msgid "Installing with winget"
-msgstr ""
+msgstr "Installation avec winget"
 
 #: crates/glint-core/src/tools/winget.rs
 msgid "winget isn't available on this PC ({error})"
-msgstr ""
+msgstr "winget n’est pas disponible sur ce PC ({error})"
 
 #: crates/glint-core/src/tools/winget.rs
 msgid "winget couldn't install it: {said}"
-msgstr ""
+msgstr "winget n’a pas pu l’installer : {said}"
 
 #: crates/glint-core/src/tools.rs
 msgid "No tool is called {id}"
