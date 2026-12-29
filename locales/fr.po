@@ -11529,37 +11529,37 @@ msgid "For developers"
 msgstr "Pour les développeurs"
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "Comes with Glint"
-msgstr ""
+msgstr "Fourni avec Glint"
 #: crates/glint-views/src/components/settings/tools.rs
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Removing"
-msgstr ""
+msgstr "Suppression en cours"
 #: crates/glint-views/src/components/settings/tools.rs
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "{name} is removed"
-msgstr ""
+msgstr "{name} a été supprimé"
 #: crates/glint-views/src/components/settings/tools.rs
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 msgid "Couldn't remove {name}"
-msgstr ""
+msgstr "Impossible de supprimer {name}"
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "Ready"
-msgstr ""
+msgstr "Prêt"
 #: crates/glint-views/src/components/settings/tools.rs
 #: crates/glint-views/src/dialogs/plugin/market/about.rs
 msgid "Update to {version}"
-msgstr ""
+msgstr "Mettre à jour vers {version}"
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "Looking for them…"
-msgstr ""
+msgstr "Recherche en cours…"
 #: crates/glint-views/src/components/settings/tools.rs
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Update all ({count})"
-msgstr ""
+msgstr "Tout mettre à jour ({count})"
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "Look for each tool again"
-msgstr ""
+msgstr "Rechercher de nouveau chaque outil"
 #: crates/glint-views/src/components/settings/tools.rs
 msgid ""
 "ripgrep and fd come with Glint, and pdu's engine is built in. Other tools "
@@ -11577,153 +11577,153 @@ msgstr ""
 #: crates/glint-views/src/components/settings/tools.rs
 #: crates/glint-views/src/dialogs/plugin/market/rows.rs
 msgid "Install {name}"
-msgstr ""
+msgstr "Installer {name}"
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "Downloaded by Glint"
-msgstr ""
+msgstr "Téléchargé par Glint"
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "Installed on this PC"
-msgstr ""
+msgstr "Installé sur ce PC"
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "Not installed"
-msgstr ""
+msgstr "Non installé"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Saved searches"
-msgstr ""
+msgstr "Recherches enregistrées"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Remote connections"
-msgstr ""
+msgstr "Connexions distantes"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Search history"
-msgstr ""
+msgstr "Historique des recherches"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Folders the command palette ranks"
-msgstr ""
+msgstr "Dossiers classés par la palette de commandes"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Folders' own views"
-msgstr ""
+msgstr "Vues propres aux dossiers"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "every option here"
-msgstr ""
+msgstr "toutes les options ici"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "without their passwords"
-msgstr ""
+msgstr "sans leurs mots de passe"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "their columns, sort, grouping and list or grid"
-msgstr ""
+msgstr "leurs colonnes, leur tri, leur regroupement et leur affichage en liste ou en grille"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "with the tags used lately"
-msgstr ""
+msgstr "avec les étiquettes utilisées récemment"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/settings/transfer.rs
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "{n} label"
-msgstr ""
+msgstr "{n} étiquette"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/transfer.rs
 #: crates/glint-views/src/dialogs/marks_import.rs
 msgid "{n} labels"
-msgstr ""
+msgstr "{n} étiquettes"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} pinned item"
-msgstr ""
+msgstr "{n} élément épinglé"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} pinned items"
-msgstr ""
+msgstr "{n} éléments épinglés"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} saved search"
-msgstr ""
+msgstr "{n} recherche enregistrée"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} saved searches"
-msgstr ""
+msgstr "{n} recherches enregistrées"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} connection"
-msgstr ""
+msgstr "{n} connexion"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} connections"
-msgstr ""
+msgstr "{n} connexions"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} folder view"
-msgstr ""
+msgstr "{n} vue de dossier"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} folder views"
-msgstr ""
+msgstr "{n} vues de dossier"
 #. what an import took of a part, and how many more it left out: "3 pinned items, 1 left out".
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{entries}, {left_out} left out"
-msgstr ""
+msgstr "{entries}, {left_out} ignorés"
 #. what an import took, first in a list such as "the settings, 3 pinned items and 1 connection".
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "the settings"
-msgstr ""
+msgstr "les paramètres"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "the settings, {options} left out"
-msgstr ""
+msgstr "les paramètres, {options} ignorés"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} option"
-msgstr ""
+msgstr "{n} option"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} options"
-msgstr ""
+msgstr "{n} options"
 #. the name Export settings offers for the file, before its ".json", as Windows names a new file in its own language. {day} is the date, as 2026-12-11.
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Glint settings {day}"
-msgstr ""
+msgstr "Paramètres de Glint {day}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} remembered folder"
-msgstr ""
+msgstr "{n} dossier mémorisé"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} remembered folders"
-msgstr ""
+msgstr "{n} dossiers mémorisés"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Couldn't write the settings file: {reason}"
-msgstr ""
+msgstr "Impossible d’écrire le fichier de paramètres : {reason}"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Couldn't read the settings file: {reason}"
-msgstr ""
+msgstr "Impossible de lire le fichier de paramètres : {reason}"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "That isn't a Glint settings file."
-msgstr ""
+msgstr "Ce fichier n’est pas un fichier de paramètres de Glint."
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "That isn't a Glint settings file: it isn't JSON."
-msgstr ""
+msgstr "Ce fichier n’est pas un fichier de paramètres de Glint : il n’est pas au format JSON."
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "It's from a newer Glint: update this one first."
-msgstr ""
+msgstr "Ce fichier provient d’une version plus récente de Glint : mettez d’abord celle-ci à jour."
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Exported Glint's settings"
-msgstr ""
+msgstr "Paramètres de Glint exportés"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Couldn't export the settings"
-msgstr ""
+msgstr "Impossible d’exporter les paramètres"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Couldn't import it"
-msgstr ""
+msgstr "Impossible de l’importer"
 #: crates/glint-views/src/components/settings/transfer.rs
 #: crates/glint-views/src/notices/kept.rs
 msgid "Glint has no app data folder to keep it in."
-msgstr ""
+msgstr "Glint ne dispose d’aucun dossier de données d’application où l’enregistrer."
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Replaced with the file's"
-msgstr ""
+msgstr "Remplacé par ceux du fichier"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Added from the file"
-msgstr ""
+msgstr "Ajouté depuis le fichier"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Settings file"
-msgstr ""
+msgstr "Fichier de paramètres"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid ""
 "Settings, labels, pinned folders and files, saved searches and connections, "
@@ -11732,124 +11732,124 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Export…"
-msgstr ""
+msgstr "Exporter…"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Import…"
-msgstr ""
+msgstr "Importer…"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{part} ({count})"
-msgstr ""
+msgstr "{part} ({count})"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Add to what's here"
-msgstr ""
+msgstr "Ajouter à l’existant"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "What's here stays; what the file has besides is added"
-msgstr ""
+msgstr "L’existant est conservé ; le contenu supplémentaire du fichier est ajouté"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Replace what's here"
-msgstr ""
+msgstr "Remplacer l’existant"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Each part ticked becomes the file's"
-msgstr ""
+msgstr "Chaque partie cochée remplace celle du fichier"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "Glint {app}, {date}"
-msgstr ""
+msgstr "Glint {app}, {date}"
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "There's nothing in it to take."
-msgstr ""
+msgstr "Il n’y a rien à récupérer."
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Never"
-msgstr ""
+msgstr "Jamais"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "1 hour"
-msgstr ""
+msgstr "1 heure"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "3 hours"
-msgstr ""
+msgstr "3 heures"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "1 day"
-msgstr ""
+msgstr "1 jour"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Not all of them were added"
-msgstr ""
+msgstr "Certains éléments n’ont pas été ajoutés"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "The list is full: add a folder of pictures instead"
-msgstr ""
+msgstr "La liste est pleine : ajoutez plutôt un dossier d’images"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Texture strength"
-msgstr ""
+msgstr "Intensité de la texture"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "A folder of pictures for the wallpaper"
-msgstr ""
+msgstr "Un dossier d’images pour le fond d’écran"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Pictures for the wallpaper"
-msgstr ""
+msgstr "Images du fond d’écran"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "There are no pictures in what was chosen"
-msgstr ""
+msgstr "Le dossier choisi ne contient aucune image"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "{name} couldn't be shown as a picture"
-msgstr ""
+msgstr "Impossible d’afficher {name} comme image"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "The wallpaper is off"
-msgstr ""
+msgstr "Le fond d’écran est désactivé"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Choose a picture, or a folder of them"
-msgstr ""
+msgstr "Choisissez une image ou un dossier qui en contient"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 #: crates/glint-views/src/dialogs/plugin/market/large.rs
 msgid "Next picture"
-msgstr ""
+msgstr "Image suivante"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Take it out of the wallpapers"
-msgstr ""
+msgstr "Le retirer des fonds d’écran"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Take {name} out of the wallpapers"
-msgstr ""
+msgstr "Retirer {name} des fonds d’écran"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Add pictures"
-msgstr ""
+msgstr "Ajouter des images"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "A picture behind Glint's window"
-msgstr ""
+msgstr "Une image en arrière-plan de la fenêtre de Glint"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid ""
 "One picture stays, several take turns, and a folder gives every picture in it"
 msgstr ""
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "The next one comes while Glint is the window in use"
-msgstr ""
+msgstr "L’image suivante apparaît lorsque la fenêtre de Glint est active"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "A new order every round"
-msgstr ""
+msgstr "Un nouvel ordre à chaque cycle"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Fill covers the window and crops the rest, Fit shows the whole picture"
-msgstr ""
+msgstr "Remplir couvre la fenêtre et recadre l’image ; Ajuster affiche l’image entière"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid ""
 "GIFs and animated WebP and PNG pictures move while Glint is the window in use"
 msgstr ""
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "A whole look in one press"
-msgstr ""
+msgstr "Une apparence complète en un clic"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "How much of the picture shows"
-msgstr ""
+msgstr "Partie visible de l’image"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "How much of the window's own color lies over the picture"
-msgstr ""
+msgstr "Importance de la couleur propre à la fenêtre superposée à l’image"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Dims a picture more when the window's text would be hard to read on it"
-msgstr ""
+msgstr "Assombrit davantage l’image lorsque le texte de la fenêtre serait difficile à lire"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "A wash of the accent color"
-msgstr ""
+msgstr "Voile de couleur d’accentuation"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "The picture fades out toward the window's edges"
-msgstr ""
+msgstr "L’image s’estompe vers les bords de la fenêtre"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Effects"
-msgstr ""
+msgstr "Effets"
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid ""
 "The picture is blurred under the file list and the preview, as behind "
@@ -11857,169 +11857,169 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "How much of the picture the file list and the preview cover"
-msgstr ""
+msgstr "Part de l’image recouverte par la liste des fichiers et l’aperçu"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Show Quick access as a list"
-msgstr ""
+msgstr "Afficher Accès rapide sous forme de liste"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Show Quick access as tiles"
-msgstr ""
+msgstr "Afficher Accès rapide sous forme de tuiles"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Show Pinned as a list"
-msgstr ""
+msgstr "Afficher Épinglés sous forme de liste"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Show Pinned as tiles"
-msgstr ""
+msgstr "Afficher Épinglés sous forme de tuiles"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Open in Glint"
-msgstr ""
+msgstr "Ouvrir dans Glint"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Used in {program}"
-msgstr ""
+msgstr "Utilisé dans {program}"
 #: crates/glint-views/src/components/sidebar/draw.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog/lines.rs
 msgid "Show {section}"
-msgstr ""
+msgstr "Afficher {section}"
 #: crates/glint-views/src/components/sidebar/draw.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog/lines.rs
 msgid "Fold {section}"
-msgstr ""
+msgstr "Réduire {section}"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Eject {name}"
-msgstr ""
+msgstr "Éjecter {name}"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Can't look inside"
-msgstr ""
+msgstr "Impossible d’en afficher le contenu"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "All drives"
-msgstr ""
+msgstr "Tous les lecteurs"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Search for “{query}” in {place}"
-msgstr ""
+msgstr "Rechercher « {query} » dans {place}"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Found now, by instant search"
-msgstr ""
+msgstr "Trouvé maintenant grâce à la recherche instantanée"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Remove the saved search “{query}”"
-msgstr ""
+msgstr "Supprimer la recherche enregistrée « {query} »"
 #: crates/glint-views/src/components/sidebar/draw.rs
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Remove from the sidebar"
-msgstr ""
+msgstr "Retirer de la barre latérale"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Label {name}, {n}"
-msgstr ""
+msgstr "Étiquette {name}, {n}"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Label {name}"
-msgstr ""
+msgstr "Étiquette {name}"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "What's labeled “{label}”"
-msgstr ""
+msgstr "Éléments portant l’étiquette « {label} »"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "What's tagged “{tag}”"
-msgstr ""
+msgstr "Éléments marqués « {tag} »"
 #: crates/glint-views/src/components/sidebar/draw.rs
 #: crates/glint-views/src/components/sidebar/hidden.rs
 #: crates/glint-views/src/components/sidebar/interact.rs
 #: crates/glint-views/src/components/sidebar/mod.rs
 msgid "Add a connection"
-msgstr ""
+msgstr "Ajouter une connexion"
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "Add a remote connection: a folder that a NAS or another PC shares"
-msgstr ""
+msgstr "Ajouter une connexion distante : un dossier partagé par un NAS ou un autre PC"
 #: crates/glint-views/src/components/sidebar/drop.rs
 msgid "Pin to Quick access"
-msgstr ""
+msgstr "Épingler dans Accès rapide"
 #: crates/glint-views/src/components/sidebar/edit.rs
 msgid "Alt+Shift+Up and Alt+Shift+Down move it"
-msgstr ""
+msgstr "Alt+Maj+Flèche haut et Alt+Maj+Flèche bas permettent de le déplacer"
 #: crates/glint-views/src/components/sidebar/foot.rs
 msgid "{count} available"
-msgstr ""
+msgstr "{count} disponibles"
 #: crates/glint-views/src/components/sidebar/hidden.rs
 msgid "Edit sidebar shows it again: right-click the sidebar."
-msgstr ""
+msgstr "Modifiez la barre latérale pour l’afficher de nouveau : faites un clic droit sur celle-ci."
 #: crates/glint-views/src/components/sidebar/hidden.rs
 msgid "{name} is hidden from the sidebar"
-msgstr ""
+msgstr "{name} est masqué dans la barre latérale"
 #: crates/glint-views/src/components/sidebar/hidden.rs
 #: crates/glint-views/src/components/sidebar/interact.rs
 #: crates/glint-views/src/components/sidebar/mod.rs
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Workspaces"
-msgstr ""
+msgstr "Espaces de travail"
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Move left"
-msgstr ""
+msgstr "Déplacer vers la gauche"
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Move right"
-msgstr ""
+msgstr "Déplacer vers la droite"
 #: crates/glint-views/src/components/sidebar/interact.rs
 #: crates/glint-views/src/components/sidebar/mod.rs
 msgid "Places"
-msgstr ""
+msgstr "Emplacements"
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Rename everywhere…"
-msgstr ""
+msgstr "Renommer partout…"
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Take off every file…"
-msgstr ""
+msgstr "Retirer de tous les fichiers…"
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Nothing has the tag “{tag}” where Glint can search"
-msgstr ""
+msgstr "Aucun élément portant l’étiquette « {tag} » n’a été trouvé dans les emplacements accessibles à Glint"
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Couldn't find what has the tag “{tag}”"
-msgstr ""
+msgstr "Impossible de trouver les éléments portant l’étiquette « {tag} »"
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "Move to Quick access"
-msgstr ""
+msgstr "Déplacer vers Accès rapide"
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "Move to Pinned"
-msgstr ""
+msgstr "Déplacer vers Épinglés"
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "Move to Network"
-msgstr ""
+msgstr "Déplacer vers Réseau"
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "Couldn't read what is pinned in File Explorer"
-msgstr ""
+msgstr "Impossible de lire les éléments épinglés dans l’Explorateur de fichiers"
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "Every folder pinned in File Explorer is in the sidebar already."
-msgstr ""
+msgstr "Tous les dossiers épinglés dans l’Explorateur de fichiers figurent déjà dans la barre latérale."
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "{n} folder from File Explorer is pinned now"
-msgstr ""
+msgstr "{n} dossier de l’Explorateur de fichiers est maintenant épinglé"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "{n} folders from File Explorer are pinned now"
-msgstr ""
+msgstr "{n} dossiers de l’Explorateur de fichiers sont maintenant épinglés"
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "Rename in sidebar"
-msgstr ""
+msgstr "Renommer dans la barre latérale"
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "Name in the sidebar"
-msgstr ""
+msgstr "Nom dans la barre latérale"
 #: crates/glint-views/src/components/sidebar/pins.rs
 msgid "Leave it empty to use its own name."
-msgstr ""
+msgstr "Laissez ce champ vide pour utiliser son nom d’origine."
 #: crates/glint-views/src/components/sidebar/rows.rs
 msgid "The files you opened lately, here or in any app, newest first"
-msgstr ""
+msgstr "Les fichiers ouverts récemment, ici ou dans toute autre application, du plus récent au plus ancien"
 #: crates/glint-views/src/components/sidebar/rows.rs
 msgid "Your photos and videos, newest first by when each was taken"
-msgstr ""
+msgstr "Vos photos et vidéos, de la plus récente à la plus ancienne selon leur date de prise de vue"
 #: crates/glint-views/src/components/sidebar/tag_dialogs.rs
 msgid "Give the tag another name"
-msgstr ""
+msgstr "Donner un autre nom à l’étiquette"
 #: crates/glint-views/src/components/sidebar/tag_dialogs.rs
 msgid "Rename the tag “{tag}”"
-msgstr ""
+msgstr "Renommer l’étiquette « {tag} »"
 #: crates/glint-views/src/components/sidebar/tag_dialogs.rs
 msgid "Finding what has “{tag}”…"
-msgstr ""
+msgstr "Recherche des éléments portant « {tag} »…"
 #: crates/glint-views/src/components/sidebar/tag_dialogs.rs
 msgid "Take off “{tag}”"
-msgstr ""
+msgstr "Retirer « {tag} »"
 #: crates/glint-views/src/components/sidebar/tag_dialogs.rs
 msgid "Take “{tag}” off {n}?"
 msgstr ""
