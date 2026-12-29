@@ -10353,82 +10353,82 @@ msgstr "Conserver jusqu’à"
 #: crates/glint-views/src/components/settings/general.rs
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} search in the history"
-msgstr ""
+msgstr "{n} recherche dans l’historique"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/general.rs
 #: crates/glint-views/src/components/settings/transfer.rs
 msgid "{n} searches in the history"
-msgstr ""
+msgstr "{n} recherches dans l’historique"
 #: crates/glint-views/src/components/settings/general.rs
 msgid "Clear history"
-msgstr ""
+msgstr "Effacer l’historique"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/settings/general.rs
 msgid "The command palette ({0}) offers the folders you use most first"
-msgstr ""
+msgstr "La palette de commandes ({0}) propose d’abord les dossiers que vous utilisez le plus"
 #: crates/glint-views/src/components/settings/general.rs
 msgid "Clear folders"
-msgstr ""
+msgstr "Effacer les dossiers"
 #: crates/glint-views/src/components/settings/instant.rs
 #: crates/glint-views/src/notices.rs
 msgid "Instant search is updated"
-msgstr ""
+msgstr "La recherche instantanée est à jour"
 #: crates/glint-views/src/components/settings/instant.rs
 #: crates/glint-views/src/notices.rs
 msgid "Its service now runs version {version}."
-msgstr ""
+msgstr "Son service utilise maintenant la version {version}."
 #: crates/glint-views/src/components/settings/instant.rs
 #: crates/glint-views/src/components/status_bar/index.rs
 msgid "Instant search is on"
-msgstr ""
+msgstr "La recherche instantanée est activée"
 #: crates/glint-views/src/components/settings/instant.rs
 #: crates/glint-views/src/components/status_bar/index.rs
 msgid "Each drive is searched with the index as soon as it has been read."
-msgstr ""
+msgstr "Chaque lecteur est recherché à l’aide de l’index dès que celui-ci a été lu."
 #: crates/glint-views/src/components/settings/instant.rs
 #: crates/glint-views/src/notices.rs
 msgid "Couldn't update instant search"
-msgstr ""
+msgstr "Impossible de mettre à jour la recherche instantanée"
 #: crates/glint-views/src/components/settings/instant.rs
 #: crates/glint-views/src/components/status_bar/index.rs
 msgid "Couldn't turn on instant search"
-msgstr ""
+msgstr "Impossible d’activer la recherche instantanée"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "Instant search is off"
-msgstr ""
+msgstr "La recherche instantanée est désactivée"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "The service and its index files were removed."
-msgstr ""
+msgstr "Le service et ses fichiers d’index ont été supprimés."
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "Couldn't turn off instant search"
-msgstr ""
+msgstr "Impossible de désactiver la recherche instantanée"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "{volume} reading {percent}%…"
-msgstr ""
+msgstr "{volume} : lecture à {percent} %…"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "{volume} reading…"
-msgstr ""
+msgstr "{volume} : lecture en cours…"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "{volume} unavailable ({error})"
-msgstr ""
+msgstr "{volume} indisponible ({error})"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "{volume} unavailable"
-msgstr ""
+msgstr "{volume} indisponible"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "{volume} {items}"
-msgstr ""
+msgstr "{volume} {items}"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "the MFT"
-msgstr ""
+msgstr "la MFT"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "its snapshot"
-msgstr ""
+msgstr "son instantané"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "{volume} {memory} in memory, built from {source} in {time}"
-msgstr ""
+msgstr "{volume} : {memory} en mémoire, créé à partir de {source} en {time}"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "Starting…"
-msgstr ""
+msgstr "Démarrage…"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid ""
 "Installed, but the service isn't running. An installed Glint can start it "
@@ -10445,10 +10445,10 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "Another account on this PC turned it on. Allow yours too to use it."
-msgstr ""
+msgstr "Un autre compte sur ce PC l’a activé. Autorisez également votre compte à l’utiliser."
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "Something else is using the service's name, so it isn't trusted."
-msgstr ""
+msgstr "Un autre élément utilise le nom du service ; celui-ci n’est donc pas considéré comme fiable."
 #: crates/glint-views/src/components/settings/instant.rs
 msgid ""
 "Searches whole drives by name in milliseconds, and shows every folder's size "
@@ -10456,21 +10456,21 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "On · an update for the service is ready"
-msgstr ""
+msgstr "Activé · une mise à jour du service est disponible"
 #: crates/glint-views/src/components/settings/instant.rs
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "On"
-msgstr ""
+msgstr "Activé"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "Index file names and folder sizes"
-msgstr ""
+msgstr "Indexer les noms de fichiers et les tailles de dossiers"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "Allow me"
-msgstr ""
+msgstr "M’autoriser"
 #: crates/glint-views/src/components/settings/instant.rs
 #: crates/glint-views/src/notices.rs
 msgid "Turn on"
-msgstr ""
+msgstr "Activer"
 #: crates/glint-views/src/components/settings/instant.rs
 msgid ""
 "Turning it on asks for administrator approval once: a small Windows service "
@@ -10497,10 +10497,10 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/settings/instant.rs
 msgid "Turn off"
-msgstr ""
+msgstr "Désactiver"
 #: crates/glint-views/src/components/settings/integration.rs
 msgid "Couldn't change File Explorer's settings"
-msgstr ""
+msgstr "Impossible de modifier les paramètres de l’Explorateur de fichiers"
 #: crates/glint-views/src/components/settings/integration.rs
 msgid ""
 "Windows doesn't let apps from the Microsoft Store change File Explorer's "
@@ -10508,7 +10508,7 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/settings/integration.rs
 msgid "Needs Glint installed with its setup program or Scoop"
-msgstr ""
+msgstr "Nécessite que Glint soit installé avec son programme d’installation ou Scoop"
 #: crates/glint-views/src/components/settings/integration.rs
 msgid ""
 "Folders and Win+E open here, other programs' Open and Save dialogs show "
@@ -10528,10 +10528,10 @@ msgstr ""
 #: crates/glint-views/src/components/settings/integration.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Use Glint as the main file explorer"
-msgstr ""
+msgstr "Utiliser Glint comme explorateur de fichiers principal"
 #: crates/glint-views/src/components/settings/integration.rs
 msgid "In place of File Explorer"
-msgstr ""
+msgstr "À la place de l’Explorateur de fichiers"
 #: crates/glint-views/src/components/settings/integration.rs
 msgid ""
 "While Glint is running, Win+E opens This PC here instead of File Explorer. "
@@ -10546,7 +10546,7 @@ msgstr ""
 #: crates/glint-views/src/components/settings/integration.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Open in Glint from File Explorer"
-msgstr ""
+msgstr "Ouvrir dans Glint depuis l’Explorateur de fichiers"
 #: crates/glint-views/src/components/settings/integration.rs
 msgid ""
 "On the right-click menu of folders, drives and empty space in a folder (Show "
@@ -10555,11 +10555,11 @@ msgstr ""
 #. under “Open in Glint from File Explorer”, about the switches “Open folders in Glint by default” and “Win+E opens Glint” below it.
 #: crates/glint-views/src/components/settings/integration.rs
 msgid "The two below need it, and go off with it."
-msgstr ""
+msgstr "Les deux options ci-dessous en dépendent et sont désactivées avec elle."
 #: crates/glint-views/src/components/settings/integration.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Open folders in Glint by default"
-msgstr ""
+msgstr "Ouvrir les dossiers dans Glint par défaut"
 #: crates/glint-views/src/components/settings/integration.rs
 msgid ""
 "Double-clicking a folder in File Explorer or on the desktop opens it here. "
@@ -10568,14 +10568,14 @@ msgstr ""
 #: crates/glint-views/src/components/settings/integration.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Win+E opens Glint"
-msgstr ""
+msgstr "Win+E ouvre Glint"
 #: crates/glint-views/src/components/settings/keyboard.rs
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Find a shortcut"
-msgstr ""
+msgstr "Trouver un raccourci"
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Every command has Glint's keys again"
-msgstr ""
+msgstr "Toutes les commandes retrouvent les raccourcis de Glint"
 #. said about a letter, a digit or a sign that a person pressed for a command. Pressed in a folder, they go to the file whose name starts with them.
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid ""
@@ -10585,48 +10585,48 @@ msgstr ""
 #. said about an arrow key, Home, End, Page Up or Page Down that a person pressed for a command.
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "These keys move through the files. Hold Alt with them."
-msgstr ""
+msgstr "Ces touches permettent de parcourir les fichiers. Maintenez Alt enfoncée avec celles-ci."
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Glint has these keys for moving around with the keyboard."
-msgstr ""
+msgstr "Glint utilise ces touches pour la navigation au clavier."
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Windows has these keys for itself."
-msgstr ""
+msgstr "Windows réserve ces touches à son propre usage."
 #. said about keys such as Ctrl+C that a person pressed for a command of a part of the window that has a text box. "There" is that part.
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "These keys edit text there."
-msgstr ""
+msgstr "Ces touches servent à modifier le texte à cet endroit."
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Add keys to “{name}”"
-msgstr ""
+msgstr "Ajouter des raccourcis à « {name} »"
 #. about the keys of a command, in Settings. Delete is the key.
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Press to change, Delete to remove"
-msgstr ""
+msgstr "Appuyez sur une touche pour modifier, sur Suppr pour supprimer"
 #. beside a command whose keys a person changed. Glint gives it none.
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Reset to no keys"
-msgstr ""
+msgstr "Réinitialiser sans raccourci"
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Reset to {keys}"
-msgstr ""
+msgstr "Réinitialiser à {keys}"
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Press the new keys"
-msgstr ""
+msgstr "Appuyez sur les nouvelles touches"
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Esc cancels"
-msgstr ""
+msgstr "Échap annule"
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "It has these keys already"
-msgstr ""
+msgstr "Ces touches sont déjà attribuées"
 #. {keys} are keys that a person pressed for a command, such as Ctrl+T, and {commands} what they run now, such as “New tab”. A button beside it says "Use it here". Enter is the key.
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "{keys} runs {commands} now. Press Enter to use it here."
-msgstr ""
+msgstr "{keys} exécute maintenant {commands}. Appuyez sur Entrée pour l’utiliser ici."
 #. a button: take the keys from the command that has them, for the one that they were pressed for.
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Use it here"
-msgstr ""
+msgstr "L’utiliser ici"
 #: crates/glint-views/src/components/settings/keyboard.rs
 #: crates/glint-views/src/components/settings/tools.rs
 #: crates/glint-views/src/components/style/own.rs
@@ -10634,61 +10634,61 @@ msgstr ""
 #: crates/glint-views/src/dialogs/plugin/market/model.rs
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Remove"
-msgstr ""
+msgstr "Supprimer"
 #: crates/glint-views/src/components/settings/keyboard.rs
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "Quick search, from any app"
-msgstr ""
+msgstr "Recherche rapide depuis n’importe quelle application"
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Reset all"
-msgstr ""
+msgstr "Tout réinitialiser"
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Press a command's keys to change them"
-msgstr ""
+msgstr "Appuyez sur les touches d’une commande pour les modifier"
 #: crates/glint-views/src/components/settings/keyboard.rs
 #: crates/glint-views/src/dialogs/shortcuts.rs
 msgid "No shortcut has “{words}” in it"
-msgstr ""
+msgstr "Aucun raccourci ne contient « {words} »"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Sky"
-msgstr ""
+msgstr "Ciel"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Lime"
-msgstr ""
+msgstr "Citron vert"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Brown"
-msgstr ""
+msgstr "Marron"
 #: crates/glint-views/src/components/settings/labels.rs
 #: crates/glint-views/src/components/style/stick.rs
 msgid "Another color"
-msgstr ""
+msgstr "Autre couleur"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Give the label a name"
-msgstr ""
+msgstr "Donnez un nom à l’étiquette"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "A label's name is one line of 64 characters at most"
-msgstr ""
+msgstr "Le nom d’une étiquette doit tenir sur une seule ligne de 64 caractères maximum"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Another label is or was called that"
-msgstr ""
+msgstr "Une autre étiquette porte ou a déjà porté ce nom"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "32 labels at most"
-msgstr ""
+msgstr "32 étiquettes maximum"
 #: crates/glint-views/src/components/settings/labels.rs
 #: crates/glint-views/src/dialogs/marks_import/sections.rs
 #: crates/glint-views/src/dialogs/marks_import/words.rs
 msgid "New label"
-msgstr ""
+msgstr "Nouvelle étiquette"
 #: crates/glint-views/src/components/settings/labels.rs
 #: crates/glint-views/src/notices/undo.rs
 msgid "Labels changed"
-msgstr ""
+msgstr "Étiquettes modifiées"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Color of {name}"
-msgstr ""
+msgstr "Couleur de {name}"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Name of the label"
-msgstr ""
+msgstr "Nom de l’étiquette"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid ""
 "A label is kept in the file by its name. Renaming one changes nothing on "
@@ -10697,32 +10697,32 @@ msgstr ""
 #: crates/glint-views/src/components/settings/labels.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Add a label"
-msgstr ""
+msgstr "Ajouter une étiquette"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Back to the seven colors"
-msgstr ""
+msgstr "Revenir aux sept couleurs"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "{n} from {name}, {when}"
-msgstr ""
+msgstr "{n} depuis {name}, {when}"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Nothing was imported in the last 30 days"
-msgstr ""
+msgstr "Aucune importation au cours des 30 derniers jours"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Took back the import of {n}"
-msgstr ""
+msgstr "Importation de {n} annulée"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Couldn't put back the marks of “{name}”"
-msgstr ""
+msgstr "Impossible de restaurer les marques de « {name} »"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Couldn't put back the marks of {what}"
-msgstr ""
+msgstr "Impossible de restaurer les marques de {what}"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid "Take back"
-msgstr ""
+msgstr "Annuler"
 #: crates/glint-views/src/components/settings/labels.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Keep following XYplorer"
-msgstr ""
+msgstr "Continuer à suivre XYplorer"
 #: crates/glint-views/src/components/settings/labels.rs
 msgid ""
 "When its tag.dat changes, what is new in it comes in as Glint starts or "
@@ -10731,134 +10731,134 @@ msgstr ""
 #: crates/glint-views/src/components/settings/labels.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Take back the last import"
-msgstr ""
+msgstr "Annuler la dernière importation"
 #: crates/glint-views/src/components/settings/language.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Interface language"
-msgstr ""
+msgstr "Langue de l’interface"
 #. the language of Glint's own words is Windows'. {language} is what that is ("English").
 #: crates/glint-views/src/components/settings/language.rs
 msgid "System ({language})"
-msgstr ""
+msgstr "Système ({language})"
 #: crates/glint-views/src/components/settings/mixer.rs
 msgid "{name}: saturation and brightness"
-msgstr ""
+msgstr "{name} : saturation et luminosité"
 #: crates/glint-views/src/components/settings/mixer.rs
 msgid "Saturation {saturation}%, brightness {brightness}%"
-msgstr ""
+msgstr "Saturation : {saturation} %, luminosité : {brightness} %"
 #: crates/glint-views/src/components/settings/mixer.rs
 msgid "{name}: hue"
-msgstr ""
+msgstr "{name} : teinte"
 #: crates/glint-views/src/components/settings/mixer.rs
 msgid "Write it as #rrggbb"
-msgstr ""
+msgstr "Saisissez la couleur au format #rrggbb"
 #: crates/glint-views/src/components/settings/mixer.rs
 msgid "{name} as #rrggbb"
-msgstr ""
+msgstr "{name} au format #rrggbb"
 #: crates/glint-views/src/components/settings/mod.rs
 msgid "Remove all"
-msgstr ""
+msgstr "Tout supprimer"
 #: crates/glint-views/src/components/settings/mod.rs
 msgid "A program's name or path"
-msgstr ""
+msgstr "Nom ou chemin d’un programme"
 #: crates/glint-views/src/components/settings/mod.rs
 msgid "Another shortcut, e.g. Ctrl+Alt+K"
-msgstr ""
+msgstr "Autre raccourci, par exemple Ctrl+Alt+K"
 #: crates/glint-views/src/components/settings/mod.rs
 msgid "Settings page"
-msgstr ""
+msgstr "Page des paramètres"
 #: crates/glint-views/src/components/settings/overview.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Overview"
-msgstr ""
+msgstr "Vue d’ensemble"
 #: crates/glint-views/src/components/settings/overview.rs
 #: crates/glint-views/src/dialogs/plugin/market/submit.rs
 msgid "Looking…"
-msgstr ""
+msgstr "Recherche…"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "On · {files} files on {drives}"
-msgstr ""
+msgstr "Activé · {files} fichiers sur {drives}"
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/settings/overview.rs
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{n} drive"
-msgstr ""
+msgstr "{n} lecteur"
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/settings/overview.rs
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{n} drives"
-msgstr ""
+msgstr "{n} lecteurs"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Off: names are searched drive by drive"
-msgstr ""
+msgstr "Désactivé : les noms sont recherchés lecteur par lecteur"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Stopped"
-msgstr ""
+msgstr "Arrêté"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Needs your attention"
-msgstr ""
+msgstr "Nécessite votre attention"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Index all drives"
-msgstr ""
+msgstr "Indexer tous les lecteurs"
 #: crates/glint-views/src/components/settings/overview.rs
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "{ready} ready · {updates} with an update"
-msgstr ""
+msgstr "{ready} prêts · {updates} avec une mise à jour"
 #: crates/glint-views/src/components/settings/overview.rs
 #: crates/glint-views/src/components/settings/tools.rs
 msgid "{ready} ready, all up to date"
-msgstr ""
+msgstr "{ready} prêts, tous à jour"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Update all"
-msgstr ""
+msgstr "Tout mettre à jour"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "On {keys}, while Glint is running"
-msgstr ""
+msgstr "Avec {keys}, lorsque Glint est en cours d’exécution"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "On {keys}, from any app"
-msgstr ""
+msgstr "Avec {keys}, depuis n’importe quelle application"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Glint is the main file explorer"
-msgstr ""
+msgstr "Glint est l’explorateur de fichiers principal"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Folders open in Glint"
-msgstr ""
+msgstr "Les dossiers s’ouvrent dans Glint"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Glint is on File Explorer's menu"
-msgstr ""
+msgstr "Glint figure dans le menu de l’Explorateur de fichiers"
 #: crates/glint-views/src/components/settings/overview.rs
 msgid "Folders open in File Explorer"
-msgstr ""
+msgstr "Les dossiers s’ouvrent dans l’Explorateur de fichiers"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/dialogs/plugin/market/view.rs
 msgid "Browse"
-msgstr ""
+msgstr "Parcourir"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/style/knobs.rs
 msgid "Layout"
-msgstr ""
+msgstr "Disposition"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Scenery"
-msgstr ""
+msgstr "Décor"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Wallpapers"
-msgstr ""
+msgstr "Fonds d’écran"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Copying and deleting"
-msgstr ""
+msgstr "Copie et suppression"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Find files"
-msgstr ""
+msgstr "Rechercher des fichiers"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "How Glint is set up, and what could make it better"
-msgstr ""
+msgstr "Configuration de Glint et améliorations possibles"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Whole looks to put on in one press, the community's and your own"
-msgstr ""
+msgstr "Thèmes complets à appliquer en un clic, créés par la communauté ou par vous"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Light or dark, every color, and the font, size and weight of text"
-msgstr ""
+msgstr "Clair ou sombre, toutes les couleurs, ainsi que la police, la taille et l’épaisseur du texte"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid ""
 "Where the window's parts are, how large and how round, and how files are "
@@ -10866,49 +10866,49 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "What is behind the window: a scene, a pattern, weather and light"
-msgstr ""
+msgstr "Ce qui se trouve derrière la fenêtre : un paysage, un motif, la météo et la lumière"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid ""
 "Pictures behind Glint's window, when they change and the effects over them"
 msgstr ""
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "What folders show, how they open, and the sidebar beside them"
-msgstr ""
+msgstr "Affichage et ouverture des dossiers, et barre latérale associée"
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "The preview pane, and Quick Look ({0})"
-msgstr ""
+msgstr "Le volet d’aperçu et Coup d’œil ({0})"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Who copies and moves, how it is checked, and what is asked first"
-msgstr ""
+msgstr "Gestion de la copie et du déplacement, vérifications et demandes de confirmation"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Colors, tags and comments on your files, and where they are kept"
-msgstr ""
+msgstr "Couleurs, étiquettes et commentaires de vos fichiers, et leur emplacement de stockage"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Commands of your own, plugins, and names given in one press"
-msgstr ""
+msgstr "Vos propres commandes, les plug-ins et les noms attribués en un clic"
 #. under "Keyboard shortcuts", the title of a page of Settings.
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "The keys of every command, and your own in their place"
-msgstr ""
+msgstr "Raccourcis de chaque commande et raccourcis personnalisés"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Where you've been, and what Glint remembers of it"
-msgstr ""
+msgstr "Vos emplacements visités et ce que Glint en mémorise"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "What Clean up asks, looks ahead at and leaves out"
-msgstr ""
+msgstr "Ce que le nettoyage demande, examine à l’avance et ignore"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Every drive's files found as you type, kept up to date as they change"
-msgstr ""
+msgstr "Fichiers de chaque lecteur trouvés au fil de la saisie et index mis à jour en fonction des changements"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Searching a folder by name and by what files say, and what to leave out"
-msgstr ""
+msgstr "Recherche dans un dossier par nom et par contenu des fichiers, avec éléments à exclure"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "A search box from anywhere, on a shortcut of yours"
-msgstr ""
+msgstr "Un champ de recherche accessible partout grâce à votre raccourci"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "The programs Glint drives, installed and kept up to date here"
-msgstr ""
+msgstr "Programmes gérés par Glint, installés et mis à jour ici"
 #: crates/glint-views/src/components/settings/pages.rs
 msgid ""
 "Glint in the place of File Explorer, and of other programs' Open and Save "
@@ -10916,41 +10916,41 @@ msgid ""
 msgstr ""
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "Version, updates, your settings file and help"
-msgstr ""
+msgstr "Version, mises à jour, fichier de paramètres et aide"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/themes.rs
 msgid "As a file"
-msgstr ""
+msgstr "En tant que fichier"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/themes.rs
 msgid "Somebody's theme"
-msgstr ""
+msgstr "Thème d’un autre utilisateur"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/themes.rs
 #: crates/glint-views/src/components/theme_gallery/wall.rs
 msgid "Community themes"
-msgstr ""
+msgstr "Thèmes de la communauté"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/themes.rs
 #: crates/glint-views/src/components/style/saving.rs
 #: crates/glint-views/src/components/theme_gallery/poster.rs
 #: crates/glint-views/src/components/theme_gallery/tells.rs
 msgid "Save this look"
-msgstr ""
+msgstr "Enregistrer cette apparence"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/themes.rs
 msgid "Share a theme of yours"
-msgstr ""
+msgstr "Partager l’un de vos thèmes"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/text.rs
 #: crates/glint-views/src/components/theme_gallery/changes.rs
 msgid "Font"
-msgstr ""
+msgstr "Police"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/text.rs
 #: crates/glint-views/src/components/theme_gallery/changes.rs
 msgid "Font of titles"
-msgstr ""
+msgstr "Police des titres"
 #: crates/glint-views/src/components/settings/pages.rs
 #: crates/glint-views/src/components/settings/text.rs
 msgid "Text size"
