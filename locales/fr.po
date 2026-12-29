@@ -11,61 +11,61 @@ msgstr ""
 
 #: crates/glint-core/src/access.rs
 msgid "Only a folder on this PC can be opened up this way"
-msgstr ""
+msgstr "Seul un dossier de ce PC peut être ouvert de cette manière"
 
 #: crates/glint-core/src/access.rs
 msgid "Even administrators may not change who can open this folder"
-msgstr ""
+msgstr "Même les administrateurs ne peuvent pas modifier les personnes autorisées à ouvrir ce dossier"
 
 #: crates/glint-core/src/actions.rs
 msgid "“{suffix}” can't be part of a file name"
-msgstr ""
+msgstr "« {suffix} » ne peut pas faire partie d’un nom de fichier"
 
 #: crates/glint-core/src/actions.rs
 msgid "“{name}” can't be a folder's name"
-msgstr ""
+msgstr "« {name} » ne peut pas être utilisé comme nom de dossier"
 
 #: crates/glint-core/src/actions.rs
 msgid "A job has no files"
-msgstr ""
+msgstr "Une tâche ne contient aucun fichier"
 
 #: crates/glint-core/src/actions.rs
 msgid "Nothing was made"
-msgstr ""
+msgstr "Aucun élément n’a été créé"
 
 #: crates/glint-core/src/actions.rs crates/glint-core/src/media_tools.rs
 #: crates/glint-core/src/openers.rs crates/glint-core/src/plugins.rs
 #: crates/glint-core/src/shell/error.rs crates/glint-core/src/text_search.rs
 msgid "Couldn't start {name}: {error}"
-msgstr ""
+msgstr "Impossible de démarrer {name} : {error}"
 
 #: crates/glint-core/src/actions.rs
 msgid "{name} has no output"
-msgstr ""
+msgstr "{name} n’a produit aucune sortie"
 
 #: crates/glint-core/src/actions.rs
 msgid "{name} stopped: {words}"
-msgstr ""
+msgstr "{name} s’est arrêté : {words}"
 
 #: crates/glint-core/src/actions.rs crates/glint-core/src/tools/winget.rs
 msgid "{name} stopped with exit code {code}"
-msgstr ""
+msgstr "{name} s’est arrêté avec le code de sortie {code}"
 
 #: crates/glint-core/src/archive/add.rs
 msgid "Glint can add files only to a zip or a 7z archive"
-msgstr ""
+msgstr "Glint ne peut ajouter des fichiers qu’à une archive ZIP ou 7z"
 
 #: crates/glint-core/src/archive/add.rs
 msgid "Files can't be added to a password-protected archive"
-msgstr ""
+msgstr "Impossible d’ajouter des fichiers à une archive protégée par mot de passe"
 
 #: crates/glint-core/src/archive/add.rs
 msgid "The archive is read-only"
-msgstr ""
+msgstr "L’archive est en lecture seule"
 
 #: crates/glint-core/src/archive/add.rs
 msgid "An archive can't be added to itself"
-msgstr ""
+msgstr "Une archive ne peut pas être ajoutée à elle-même"
 
 #: crates/glint-core/src/archive/add.rs
 msgid ""
@@ -74,7 +74,7 @@ msgstr ""
 
 #: crates/glint-core/src/archive/add.rs
 msgid "The archive's marks file is too big to change, so nothing was added"
-msgstr ""
+msgstr "Le fichier d’index de l’archive est trop volumineux pour être modifié ; aucun élément n’a été ajouté"
 
 #: crates/glint-core/src/archive/add.rs
 msgid ""
@@ -94,72 +94,72 @@ msgstr ""
 
 #: crates/glint-core/src/archive/add.rs
 msgid "The new archive couldn't take the old one's place: {error}"
-msgstr ""
+msgstr "Impossible de remplacer l’ancienne archive par la nouvelle : {error}"
 
 #: crates/glint-core/src/archive/compress.rs
 msgid "Nothing could be read"
-msgstr ""
+msgstr "Aucune donnée n’a pu être lue"
 
 #: crates/glint-core/src/archive/compress.rs
 msgid "the compressor failed"
-msgstr ""
+msgstr "la compression a échoué"
 
 #: crates/glint-core/src/archive/compress.rs
 #: crates/glint-core/src/data_folder.rs
 msgid "Couldn't read “{path}”: {error}"
-msgstr ""
+msgstr "Impossible de lire « {path} » : {error}"
 
 #: crates/glint-core/src/archive/compress.rs
 msgid "The file got shorter while it was being read."
-msgstr ""
+msgstr "Le fichier a été raccourci pendant sa lecture."
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends too early (is it complete?)"
-msgstr ""
+msgstr "il se termine trop tôt (est-il complet ?)"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends before its header"
-msgstr ""
+msgstr "il se termine avant son en-tête"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends before this file's data (is it complete?)"
-msgstr ""
+msgstr "il se termine avant les données de ce fichier (est-il complet ?)"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends after {written} of its {declared} bytes"
-msgstr ""
+msgstr "il se termine après {written} octets sur les {declared} annoncés"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "Glint couldn't make sense of it"
-msgstr ""
+msgstr "Glint n’a pas réussi à interpréter son contenu"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its checksum doesn't match"
-msgstr ""
+msgstr "sa somme de contrôle ne correspond pas"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "this file's data can't be decompressed ({why})"
-msgstr ""
+msgstr "les données de ce fichier ne peuvent pas être décompressées ({why})"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it can't be decompressed ({why})"
-msgstr ""
+msgstr "il ne peut pas être décompressé ({why})"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "an entry has the unsafe name “{name}”"
-msgstr ""
+msgstr "une entrée porte le nom dangereux « {name} »"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it's a link to “{target}”, which isn't in the archive"
-msgstr ""
+msgstr "il s’agit d’un lien vers « {target} », qui ne se trouve pas dans l’archive"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it reaches past what any disk holds"
-msgstr ""
+msgstr "sa taille dépasse la capacité de tout disque"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it isn't a tar archive or a compressed file Glint reads"
-msgstr ""
+msgstr "ce n’est ni une archive TAR ni un fichier compressé pris en charge par Glint"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid ""
@@ -169,147 +169,147 @@ msgstr ""
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its entries overlap each other or its list of files"
-msgstr ""
+msgstr "ses entrées se chevauchent ou chevauchent sa liste de fichiers"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it isn't a 7z archive"
-msgstr ""
+msgstr "ce n’est pas une archive 7z"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends before its list of files (is it complete?)"
-msgstr ""
+msgstr "il se termine avant sa liste de fichiers (est-il complet ?)"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its list of files can't be read"
-msgstr ""
+msgstr "sa liste de fichiers ne peut pas être lue"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "the list of files doesn't match its checksum"
-msgstr ""
+msgstr "la somme de contrôle de la liste de fichiers ne correspond pas"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a checksum doesn't match"
-msgstr ""
+msgstr "une somme de contrôle ne correspond pas"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its list of files names a block it doesn't have"
-msgstr ""
+msgstr "sa liste de fichiers référence un bloc qui est absent"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "one of its blocks is cut short or doesn't match its list of files"
-msgstr ""
+msgstr "l’un de ses blocs est tronqué ou ne correspond pas à sa liste de fichiers"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "7-Zip can't open it"
-msgstr ""
+msgstr "7-Zip ne peut pas l’ouvrir"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its Zstandard data can't be decompressed ({why})"
-msgstr ""
+msgstr "ses données Zstandard ne peuvent pas être décompressées ({why})"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a skippable frame of its Zstandard data ends early"
-msgstr ""
+msgstr "une trame ignorée de ses données Zstandard se termine trop tôt"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its Zstandard checksum doesn't match"
-msgstr ""
+msgstr "sa somme de contrôle Zstandard ne correspond pas"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its CRC32 checksum doesn't match"
-msgstr ""
+msgstr "sa somme de contrôle CRC32 ne correspond pas"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it isn't a cabinet file"
-msgstr ""
+msgstr "ce n’est pas un fichier Cabinet"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends in its header"
-msgstr ""
+msgstr "il se termine au milieu de son en-tête"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends in its list of folders"
-msgstr ""
+msgstr "il se termine au milieu de sa liste de dossiers"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends in its list of files (is it complete?)"
-msgstr ""
+msgstr "il se termine au milieu de sa liste de fichiers (est-il complet ?)"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends in the middle of its list of files (is it complete?)"
-msgstr ""
+msgstr "il se termine au milieu de sa liste de fichiers (est-il complet ?)"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a name in its list of files is far too long"
-msgstr ""
+msgstr "un nom de sa liste de fichiers est beaucoup trop long"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its list of files is past its end"
-msgstr ""
+msgstr "sa liste de fichiers dépasse la fin du fichier"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a file's folder isn't in the cabinet"
-msgstr ""
+msgstr "le dossier d’un fichier est absent du Cabinet"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it has files but no folders"
-msgstr ""
+msgstr "il contient des fichiers, mais aucun dossier"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its data goes on in the next cabinet file"
-msgstr ""
+msgstr "ses données se poursuivent dans le fichier Cabinet suivant"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a data block is bigger than cabinets allow"
-msgstr ""
+msgstr "un bloc de données dépasse la taille autorisée par le format Cabinet"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a data block's checksum doesn't match"
-msgstr ""
+msgstr "la somme de contrôle d’un bloc de données ne correspond pas"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a stored data block holds more or less than it says"
-msgstr ""
+msgstr "un bloc de données stocké contient une quantité différente de celle annoncée"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "an MSZIP block doesn't start with its signature"
-msgstr ""
+msgstr "un bloc MSZIP ne commence pas par sa signature"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "an MSZIP block can't be decompressed ({why})"
-msgstr ""
+msgstr "un bloc MSZIP ne peut pas être décompressé ({why})"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "an MSZIP block holds more or less than it says"
-msgstr ""
+msgstr "un bloc MSZIP contient une quantité différente de celle annoncée"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "an LZX block can't be decompressed ({why})"
-msgstr ""
+msgstr "un bloc LZX ne peut pas être décompressé ({why})"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "an LZX block holds more or less than it says"
-msgstr ""
+msgstr "un bloc LZX contient une quantité différente de celle annoncée"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its tables can't be read ({why})"
-msgstr ""
+msgstr "ses tables ne peuvent pas être lues ({why})"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its cabinet “{cabinet}” can't be read ({why})"
-msgstr ""
+msgstr "son fichier Cabinet « {cabinet} » ne peut pas être lu ({why})"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it isn't in the cabinet the package says holds it"
-msgstr ""
+msgstr "il ne se trouve pas dans le fichier Cabinet indiqué par le paquet"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its data doesn't match its checksum"
-msgstr ""
+msgstr "ses données ne correspondent pas à leur somme de contrôle"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it isn't a RAR archive"
-msgstr ""
+msgstr "ce n’est pas une archive RAR"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends before this file"
