@@ -9656,153 +9656,153 @@ msgstr "Commentaire…"
 #: crates/glint-views/src/components/menus/item/submenus.rs
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Copy marks"
-msgstr ""
+msgstr "Copier les marqueurs"
 
 #: crates/glint-views/src/components/menus/item/submenus.rs
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Paste marks"
-msgstr ""
+msgstr "Coller les marqueurs"
 
 #: crates/glint-views/src/components/menus/item/submenus.rs
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Clear marks"
-msgstr ""
+msgstr "Effacer les marqueurs"
 
 #: crates/glint-views/src/components/menus/item.rs
 msgid "The other pane shows nothing that can take items"
-msgstr ""
+msgstr "L’autre volet n’affiche aucun emplacement pouvant accueillir des éléments"
 
 #: crates/glint-views/src/components/menus/item.rs
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Import marks…"
-msgstr ""
+msgstr "Importer des marqueurs…"
 
 #: crates/glint-views/src/components/menus/item.rs
 msgid "Read-only: inside an archive"
-msgstr ""
+msgstr "Lecture seule : à l’intérieur d’une archive"
 
 #: crates/glint-views/src/components/menus/item.rs
 msgid "Read-only: Windows keeps this folder closed"
-msgstr ""
+msgstr "Lecture seule : Windows empêche l’ouverture de ce dossier"
 
 #: crates/glint-views/src/components/menus/mod.rs
 msgid "Clean up works on folders on a disk"
-msgstr ""
+msgstr "Le nettoyage fonctionne sur les dossiers d’un disque"
 
 #: crates/glint-views/src/components/menus/mod.rs
 msgid "Clean up doesn't look in Windows' own folder or the Recycle Bin"
-msgstr ""
+msgstr "Le nettoyage ignore le dossier système de Windows et la Corbeille"
 
 #: crates/glint-views/src/components/menus/opening.rs
 msgid "Item menu"
-msgstr ""
+msgstr "Menu de l’élément"
 
 #: crates/glint-views/src/components/menus/opening.rs
 msgid "Folder menu"
-msgstr ""
+msgstr "Menu du dossier"
 
 #: crates/glint-views/src/components/menus/opening.rs
 #: crates/glint-views/src/components/menus/windows.rs
 msgid "Couldn't show Windows' menu"
-msgstr ""
+msgstr "Impossible d’afficher le menu Windows"
 
 #: crates/glint-views/src/components/menus/opening.rs
 msgid "Restore all items"
-msgstr ""
+msgstr "Restaurer tous les éléments"
 
 #: crates/glint-views/src/components/menus/opening.rs
 msgid "Restore the {items} shown"
-msgstr ""
+msgstr "Restaurer les éléments affichés : {items}"
 
 #: crates/glint-views/src/components/menus/quick.rs
 msgid "Edit quick renames…"
-msgstr ""
+msgstr "Modifier les renommages rapides…"
 
 #: crates/glint-views/src/components/menus/quick.rs
 msgid "Rename as"
-msgstr ""
+msgstr "Renommer en tant que"
 
 #: crates/glint-views/src/components/menus/quick.rs
 msgid "Edit quick folders…"
-msgstr ""
+msgstr "Modifier les dossiers rapides…"
 
 #: crates/glint-views/src/components/menus/running.rs
 #: crates/glint-views/src/components/quick_search/mod.rs
 msgid "Copied path"
-msgstr ""
+msgstr "Chemin copié"
 
 #: crates/glint-views/src/components/menus/running.rs
 msgid "Copied paths"
-msgstr ""
+msgstr "Chemins copiés"
 
 #: crates/glint-views/src/components/menus/running.rs
 msgid "Couldn't run it as administrator"
-msgstr ""
+msgstr "Impossible de l’exécuter en tant qu’administrateur"
 
 #: crates/glint-views/src/components/menus/running.rs
 msgid "Couldn't show the properties"
-msgstr ""
+msgstr "Impossible d’afficher les propriétés"
 
 #: crates/glint-views/src/components/menus/running.rs
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Connecting…"
-msgstr ""
+msgstr "Connexion…"
 
 #: crates/glint-views/src/components/menus/send_to.rs
 msgid "Move or copy to"
-msgstr ""
+msgstr "Déplacer ou copier vers"
 
 #: crates/glint-views/src/components/menus/view/draw.rs
 msgid "Filter: {query}"
-msgstr ""
+msgstr "Filtre : {query}"
 
 #: crates/glint-views/src/components/menus/view/draw.rs
 msgid "Esc"
-msgstr ""
+msgstr "Échap"
 
 #: crates/glint-views/src/components/menus/view/draw.rs
 msgid "Quick actions"
-msgstr ""
+msgstr "Actions rapides"
 
 #: crates/glint-views/src/components/menus/view/draw.rs
 msgid "Nothing in this menu matches"
-msgstr ""
+msgstr "Aucun élément de ce menu ne correspond"
 
 #: crates/glint-views/src/components/miniature/rail.rs
 #: crates/glint-views/src/components/tab_strip/draw.rs
 msgid "Open tabs"
-msgstr ""
+msgstr "Ouvrir les onglets"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/miniature/world.rs
 #: crates/glint-views/src/components/preview/pane/several.rs
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{n} selected item"
-msgstr ""
+msgstr "{n} élément sélectionné"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/miniature/world.rs
 #: crates/glint-views/src/components/preview/pane/several.rs
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{n} selected items"
-msgstr ""
+msgstr "{n} éléments sélectionnés"
 
 #: crates/glint-views/src/components/miniature/world.rs
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "shown in {time}"
-msgstr ""
+msgstr "affiché en {time}"
 
 #: crates/glint-views/src/components/mosaic/mod.rs
 msgid "Resize the panes"
-msgstr ""
+msgstr "Redimensionner les volets"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Compress the selection to a zip file"
-msgstr ""
+msgstr "Compresser la sélection dans une archive ZIP"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Extract “{name}” here"
-msgstr ""
+msgstr "Extraire « {name} » ici"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid ""
@@ -9814,433 +9814,433 @@ msgstr ""
 #: crates/glint-views/src/components/preview/marks/draw.rs
 #: crates/glint-views/src/components/settings/keyboard.rs
 msgid "Label: {name}"
-msgstr ""
+msgstr "Étiquette : {name}"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Edit tags…"
-msgstr ""
+msgstr "Modifier les balises…"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Edit comment…"
-msgstr ""
+msgstr "Modifier le commentaire…"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "From XYplorer's tag.dat or a Glint marks file"
-msgstr ""
+msgstr "Depuis tag.dat de XYplorer ou un fichier de marqueurs Glint"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Export marks…"
-msgstr ""
+msgstr "Exporter les marqueurs…"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Labels, tags and comments into one file, for XYplorer too"
-msgstr ""
+msgstr "Étiquettes, balises et commentaires dans un seul fichier, également compatible avec XYplorer"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Copy the selection to the other pane"
-msgstr ""
+msgstr "Copier la sélection dans l’autre volet"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Move the selection to the other pane"
-msgstr ""
+msgstr "Déplacer la sélection dans l’autre volet"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Open this folder in {name}"
-msgstr ""
+msgstr "Ouvrir ce dossier dans {name}"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Compare “{left}” and “{right}”"
-msgstr ""
+msgstr "Comparer « {left} » et « {right} »"
 
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Clean up this folder: build output and package caches"
-msgstr ""
+msgstr "Nettoyer ce dossier : fichiers de compilation et caches de paquets"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Get access to this folder"
-msgstr ""
+msgstr "Obtenir l’accès à ce dossier"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Filter what's in the Recycle Bin"
-msgstr ""
+msgstr "Filtrer le contenu de la Corbeille"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Find files in this folder"
-msgstr ""
+msgstr "Rechercher des fichiers dans ce dossier"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Restore the selection where it was deleted from"
-msgstr ""
+msgstr "Restaurer la sélection à son emplacement d’origine"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Delete the selection for good"
-msgstr ""
+msgstr "Supprimer définitivement la sélection"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/preview/cards.rs
 msgid "Calculate folder sizes"
-msgstr ""
+msgstr "Calculer la taille des dossiers"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Sort ascending"
-msgstr ""
+msgstr "Trier par ordre croissant"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Sort descending"
-msgstr ""
+msgstr "Trier par ordre décroissant"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Sort folders first"
-msgstr ""
+msgstr "Afficher les dossiers en premier"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Sort files first"
-msgstr ""
+msgstr "Afficher les fichiers en premier"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Sort folders and files together"
-msgstr ""
+msgstr "Mélanger dossiers et fichiers dans le tri"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "{label} tiles"
-msgstr ""
+msgstr "Vignettes {label}"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Hide hidden items"
-msgstr ""
+msgstr "Masquer les éléments cachés"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Leave the flat view, back to the folder"
-msgstr ""
+msgstr "Quitter la vue à plat et revenir au dossier"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Show preview pane"
-msgstr ""
+msgstr "Afficher le volet d’aperçu"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Hide preview pane"
-msgstr ""
+msgstr "Masquer le volet d’aperçu"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Move the preview beside the files"
-msgstr ""
+msgstr "Déplacer l’aperçu à côté des fichiers"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/sidebar/interact.rs
 msgid "Move the preview to the sidebar"
-msgstr ""
+msgstr "Déplacer l’aperçu dans la barre latérale"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/tab_strip/mod.rs
 msgid "Recent: the files opened lately"
-msgstr ""
+msgstr "Récents : fichiers ouverts récemment"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Gallery: your photos and videos, by month"
-msgstr ""
+msgstr "Galerie : vos photos et vidéos, classées par mois"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Close the other tabs"
-msgstr ""
+msgstr "Fermer les autres onglets"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/tab_strip/mod.rs
 msgid "Duplicate tab"
-msgstr ""
+msgstr "Dupliquer l’onglet"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Move the tab to the other pane"
-msgstr ""
+msgstr "Déplacer l’onglet dans l’autre volet"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Close the second pane"
-msgstr ""
+msgstr "Fermer le deuxième volet"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Dual pane: two folders side by side"
-msgstr ""
+msgstr "Double volet : deux dossiers côte à côte"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Group by: nothing (no headers in the list)"
-msgstr ""
+msgstr "Grouper par : aucun (pas d’en-têtes dans la liste)"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Group by {label}: headers in the list"
-msgstr ""
+msgstr "Grouper par {label} : en-têtes dans la liste"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Compare panes: highlight differences between both panes"
-msgstr ""
+msgstr "Comparer les volets : mettre en évidence les différences"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/tab_strip/mod.rs
 msgid "Show this folder in the other pane"
-msgstr ""
+msgstr "Afficher ce dossier dans l’autre volet"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Show this folder side by side"
-msgstr ""
+msgstr "Afficher ce dossier côte à côte"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/tab_strip/mod.rs
 msgid "Open the other pane's folder here"
-msgstr ""
+msgstr "Ouvrir ici le dossier de l’autre volet"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Extract the file next to the archive"
-msgstr ""
+msgstr "Extraire le fichier à côté de l’archive"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Copy this folder's path"
-msgstr ""
+msgstr "Copier le chemin de ce dossier"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Invert selection"
-msgstr ""
+msgstr "Inverser la sélection"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Rename the selected items"
-msgstr ""
+msgstr "Renommer les éléments sélectionnés"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Rename items in this folder"
-msgstr ""
+msgstr "Renommer les éléments de ce dossier"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Unpin this folder"
-msgstr ""
+msgstr "Désépingler ce dossier"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Pin this folder to the sidebar"
-msgstr ""
+msgstr "Épingler ce dossier dans la barre latérale"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "New text document"
-msgstr ""
+msgstr "Nouveau document texte"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "New {kind}"
-msgstr ""
+msgstr "Nouveau {kind}"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Paste with the copy queue: pause, resume, and each copy checked"
-msgstr ""
+msgstr "Coller avec la file de copie : pause, reprise et vérification de chaque copie"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Basket: move everything in it here"
-msgstr ""
+msgstr "Panier : tout déplacer ici"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Basket: copy everything in it here"
-msgstr ""
+msgstr "Panier : tout copier ici"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Basket: compress everything in it to a zip file"
-msgstr ""
+msgstr "Panier : tout compresser dans une archive ZIP"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Basket: rename everything in it together"
-msgstr ""
+msgstr "Panier : renommer tous les éléments ensemble"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Paste as link: a junction, hardlink or shortcut to what was copied"
-msgstr ""
+msgstr "Coller en tant que lien : jonction, lien physique ou raccourci vers l’élément copié"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Choose a wallpaper for Glint"
-msgstr ""
+msgstr "Choisir un fond d’écran pour Glint"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Hide the wallpaper"
-msgstr ""
+msgstr "Masquer le fond d’écran"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Show the wallpaper"
-msgstr ""
+msgstr "Afficher le fond d’écran"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Next wallpaper"
-msgstr ""
+msgstr "Fond d’écran suivant"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/sidebar/draw.rs
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "Add a remote connection"
-msgstr ""
+msgstr "Ajouter une connexion distante"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/components/sidebar/workspaces.rs
 msgid "Save workspace as…"
-msgstr ""
+msgstr "Enregistrer l’espace de travail sous…"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Workspace: {name}"
-msgstr ""
+msgstr "Espace de travail : {name}"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Showing now"
-msgstr ""
+msgstr "Affiché actuellement"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Rename workspace: {name}"
-msgstr ""
+msgstr "Renommer l’espace de travail : {name}"
 
 #: crates/glint-views/src/components/palette/commands/groups.rs
 msgid "Delete workspace: {name}"
-msgstr ""
+msgstr "Supprimer l’espace de travail : {name}"
 
 #: crates/glint-views/src/components/palette/commands.rs
 #: crates/glint-views/src/components/sidebar/draw.rs
 msgid "every drive"
-msgstr ""
+msgstr "tous les lecteurs"
 
 #: crates/glint-views/src/components/palette/commands.rs
 msgid "Saved search in {place}"
-msgstr ""
+msgstr "Recherche enregistrée dans {place}"
 
 #: crates/glint-views/src/components/palette/commands.rs
 msgid "Go to {path}"
-msgstr ""
+msgstr "Accéder à {path}"
 
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Type a folder, a path or a command…"
-msgstr ""
+msgstr "Saisissez un dossier, un chemin ou une commande…"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Move {n} item to…"
-msgstr ""
+msgstr "Déplacer {n} élément vers…"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Move {n} items to…"
-msgstr ""
+msgstr "Déplacer {n} éléments vers…"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Copy {n} item to…"
-msgstr ""
+msgstr "Copier {n} élément vers…"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Copy {n} items to…"
-msgstr ""
+msgstr "Copier {n} éléments vers…"
 
 #. beside a folder's name in Ctrl+K. Enter goes to the tab that shows this folder already.
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Open in a tab"
-msgstr ""
+msgstr "Ouvrir dans un onglet"
 
 #. beside a folder's name in Ctrl+K. Enter brings back the tab that showed this folder.
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Closed tab"
-msgstr ""
+msgstr "Onglet fermé"
 
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Go to"
-msgstr ""
+msgstr "Accéder à"
 
 #: crates/glint-views/src/components/palette/mod.rs
 #: crates/glint-views/src/components/type_ahead.rs
 msgid "Nothing matches “{query}”"
-msgstr ""
+msgstr "Aucun résultat pour « {query} »"
 
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Command or folder"
-msgstr ""
+msgstr "Commande ou dossier"
 
 #: crates/glint-views/src/components/palette/mod.rs
 #: crates/glint-views/src/components/quick_search/mod.rs
 msgid "Results"
-msgstr ""
+msgstr "Résultats"
 
 #. under a list of folders, about the items that are to go to one of them.
 #: crates/glint-views/src/components/palette/mod.rs
 msgid "Enter moves them, Ctrl+Enter copies them"
-msgstr ""
+msgstr "Entrée les déplace, Ctrl+Entrée les copie"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/palette/select.rs
 msgid "Select {n} item"
-msgstr ""
+msgstr "Sélectionner {n} élément"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/palette/select.rs
 msgid "Select {n} items"
-msgstr ""
+msgstr "Sélectionner {n} éléments"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/palette/select.rs
 msgid "Add {n} item to the selection"
-msgstr ""
+msgstr "Ajouter {n} élément à la sélection"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/palette/select.rs
 msgid "Add {n} items to the selection"
-msgstr ""
+msgstr "Ajouter {n} éléments à la sélection"
 
 #: crates/glint-views/src/components/palette/select.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog.rs
 msgid "Select"
-msgstr ""
+msgstr "Sélectionner"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "all drives"
-msgstr ""
+msgstr "tous les lecteurs"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Every file in {scope} and its subfolders"
-msgstr ""
+msgstr "Tous les fichiers de {scope} et de ses sous-dossiers"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Results for {query} in {scope}"
-msgstr ""
+msgstr "Résultats pour {query} dans {scope}"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Results for {query} in {scope} and its subfolders"
-msgstr ""
+msgstr "Résultats pour {query} dans {scope} et ses sous-dossiers"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Close matches for {query} in {scope}"
-msgstr ""
+msgstr "Résultats proches pour {query} dans {scope}"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Close matches for {query} in {scope} and its subfolders"
-msgstr ""
+msgstr "Résultats proches pour {query} dans {scope} et ses sous-dossiers"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Searching"
-msgstr ""
+msgstr "Recherche en cours"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Nothing is named as typed: these names are a letter or two off"
-msgstr ""
+msgstr "Aucun nom ne correspond exactement : ces noms diffèrent d’une ou deux lettres"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Couldn't search inside the files"
-msgstr ""
+msgstr "Impossible de rechercher dans le contenu des fichiers"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Stopped at the limit"
-msgstr ""
+msgstr "Arrêté à la limite"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Stopped at {n}"
-msgstr ""
+msgstr "Arrêté à {n}"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 #: crates/glint-views/src/dialogs/history/where_it_went.rs
 msgid "Show all"
-msgstr ""
+msgstr "Tout afficher"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Search again without the limit (Settings → Find files)"
-msgstr ""
+msgstr "Relancer la recherche sans limite (Paramètres → Rechercher des fichiers)"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Inside files too"
-msgstr ""
+msgstr "Également dans le contenu des fichiers"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid ""
@@ -10251,19 +10251,19 @@ msgstr ""
 #: crates/glint-views/src/components/pane_bars/mod.rs
 #: crates/glint-views/src/components/preview/marks/draw.rs
 msgid "Saved"
-msgstr ""
+msgstr "Enregistré"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Take this search out of the sidebar"
-msgstr ""
+msgstr "Retirer cette recherche de la barre latérale"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Keep this search in the sidebar, to run it again with one click"
-msgstr ""
+msgstr "Conserver cette recherche dans la barre latérale pour la relancer en un clic"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Back to the folder (Esc)"
-msgstr ""
+msgstr "Retour au dossier (Échap)"
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid ""
@@ -10283,101 +10283,101 @@ msgstr ""
 
 #: crates/glint-views/src/components/pane_bars/mod.rs
 msgid "Closed folder"
-msgstr ""
+msgstr "Dossier fermé"
 
 #: crates/glint-views/src/components/pane_head/band.rs
 #: crates/glint-views/src/components/pane_head/rest.rs
 #: crates/glint-views/src/components/status_bar/pieces.rs
 msgid "What's in this folder"
-msgstr ""
+msgstr "Contenu de ce dossier"
 
 #: crates/glint-views/src/components/pane_head/draw.rs
 msgid "Label {name}: {n}"
-msgstr ""
+msgstr "Étiquette {name} : {n}"
 
 #: crates/glint-views/src/components/pane_head/draw.rs
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "{name}: {count}"
-msgstr ""
+msgstr "{name} : {count}"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/pane_head/draw.rs
 msgid "{n} kind"
-msgstr ""
+msgstr "{n} type"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/pane_head/draw.rs
 msgid "{n} kinds"
-msgstr ""
+msgstr "{n} types"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/pane_head/draw.rs
 msgid "{n} mark here is beside its file"
-msgstr ""
+msgstr "{n} marqueur ici est associé à son fichier"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/pane_head/draw.rs
 msgid "{n} marks here are beside the files"
-msgstr ""
+msgstr "{n} marqueurs ici sont associés aux fichiers"
 
 #: crates/glint-views/src/components/pane_head/draw.rs
 msgid "Move it into the file"
-msgstr ""
+msgstr "Le déplacer dans le fichier"
 
 #: crates/glint-views/src/components/pane_head/draw.rs
 msgid "Move them into the files"
-msgstr ""
+msgstr "Les déplacer dans les fichiers"
 
 #: crates/glint-views/src/components/pane_head/head.rs
 msgid "{shown} of {count} shown"
-msgstr ""
+msgstr "{shown} sur {count} affichés"
 
 #: crates/glint-views/src/components/pane_head/lenses.rs
 #: crates/glint-views/src/components/settings/general.rs
 #: crates/glint-views/src/components/settings/pages.rs
 msgid "History"
-msgstr ""
+msgstr "Historique"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/pane_head/lenses.rs
 msgid "Time Machine: scrub back through this folder's history ({0})"
-msgstr ""
+msgstr "Time Machine : parcourir l’historique de ce dossier ({0})"
 
 #: crates/glint-views/src/components/pane_head/mod.rs
 msgid "Moved the marks of {n} into the files"
-msgstr ""
+msgstr "Marqueurs de {n} déplacés dans les fichiers"
 
 #: crates/glint-views/src/components/pane_head/mod.rs
 msgid "About this folder"
-msgstr ""
+msgstr "À propos de ce dossier"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/pane_head/tiled.rs
 msgid "Show all the panes ({0})"
-msgstr ""
+msgstr "Afficher tous les volets ({0})"
 
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/pane_head/tiled.rs
 msgid "Zoom this pane ({0})"
-msgstr ""
+msgstr "Agrandir ce volet ({0})"
 
 #: crates/glint-views/src/components/pane_head/tiled.rs
 #: crates/glint-views/src/components/tab_strip/mod.rs
 msgid "Close this pane"
-msgstr ""
+msgstr "Fermer ce volet"
 
 #: crates/glint-views/src/components/pane_path/mod.rs
 msgid "Path of this pane"
-msgstr ""
+msgstr "Chemin de ce volet"
 
 #: crates/glint-views/src/components/panel_header.rs
 msgid "Close {title} (Esc)"
-msgstr ""
+msgstr "Fermer {title} (Échap)"
 
 #: crates/glint-views/src/components/panel_header.rs
 #: crates/glint-views/src/components/plugin_beside.rs
 msgid "Close {title}"
-msgstr ""
+msgstr "Fermer {title}"
 
 #: crates/glint-views/src/components/places.rs
 #: crates/glint-views/src/components/sidebar/draw.rs
