@@ -313,43 +313,43 @@ msgstr "ce n’est pas une archive RAR"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends before this file"
-msgstr ""
+msgstr "il se termine avant les données de ce fichier"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a tar entry reaches past what any disk holds"
-msgstr ""
+msgstr "une entrée TAR dépasse la capacité de tout disque"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a tar entry's PAX header has no size"
-msgstr ""
+msgstr "l’en-tête PAX d’une entrée TAR ne précise aucune taille"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a tar header's checksum doesn't match"
-msgstr ""
+msgstr "la somme de contrôle de l’en-tête TAR ne correspond pas"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a tar header has no size"
-msgstr ""
+msgstr "l’en-tête TAR ne précise aucune taille"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it ends in the middle of a tar header (is it complete?)"
-msgstr ""
+msgstr "il se termine au milieu d’un en-tête TAR (est-il complet ?)"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it would expand {ratio} times over, to {size}"
-msgstr ""
+msgstr "son extraction multiplierait sa taille par {ratio}, jusqu’à {size}"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it expands more than a thousand times over"
-msgstr ""
+msgstr "son extraction multiplierait sa taille par plus de mille"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it holds more data than the archive says"
-msgstr ""
+msgstr "il contient plus de données que ne l’indique l’archive"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its entries overlap each other, as in zip bombs"
-msgstr ""
+msgstr "ses entrées se chevauchent, comme dans une bombe ZIP"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid ""
@@ -359,43 +359,43 @@ msgstr ""
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it needs more memory to unpack than there is"
-msgstr ""
+msgstr "son extraction nécessite plus de mémoire que celle disponible"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "it needs more memory to unpack than allowed"
-msgstr ""
+msgstr "son extraction nécessite plus de mémoire que la limite autorisée"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its list of files is {size} bytes"
-msgstr ""
+msgstr "sa liste de fichiers occupe {size} octets"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "its list of files unpacks to {size} bytes"
-msgstr ""
+msgstr "la liste de ses fichiers occupe {size} octets après décompression"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a tar entry says its name is {size} bytes long"
-msgstr ""
+msgstr "une entrée TAR indique que son nom mesure {size} octets"
 
 #: crates/glint-core/src/archive/damage.rs
 msgid "a tar entry's extended header is {size} bytes"
-msgstr ""
+msgstr "l’en-tête étendu d’une entrée TAR mesure {size} octets"
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "It's password-protected: its preview takes the password."
-msgstr ""
+msgstr "Cette archive est protégée par mot de passe ; son aperçu nécessite ce mot de passe."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "This archive is password-protected, its list of files included."
-msgstr ""
+msgstr "Cette archive, y compris sa liste de fichiers, est protégée par mot de passe."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "The password doesn't open it."
-msgstr ""
+msgstr "Le mot de passe ne permet pas de l’ouvrir."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "It's compressed with {method}, which Glint can't read."
-msgstr ""
+msgstr "Elle utilise la méthode de compression {method}, que Glint ne sait pas lire."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid ""
@@ -405,11 +405,11 @@ msgstr ""
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "The archive is damaged: {what}."
-msgstr ""
+msgstr "L’archive est endommagée : {what}."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint won't extract it, because it looks like a zip bomb: {what}."
-msgstr ""
+msgstr "Glint ne l’extraira pas, car elle ressemble à une bombe ZIP : {what}."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid ""
@@ -428,30 +428,30 @@ msgstr ""
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "There isn't enough free space: it needs {need}, and {free} is free."
-msgstr ""
+msgstr "L’espace libre est insuffisant : {need} sont nécessaires et {free} sont disponibles."
 
 #. a count of one: {n} is 1
 #: crates/glint-core/src/archive/mod.rs
 msgid "This archive has {n} entry, more than Glint opens ({most})."
-msgstr ""
+msgstr "Cette archive contient {n} entrée, soit plus que la limite acceptée par Glint ({most})."
 
 #. a count other than one: {n} is the number
 #: crates/glint-core/src/archive/mod.rs
 msgid "This archive has {n} entries, more than Glint opens ({most})."
-msgstr ""
+msgstr "Cette archive contient {n} entrées, soit plus que la limite acceptée par Glint ({most})."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "It isn't there (anymore)."
-msgstr ""
+msgstr "Il n’existe plus à cet emplacement."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "It's a file, not a folder."
-msgstr ""
+msgstr "C’est un fichier, pas un dossier."
 
 #. {error} is why, in Windows' words.
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint couldn't start the process that reads RAR archives: {error}"
-msgstr ""
+msgstr "Glint n’a pas pu démarrer le processus chargé de lire les archives RAR : {error}"
 
 #: crates/glint-core/src/archive/mod.rs
 msgid ""
@@ -461,11 +461,11 @@ msgstr ""
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: it's a cabinet in format version {major}.{minor}."
-msgstr ""
+msgstr "Glint ne peut pas le lire : il s’agit d’un fichier Cabinet au format {major}.{minor}."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: it's a 7z in format version {major}.{minor}."
-msgstr ""
+msgstr "Glint ne peut pas le lire : il s’agit d’une archive 7z au format {major}.{minor}."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid ""
@@ -474,15 +474,15 @@ msgstr ""
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: {why}."
-msgstr ""
+msgstr "Glint ne peut pas le lire : {why}."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: it's a sparse file (GNU tar's --sparse)."
-msgstr ""
+msgstr "Glint ne peut pas le lire : il s’agit d’un fichier creux (option --sparse de GNU tar)."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: it's split across several tar volumes."
-msgstr ""
+msgstr "Glint ne peut pas le lire : l’archive est répartie sur plusieurs volumes TAR."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid ""
@@ -510,7 +510,7 @@ msgstr ""
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: it isn't a Windows Installer package."
-msgstr ""
+msgstr "Glint ne peut pas le lire : ce n’est pas un paquet Windows Installer."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid ""
@@ -532,120 +532,120 @@ msgstr ""
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: 7-Zip doesn't read what's in it."
-msgstr ""
+msgstr "Glint ne peut pas le lire : 7-Zip ne sait pas lire son contenu."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: 7-Zip couldn't extract it."
-msgstr ""
+msgstr "Glint ne peut pas le lire : 7-Zip n’a pas réussi à l’extraire."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "Glint can't read it: its name leads outside the archive."
-msgstr ""
+msgstr "Glint ne peut pas le lire : son nom pointe en dehors de l’archive."
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "That isn't in an archive"
-msgstr ""
+msgstr "Cet élément ne se trouve pas dans une archive"
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "It isn't an archive Glint reads"
-msgstr ""
+msgstr "Ce type d’archive n’est pas pris en charge par Glint"
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "The archive is empty"
-msgstr ""
+msgstr "L’archive est vide"
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "A tar can't be password-protected: choose zip or 7z"
-msgstr ""
+msgstr "Une archive TAR ne peut pas être protégée par mot de passe : choisissez ZIP ou 7z"
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "That isn't a folder Glint extracted to"
-msgstr ""
+msgstr "Ce dossier n’est pas un emplacement d’extraction utilisé par Glint"
 
 #: crates/glint-core/src/archive/mod.rs crates/glint-core/src/tools.rs
 msgid "{name} isn't in the download"
-msgstr ""
+msgstr "{name} ne figure pas dans le téléchargement"
 
 #: crates/glint-core/src/archive/mod.rs
 msgid "{name} is cut short in the download"
-msgstr ""
+msgstr "{name} est tronqué dans le téléchargement"
 
 #. why the process that reads RAR archives couldn't start, after "Glint couldn't start the process that reads RAR archives:".
 #: crates/glint-core/src/archive/rar/worker.rs
 msgid "it has no pipes to answer through"
-msgstr ""
+msgstr "il ne dispose d’aucun canal de communication pour répondre"
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "Can't find “{path}”, so nothing was renamed."
-msgstr ""
+msgstr "Impossible de trouver « {path} » ; aucun élément n’a été renommé."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "Can't tell which item “{path}” is, so nothing was renamed."
-msgstr ""
+msgstr "Impossible d’identifier l’élément « {path} » ; aucun élément n’a été renommé."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{path}” isn't a name an item can be renamed to."
-msgstr ""
+msgstr "« {path} » n’est pas un nom valide pour un élément."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "File name cannot be empty."
-msgstr ""
+msgstr "Le nom du fichier ne peut pas être vide."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{name}” cannot end with a space or period on Windows."
-msgstr ""
+msgstr "Sous Windows, « {name} » ne peut pas se terminer par une espace ou un point."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{name}” contains characters not allowed in Windows file names."
-msgstr ""
+msgstr "« {name} » contient des caractères interdits dans les noms de fichiers Windows."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{name}” is a reserved Windows device name."
-msgstr ""
+msgstr "« {name} » est un nom de périphérique réservé par Windows."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{name}” would move to another folder."
-msgstr ""
+msgstr "« {name} » entraînerait un déplacement vers un autre dossier."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{path}” is in the batch twice."
-msgstr ""
+msgstr "« {path} » apparaît deux fois dans le lot."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "Two items would be renamed to “{name}”."
-msgstr ""
+msgstr "Deux éléments recevraient le nom « {name} »."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{name}” already exists in this folder."
-msgstr ""
+msgstr "« {name} » existe déjà dans ce dossier."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "Glint can't tell which folder “{path}” is in."
-msgstr ""
+msgstr "Glint ne parvient pas à déterminer dans quel dossier se trouve « {path} »."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "Couldn't rename “{path}”: {error}"
-msgstr ""
+msgstr "Impossible de renommer « {path} » : {error}"
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{name}” is open in {apps}: close it there and try again."
-msgstr ""
+msgstr "« {name} » est ouvert dans {apps} : fermez-le dans cette application, puis réessayez."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "Couldn't rename to “{path}”: {error}"
-msgstr ""
+msgstr "Impossible de renommer en « {path} » : {error}"
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{was}” couldn't be put back, and is now “{now}”."
-msgstr ""
+msgstr "Impossible de rétablir « {was} » ; son nom est maintenant « {now} »."
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "“{was}” is now “{now}”"
-msgstr ""
+msgstr "« {was} » s’appelle maintenant « {now} »"
 
 #: crates/glint-core/src/batch_rename.rs
 msgid "{items} couldn't be put back: {names}."
-msgstr ""
+msgstr "Impossible de rétablir {items} : {names}."
 
 #. a count of one: {n} is 1
 #: crates/glint-core/src/batch_rename.rs
@@ -682,7 +682,7 @@ msgstr ""
 #: crates/glint-views/src/dialogs/tags.rs
 #: crates/glint-views/src/notices/undo.rs crates/glint-views/src/notices.rs
 msgid "{n} item"
-msgstr ""
+msgstr "{n} élément"
 
 #. a count other than one: {n} is the number
 #: crates/glint-core/src/batch_rename.rs
@@ -719,23 +719,23 @@ msgstr ""
 #: crates/glint-views/src/dialogs/tags.rs
 #: crates/glint-views/src/notices/undo.rs crates/glint-views/src/notices.rs
 msgid "{n} items"
-msgstr ""
+msgstr "{n} éléments"
 
 #: crates/glint-core/src/checksums.rs crates/glint-core/src/file_lego.rs
 msgid "Glint can't check this kind of checksum file."
-msgstr ""
+msgstr "Glint ne peut pas vérifier ce type de fichier de somme de contrôle."
 
 #: crates/glint-core/src/checksums.rs crates/glint-core/src/file_lego.rs
 msgid "Couldn't read the checksum file: {error}"
-msgstr ""
+msgstr "Impossible de lire le fichier de sommes de contrôle : {error}"
 
 #: crates/glint-core/src/data_folder.rs
 msgid "This Glint keeps its data where it is."
-msgstr ""
+msgstr "Cette version de Glint conserve ses données à leur emplacement actuel."
 
 #: crates/glint-core/src/data_folder.rs
 msgid "Glint's data is in this folder already."
-msgstr ""
+msgstr "Les données de Glint se trouvent déjà dans ce dossier."
 
 #: crates/glint-core/src/data_folder.rs
 msgid ""
@@ -745,11 +745,11 @@ msgstr ""
 
 #: crates/glint-core/src/data_folder.rs
 msgid "Scoop deletes this folder when it updates Glint. Choose another folder."
-msgstr ""
+msgstr "Scoop supprime ce dossier lors de la mise à jour de Glint. Choisissez un autre dossier."
 
 #: crates/glint-core/src/data_folder.rs
 msgid "Glint can't save the name of this folder. Choose another folder."
-msgstr ""
+msgstr "Glint ne peut pas enregistrer le nom de ce dossier. Choisissez un autre dossier."
 
 #: crates/glint-core/src/data_folder.rs
 msgid ""
@@ -758,53 +758,53 @@ msgstr ""
 
 #: crates/glint-core/src/data_folder.rs
 msgid "Another Glint is using the data in this folder."
-msgstr ""
+msgstr "Une autre instance de Glint utilise les données de ce dossier."
 
 #: crates/glint-core/src/data_folder.rs
 msgid "The folder isn't there any more, or has no data of Glint's in it."
-msgstr ""
+msgstr "Le dossier n’existe plus ou ne contient aucune donnée de Glint."
 
 #: crates/glint-core/src/data_folder.rs crates/glint-core/src/shell/error.rs
 msgid "Couldn't copy {name}: {error}"
-msgstr ""
+msgstr "Impossible de copier {name} : {error}"
 
 #: crates/glint-core/src/data_folder.rs
 msgid "Couldn't delete “{path}”: {error}"
-msgstr ""
+msgstr "Impossible de supprimer « {path} » : {error}"
 
 #: crates/glint-core/src/data_folder.rs
 msgid "Glint couldn't write down where its data is: {error}"
-msgstr ""
+msgstr "Glint n’a pas pu enregistrer l’emplacement de ses données : {error}"
 
 #: crates/glint-core/src/data_folder.rs
 #: crates/glint-views/src/components/copy_queue/job.rs
 msgid "Cancelled"
-msgstr ""
+msgstr "Annulé"
 
 #: crates/glint-core/src/data_lens.rs
 msgid "File is empty"
-msgstr ""
+msgstr "Le fichier est vide"
 
 #: crates/glint-core/src/data_lens.rs
 msgid "It isn't a table inside, whatever its name says."
-msgstr ""
+msgstr "Son contenu n’est pas un tableau, malgré son nom."
 
 #: crates/glint-core/src/data_lens.rs
 msgid "None of its lines is a JSON object."
-msgstr ""
+msgstr "Aucune de ses lignes ne contient un objet JSON."
 
 #: crates/glint-core/src/doctext/reading/slides.rs
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "Slide {number}"
-msgstr ""
+msgstr "Diapositive {number}"
 
 #: crates/glint-core/src/doctext/worker.rs
 msgid "The document reader couldn't read it"
-msgstr ""
+msgstr "Le lecteur de documents n’a pas pu le lire"
 
 #: crates/glint-core/src/doctext.rs
 msgid "The document is over {size} MB, too big to read."
-msgstr ""
+msgstr "Le document dépasse {size} Mo et est trop volumineux pour être lu."
 
 #: crates/glint-core/src/doctext.rs
 msgid ""
@@ -813,31 +813,31 @@ msgstr ""
 
 #: crates/glint-core/src/file_lego.rs
 msgid "Only a file has a checksum, and this item isn't one."
-msgstr ""
+msgstr "Seul un fichier possède une somme de contrôle, or cet élément n’est pas un fichier."
 
 #: crates/glint-core/src/file_lego.rs
 msgid "This checksum file has no checksum Glint can read."
-msgstr ""
+msgstr "Ce fichier ne contient aucune somme de contrôle que Glint puisse lire."
 
 #: crates/glint-core/src/file_lego.rs
 msgid "“{name}” isn't listed in this {kind} file."
-msgstr ""
+msgstr "« {name} » ne figure pas dans ce fichier {kind}."
 
 #: crates/glint-core/src/file_lego.rs
 msgid "Couldn't read the file to compute its checksum."
-msgstr ""
+msgstr "Impossible de lire le fichier pour calculer sa somme de contrôle."
 
 #: crates/glint-core/src/file_lego.rs
 msgid "Couldn't compute the file's {kind} checksum."
-msgstr ""
+msgstr "Impossible de calculer la somme de contrôle {kind} du fichier."
 
 #: crates/glint-core/src/filediff.rs
 msgid "Couldn't open “{path}”: {error}"
-msgstr ""
+msgstr "Impossible d’ouvrir « {path} » : {error}"
 
 #: crates/glint-core/src/find.rs
 msgid "Type part of a file name to search for"
-msgstr ""
+msgstr "Saisissez une partie du nom de fichier à rechercher"
 
 #: crates/glint-core/src/find.rs
 msgid ""
@@ -847,15 +847,15 @@ msgstr ""
 
 #: crates/glint-core/src/find.rs
 msgid "Failed to start fd: {error}"
-msgstr ""
+msgstr "Impossible de démarrer fd : {error}"
 
 #: crates/glint-core/src/find.rs
 msgid "Failed to open fd's output"
-msgstr ""
+msgstr "Impossible d’ouvrir la sortie de fd"
 
 #: crates/glint-core/src/find.rs
 msgid "Failed to open fd's errors"
-msgstr ""
+msgstr "Impossible d’ouvrir les erreurs de fd"
 
 #: crates/glint-core/src/find.rs
 msgid ""
@@ -865,35 +865,35 @@ msgstr ""
 
 #: crates/glint-core/src/find.rs
 msgid "The search stopped partway because instant search failed: {error}"
-msgstr ""
+msgstr "La recherche s’est interrompue en cours de route, car la recherche instantanée a échoué : {error}"
 
 #: crates/glint-core/src/find.rs
 msgid "Glint's search stopped on an error of its own (see panics.log)"
-msgstr ""
+msgstr "La recherche de Glint s’est arrêtée à la suite d’une erreur interne (voir panics.log)"
 
 #: crates/glint-core/src/fsx/listing.rs
 msgid "Glint couldn't list the shares on {server}: {error}"
-msgstr ""
+msgstr "Glint n’a pas pu lister les partages sur {server} : {error}"
 
 #: crates/glint-core/src/fsx.rs
 msgid "No folder given"
-msgstr ""
+msgstr "Aucun dossier indiqué"
 
 #: crates/glint-core/src/fsx.rs
 msgid "Can't find “{path}”. Check the spelling and try again."
-msgstr ""
+msgstr "Impossible de trouver « {path} ». Vérifiez l’orthographe et réessayez."
 
 #: crates/glint-core/src/fsx.rs
 msgid "Can't open “{path}”. {error}"
-msgstr ""
+msgstr "Impossible d’ouvrir « {path} ». {error}"
 
 #: crates/glint-core/src/fsx.rs
 msgid "That name isn't allowed"
-msgstr ""
+msgstr "Ce nom n’est pas autorisé"
 
 #: crates/glint-core/src/fsx.rs
 msgid "Couldn't find a free name"
-msgstr ""
+msgstr "Impossible de trouver un nom disponible"
 
 #: crates/glint-core/src/fsx.rs
 msgid ""
@@ -903,50 +903,50 @@ msgstr ""
 
 #: crates/glint-core/src/fsx.rs crates/glint-views/src/notices.rs
 msgid "Shared folders are added, renamed and removed on {server} itself"
-msgstr ""
+msgstr "Les dossiers partagés sont ajoutés, renommés et supprimés directement sur {server}"
 
 #: crates/glint-core/src/fsx.rs
 #: crates/glint-explorer/src/platform/preview_host.rs
 msgid "This file doesn't exist (anymore)."
-msgstr ""
+msgstr "Ce fichier n’existe plus."
 
 #: crates/glint-core/src/fsx.rs
 #: crates/glint-explorer/src/platform/preview_host.rs
 msgid "You don't have permission to read this file."
-msgstr ""
+msgstr "Vous n’avez pas l’autorisation de lire ce fichier."
 
 #: crates/glint-core/src/fsx.rs
 msgid "Another app is using this file, so it can't be read right now."
-msgstr ""
+msgstr "Une autre application utilise ce fichier ; il est donc impossible de le lire pour le moment."
 
 #: crates/glint-core/src/fsx.rs
 msgid "This folder doesn't exist (anymore)."
-msgstr ""
+msgstr "Ce dossier n’existe plus."
 
 #: crates/glint-core/src/fsx.rs
 msgid "You don't have permission to open this folder."
-msgstr ""
+msgstr "Vous n’avez pas l’autorisation d’ouvrir ce dossier."
 
 #: crates/glint-core/src/host.rs
 msgid "Windows didn't set the {name} environment variable"
-msgstr ""
+msgstr "Windows n’a pas défini la variable d’environnement {name}"
 
 #: crates/glint-core/src/host.rs
 msgid "Glint's data folder isn't there: {folder}"
-msgstr ""
+msgstr "Le dossier de données de Glint est introuvable : {folder}"
 
 #: crates/glint-core/src/host.rs
 msgid "The window that asked for this has closed"
-msgstr ""
+msgstr "La fenêtre à l’origine de cette demande a été fermée"
 
 #: crates/glint-core/src/host.rs crates/glint-core/src/shell/error.rs
 msgid "The operation failed unexpectedly"
-msgstr ""
+msgstr "L’opération a échoué de manière inattendue"
 
 #: crates/glint-core/src/host.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog/notices.rs
 msgid "Stopped before it finished"
-msgstr ""
+msgstr "Arrêté avant la fin"
 
 #: crates/glint-core/src/index.rs
 msgid ""
@@ -957,36 +957,36 @@ msgstr ""
 #. a count of one: {n} is 1
 #: crates/glint-core/src/jq.rs
 msgid "{n} second"
-msgstr ""
+msgstr "{n} seconde"
 
 #. a count other than one: {n} is the number
 #: crates/glint-core/src/jq.rs
 msgid "{n} seconds"
-msgstr ""
+msgstr "{n} secondes"
 
 #: crates/glint-core/src/jq.rs
 msgid "“{format}” isn't a format Glint shows a tree for."
-msgstr ""
+msgstr "Glint ne peut pas afficher l’arborescence du format « {format} »."
 
 #: crates/glint-core/src/jq.rs
 msgid "This file is over {size} MB, too big for the tree."
-msgstr ""
+msgstr "Ce fichier dépasse {size} Mo et est trop volumineux pour afficher son arborescence."
 
 #: crates/glint-core/src/jq.rs
 msgid "This file isn't valid UTF-8 text."
-msgstr ""
+msgstr "Ce fichier n’est pas un texte UTF-8 valide."
 
 #: crates/glint-core/src/jq.rs
 msgid "This file isn't valid UTF-16 text."
-msgstr ""
+msgstr "Ce fichier n’est pas un texte UTF-16 valide."
 
 #: crates/glint-core/src/jq.rs
 msgid "This file can't be read as {format}: {error}"
-msgstr ""
+msgstr "Impossible de lire ce fichier au format {format} : {error}"
 
 #: crates/glint-core/src/jq.rs
 msgid "This file has a comment in line {n}, which JSON doesn't allow."
-msgstr ""
+msgstr "Ce fichier contient un commentaire à la ligne {n}, ce que le format JSON n’autorise pas."
 
 #: crates/glint-core/src/jq.rs
 msgid ""
@@ -1000,16 +1000,16 @@ msgstr ""
 
 #: crates/glint-core/src/jq.rs
 msgid "The filter was stopped after {time}."
-msgstr ""
+msgstr "Le filtre a été interrompu après {time}."
 
 #. in "This file can't be read as JSON: {error}", where the reader stopped and its own words, which are English: "line 2: value expected".
 #: crates/glint-core/src/jq.rs
 msgid "line {n}: {error}"
-msgstr ""
+msgstr "ligne {n} : {error}"
 
 #: crates/glint-core/src/links.rs
 msgid "A drive can't be linked to."
-msgstr ""
+msgstr "Il n’est pas possible de créer un lien vers un lecteur."
 
 #: crates/glint-core/src/links.rs
 msgid ""
@@ -1019,35 +1019,35 @@ msgstr ""
 
 #: crates/glint-core/src/links.rs
 msgid "Windows can't make a shortcut: {error}"
-msgstr ""
+msgstr "Windows ne peut pas créer de raccourci : {error}"
 
 #: crates/glint-core/src/marks/apply.rs crates/glint-core/src/tools.rs
 msgid "Glint's data folder isn't available"
-msgstr ""
+msgstr "Le dossier de données de Glint n’est pas disponible"
 
 #: crates/glint-core/src/marks/apply.rs
 msgid "That is not one of Glint's import journals"
-msgstr ""
+msgstr "Ce fichier ne fait pas partie des journaux d’importation de Glint"
 
 #: crates/glint-core/src/marks/apply.rs
 msgid "The journal can't be read"
-msgstr ""
+msgstr "Impossible de lire le journal"
 
 #: crates/glint-core/src/marks/beside.rs
 msgid "This folder can't keep marks beside its items"
-msgstr ""
+msgstr "Ce dossier ne peut pas conserver de marqueurs à côté de ses éléments"
 
 #: crates/glint-core/src/marks/beside.rs crates/glint-model/src/marks/mod.rs
 msgid "This folder's marks file is too big to change"
-msgstr ""
+msgstr "Le fichier de marqueurs de ce dossier est trop volumineux pour être modifié"
 
 #: crates/glint-core/src/marks/carry.rs
 msgid "The marks file beside the original couldn't be read: {message}"
-msgstr ""
+msgstr "Impossible de lire le fichier de marqueurs situé à côté de l’original : {message}"
 
 #: crates/glint-core/src/marks/export.rs
 msgid "The export was stopped, and nothing was written."
-msgstr ""
+msgstr "L’exportation a été interrompue et aucun fichier n’a été écrit."
 
 #: crates/glint-core/src/marks/export.rs
 msgid ""
@@ -1077,7 +1077,7 @@ msgstr ""
 
 #: crates/glint-core/src/marks/export.rs
 msgid "Couldn't read the marks of “{path}”, so nothing was exported: {message}"
-msgstr ""
+msgstr "Impossible de lire les marqueurs de « {path} » ; rien n’a donc été exporté : {message}"
 
 #: crates/glint-core/src/marks/export.rs
 msgid ""
@@ -1096,7 +1096,7 @@ msgstr ""
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "{n} folder"
-msgstr ""
+msgstr "{n} dossier"
 
 #. a count other than one: {n} is the number
 #: crates/glint-core/src/marks/export.rs
@@ -1110,27 +1110,27 @@ msgstr ""
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 #: crates/glint-views/src/dialogs/remote.rs
 msgid "{n} folders"
-msgstr ""
+msgstr "{n} dossiers"
 
 #: crates/glint-core/src/marks/export.rs
 msgid "Couldn't read the folder “{path}”, so nothing was exported: {message}"
-msgstr ""
+msgstr "Impossible de lire le dossier « {path} » ; rien n’a donc été exporté : {message}"
 
 #: crates/glint-core/src/marks/import.rs
 msgid "Couldn't read this file: {error}"
-msgstr ""
+msgstr "Impossible de lire ce fichier : {error}"
 
 #: crates/glint-core/src/marks/import.rs
 msgid "This file is too big to be a tag database (64 MB at most)"
-msgstr ""
+msgstr "Ce fichier est trop volumineux pour servir de base de données de balises (64 Mo maximum)"
 
 #: crates/glint-core/src/marks/ledger.rs
 msgid "The file they're kept in would be bigger than Glint reads."
-msgstr ""
+msgstr "Le fichier qui les contient dépasserait la taille maximale que Glint peut lire."
 
 #: crates/glint-core/src/marks/ledger.rs
 msgid "The file they're kept in couldn't be read: {error}"
-msgstr ""
+msgstr "Impossible de lire le fichier qui les contient : {error}"
 
 #. where a photo or video was taken, under its preview (a link to the map).
 #: crates/glint-core/src/media.rs
