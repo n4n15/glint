@@ -7762,75 +7762,75 @@ msgstr "Appliquer aussi aux suivants"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "New since the mark"
-msgstr ""
+msgstr "Nouveautés depuis le marqueur"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Doubled or more"
-msgstr ""
+msgstr "A doublé ou plus"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Grew"
-msgstr ""
+msgstr "A augmenté"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Written to"
-msgstr ""
+msgstr "Modifié"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Same"
-msgstr ""
+msgstr "Identique"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Shrank"
-msgstr ""
+msgstr "A diminué"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Hot (<24h)"
-msgstr ""
+msgstr "Très récent (<24 h)"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Recent (≤7d)"
-msgstr ""
+msgstr "Récent (≤7 j)"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Warm (≤30d)"
-msgstr ""
+msgstr "Assez récent (≤30 j)"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Cool (≤6m)"
-msgstr ""
+msgstr "Ancien (≤6 mois)"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Cold (≤1y)"
-msgstr ""
+msgstr "Très ancien (≤1 an)"
 
 #: crates/glint-views/src/components/disk_usage/colors.rs
 msgid "Frozen (>1y)"
-msgstr ""
+msgstr "Inactif (>1 an)"
 
 #: crates/glint-views/src/components/disk_usage/mod.rs
 msgid "pdu · measuring…"
-msgstr ""
+msgstr "pdu · mesure en cours…"
 
 #: crates/glint-views/src/components/disk_usage/mod.rs
 msgid "{engine} · mapping…"
-msgstr ""
+msgstr "{engine} · cartographie en cours…"
 
 #: crates/glint-views/src/components/disk_usage/mod.rs
 msgid "{engine} · mapped {size} in {duration} · shown in {shown}"
-msgstr ""
+msgstr "{engine} · {size} cartographiés en {duration} · {shown} affichés"
 
 #: crates/glint-views/src/components/disk_usage/mod.rs
 msgid "{engine} · mapped {size} in {duration}"
-msgstr ""
+msgstr "{engine} · {size} cartographiés en {duration}"
 
 #: crates/glint-views/src/components/disk_usage/mod.rs
 msgid "The instant search index"
-msgstr ""
+msgstr "Index de recherche instantanée"
 
 #: crates/glint-views/src/components/disk_usage/mod.rs
 msgid "The archive's own list of entries"
-msgstr ""
+msgstr "Liste des entrées propre à l’archive"
 
 #: crates/glint-views/src/components/disk_usage/mod.rs
 msgid ""
@@ -7840,27 +7840,27 @@ msgstr ""
 
 #: crates/glint-views/src/components/disk_usage/mod.rs
 msgid "mapped in {duration}"
-msgstr ""
+msgstr "cartographié en {duration}"
 
 #: crates/glint-views/src/components/disk_usage/model.rs
 msgid "Glint's engine isn't ready yet"
-msgstr ""
+msgstr "Le moteur de Glint n’est pas encore prêt"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "What grew"
-msgstr ""
+msgstr "Évolution de la taille"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Color map by"
-msgstr ""
+msgstr "Carte colorée selon"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Color tiles by file type (T)"
-msgstr ""
+msgstr "Colorer les vignettes par type de fichier (T)"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Age"
-msgstr ""
+msgstr "Ancienneté"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid ""
@@ -7870,7 +7870,7 @@ msgstr ""
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Growth"
-msgstr ""
+msgstr "Croissance"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid ""
@@ -7880,11 +7880,11 @@ msgstr ""
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "tiles"
-msgstr ""
+msgstr "vignettes"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "files"
-msgstr ""
+msgstr "fichiers"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid ""
@@ -7899,23 +7899,23 @@ msgstr ""
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Legend"
-msgstr ""
+msgstr "Légende"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "The whole drive: {then} then, {now} now"
-msgstr ""
+msgstr "Lecteur entier : {then} auparavant, {now} maintenant"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "(as far back as the marks go)"
-msgstr ""
+msgstr "(selon l’ancienneté des marqueurs disponibles)"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Measuring “{title}” with pdu…"
-msgstr ""
+msgstr "Mesure de « {title} » avec pdu…"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Mapping “{title}”…"
-msgstr ""
+msgstr "Cartographie de « {title} »…"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid ""
@@ -7932,26 +7932,26 @@ msgstr ""
 #: crates/glint-views/src/components/disk_usage/view.rs
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "Update instant search"
-msgstr ""
+msgstr "Mettre à jour la recherche instantanée"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "What grew comes from instant search, which doesn't cover this drive."
-msgstr ""
+msgstr "L’évolution provient de la recherche instantanée, qui ne couvre pas ce lecteur."
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "What grew comes from instant search's daily marks."
-msgstr ""
+msgstr "L’évolution provient des marqueurs quotidiens de la recherche instantanée."
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 #: crates/glint-views/src/components/status_bar/pieces.rs
 #: crates/glint-views/src/components/this_pc/mod.rs
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "Turn on instant search"
-msgstr ""
+msgstr "Activer la recherche instantanée"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Nothing grows inside an archive."
-msgstr ""
+msgstr "La taille du contenu d’une archive n’évolue pas ici."
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 #: crates/glint-views/src/components/pane_bars/mod.rs
@@ -7960,27 +7960,27 @@ msgstr ""
 #: crates/glint-views/src/components/this_pc/mod.rs
 #: crates/glint-views/src/dialogs/history/chrome.rs
 msgid "Windows asks for administrator approval"
-msgstr ""
+msgstr "Windows demande une autorisation d’administrateur"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/disk_usage/view.rs
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{n} day"
-msgstr ""
+msgstr "{n} jour"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/disk_usage/view.rs
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{n} days"
-msgstr ""
+msgstr "{n} jours"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "What grew in the last"
-msgstr ""
+msgstr "Évolution au cours des"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Couldn't map “{title}”"
-msgstr ""
+msgstr "Impossible de cartographier « {title} »"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 #: crates/glint-views/src/components/file_grid/empty.rs
@@ -7995,29 +7995,29 @@ msgstr ""
 #: crates/glint-views/src/notices.rs
 #: crates/glint-views/src/plugins/page/draw.rs
 msgid "Try again"
-msgstr ""
+msgstr "Réessayer"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Measuring stopped."
-msgstr ""
+msgstr "Mesure interrompue."
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Measure again"
-msgstr ""
+msgstr "Mesurer à nouveau"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "Nothing in this folder is big enough to show."
-msgstr ""
+msgstr "Aucun élément de ce dossier n’est assez volumineux pour être affiché."
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid "This folder is empty."
-msgstr ""
+msgstr "Ce dossier est vide."
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 #: crates/glint-views/src/components/menus/item/rows.rs
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Free up space"
-msgstr ""
+msgstr "Libérer de l’espace"
 
 #: crates/glint-views/src/components/disk_usage/view.rs
 msgid ""
@@ -8034,102 +8034,102 @@ msgstr ""
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "0%"
-msgstr ""
+msgstr "0 %"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "<{n}%"
-msgstr ""
+msgstr "<{n} %"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "on {when}"
-msgstr ""
+msgstr "au {when}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "New since {when}"
-msgstr ""
+msgstr "Nouveau depuis {when}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Written to since {when}"
-msgstr ""
+msgstr "Modifié depuis {when}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Not written to since {when}"
-msgstr ""
+msgstr "Non modifié depuis {when}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "As big as {on}"
-msgstr ""
+msgstr "Aussi volumineux que {on}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Was {size} {on} · {change}"
-msgstr ""
+msgstr "Faisait {size} {on} · {change}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "grew {size}"
-msgstr ""
+msgstr "a augmenté de {size}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "shrank {size}"
-msgstr ""
+msgstr "a diminué de {size}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "hasn't changed size"
-msgstr ""
+msgstr "n’a pas changé de taille"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "{title} {change} since {when}"
-msgstr ""
+msgstr "{title} {change} depuis {when}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Smaller items"
-msgstr ""
+msgstr "Éléments plus petits"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "in {path}"
-msgstr ""
+msgstr "dans {path}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Click to map this folder"
-msgstr ""
+msgstr "Cliquez pour cartographier ce dossier"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/disk_usage/words.rs
 #: crates/glint-views/src/components/preview/details.rs
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "{n} byte"
-msgstr ""
+msgstr "{n} octet"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/disk_usage/words.rs
 #: crates/glint-views/src/components/preview/details.rs
 #: crates/glint-views/src/dialogs/compare_files/bytes.rs
 msgid "{n} bytes"
-msgstr ""
+msgstr "{n} octets"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Modified {when}"
-msgstr ""
+msgstr "Modifié {when}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Click to go to its folder"
-msgstr ""
+msgstr "Cliquez pour accéder à son dossier"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Double-click to open"
-msgstr ""
+msgstr "Double-cliquez pour ouvrir"
 
 #. a folder or file and its size, as the disk map lists them ("photos 600 B").
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "{name} {size}"
-msgstr ""
+msgstr "{name} {size}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Disk usage of {title}"
-msgstr ""
+msgstr "Utilisation du disque : {title}"
 
 #: crates/glint-views/src/components/disk_usage/words.rs
 msgid "Disk usage of {title}: {items}"
-msgstr ""
+msgstr "Utilisation du disque : {title} : {items}"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
@@ -8137,48 +8137,48 @@ msgstr ""
 #: crates/glint-views/src/components/preview/find.rs
 #: crates/glint-views/src/components/quick_search/mod.rs
 msgid "Searching…"
-msgstr ""
+msgstr "Recherche…"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "The Recycle Bin is empty"
-msgstr ""
+msgstr "La Corbeille est vide"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "What you delete waits here, to be restored or deleted for good."
-msgstr ""
+msgstr "Les éléments supprimés attendent ici d’être restaurés ou définitivement effacés."
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 #: crates/glint-views/src/components/quick_search/mod.rs
 msgid "The search failed"
-msgstr ""
+msgstr "La recherche a échoué"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "No files in this folder or its subfolders"
-msgstr ""
+msgstr "Aucun fichier dans ce dossier ou ses sous-dossiers"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "No name and no line matches “{query}”"
-msgstr ""
+msgstr "Aucun nom ni aucune ligne ne correspond à « {query} »"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Nothing named like “{query}”"
-msgstr ""
+msgstr "Aucun élément dont le nom ressemble à « {query} »"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Search skipped folders too"
-msgstr ""
+msgstr "La recherche a également ignoré des dossiers"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "No photos or videos here yet"
-msgstr ""
+msgstr "Aucune photo ni vidéo ici pour le moment"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
@@ -8192,17 +8192,17 @@ msgstr ""
 #: crates/glint-views/src/components/settings/files.rs
 #: crates/glint-views/src/components/settings/wallpaper.rs
 msgid "Add a folder"
-msgstr ""
+msgstr "Ajouter un dossier"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Windows doesn't keep recently opened items"
-msgstr ""
+msgstr "Windows ne conserve pas la liste des éléments récemment ouverts"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Nothing opened lately"
-msgstr ""
+msgstr "Aucun élément ouvert récemment"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
@@ -8221,64 +8221,64 @@ msgstr ""
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 msgid "Nothing in {place} matches “{filter}”."
-msgstr ""
+msgstr "Aucun élément dans {place} ne correspond à « {filter} »."
 
 #. said of a search's results, the Gallery and the recently opened files, when none of them has the words typed.
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Nothing here matches “{filter}”."
-msgstr ""
+msgstr "Aucun élément ici ne correspond à « {filter} »."
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 msgid "the Recycle Bin"
-msgstr ""
+msgstr "la Corbeille"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 msgid "this folder"
-msgstr ""
+msgstr "ce dossier"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Search subfolders too"
-msgstr ""
+msgstr "Rechercher aussi dans les sous-dossiers"
 
 #: crates/glint-views/src/components/file_grid/empty.rs
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Show identical items"
-msgstr ""
+msgstr "Afficher les éléments identiques"
 
 #: crates/glint-views/src/components/file_grid/header.rs
 #: crates/glint-views/src/components/file_list/header.rs
 msgid "Date deleted"
-msgstr ""
+msgstr "Date de suppression"
 
 #: crates/glint-views/src/components/file_grid/header.rs
 #: crates/glint-views/src/components/file_list/header.rs
 #: crates/glint-views/src/components/preview/details.rs
 #: crates/glint-views/src/dialogs/cleanup/rules.rs
 msgid "Date"
-msgstr ""
+msgstr "Date"
 
 #: crates/glint-views/src/components/file_grid/header.rs
 #: crates/glint-views/src/components/file_list/header.rs
 #: crates/glint-views/src/components/menus/folder.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Sort by"
-msgstr ""
+msgstr "Trier par"
 
 #: crates/glint-views/src/components/file_grid/header.rs
 #: crates/glint-views/src/components/file_list/header.rs
 #: crates/glint-views/src/components/palette/commands/groups.rs
 #: crates/glint-views/src/plugins/page/table.rs
 msgid "Sort by {name}"
-msgstr ""
+msgstr "Trier par {name}"
 
 #: crates/glint-views/src/components/file_grid/mod.rs
 #: crates/glint-views/src/components/file_list/mod.rs
 #: crates/glint-views/src/components/pane_bars/mod.rs
 #: crates/glint-views/src/components/preview/pane.rs
 msgid "Search results"
-msgstr ""
+msgstr "Résultats de recherche"
 
 #: crates/glint-views/src/components/file_grid/rename.rs
 #: crates/glint-views/src/components/file_list/rename.rs
@@ -8286,86 +8286,86 @@ msgstr ""
 #: crates/glint-views/src/dialogs/batch_rename/dialog/rows.rs
 #: crates/glint-views/src/plugins/page/wishes/plan.rs
 msgid "New name"
-msgstr ""
+msgstr "Nouveau nom"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 msgid "deleted from {place}"
-msgstr ""
+msgstr "supprimé de {place}"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "Deleted {date}"
-msgstr ""
+msgstr "Supprimé le {date}"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells/marks.rs
 msgid "label {name}"
-msgstr ""
+msgstr "étiquette {name}"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells/marks.rs
 msgid "tags {list}"
-msgstr ""
+msgstr "balises {list}"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells/marks.rs
 msgid "comment: {first}"
-msgstr ""
+msgstr "commentaire : {first}"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Available when online"
-msgstr ""
+msgstr "Disponible en ligne"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Available on this device"
-msgstr ""
+msgstr "Disponible sur cet appareil"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Always available on this device"
-msgstr ""
+msgstr "Toujours disponible sur cet appareil"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Sync pending"
-msgstr ""
+msgstr "Synchronisation en attente"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Password-protected"
-msgstr ""
+msgstr "Protégé par mot de passe"
 
 #: crates/glint-views/src/components/file_grid/tile.rs
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Compressed in a way Glint can't read"
-msgstr ""
+msgstr "Compressé selon une méthode que Glint ne peut pas lire"
 
 #: crates/glint-views/src/components/file_list/asks.rs
 #: crates/glint-views/src/components/settings/files.rs
 msgid "A folder for the gallery"
-msgstr ""
+msgstr "Un dossier pour la galerie"
 
 #: crates/glint-views/src/components/file_list/calm.rs
 msgid "No files of this kind"
-msgstr ""
+msgstr "Aucun fichier de ce type"
 
 #: crates/glint-views/src/components/file_list/calm.rs
 msgid "No folders here"
-msgstr ""
+msgstr "Aucun dossier ici"
 
 #: crates/glint-views/src/components/file_list/calm.rs
 msgid "Show every file"
-msgstr ""
+msgstr "Afficher tous les fichiers"
 
 #: crates/glint-views/src/components/file_list/calm.rs
 msgid "This archive is empty"
-msgstr ""
+msgstr "Cette archive est vide"
 
 #: crates/glint-views/src/components/file_list/calm.rs
 msgid "Nothing to show yet"
-msgstr ""
+msgstr "Rien à afficher pour le moment"
 
 #. “File transfer” is a choice that Android offers for the USB connection, and “Allow” is the button of an iPhone that asks whether the PC may see its photos.
 #: crates/glint-views/src/components/file_list/calm.rs
@@ -8377,12 +8377,12 @@ msgstr ""
 #. {0}, {1}: the keys that do it (Ctrl+X), which Glint fills in
 #: crates/glint-views/src/components/file_list/calm.rs
 msgid "Drop files here, or paste them with {0}."
-msgstr ""
+msgstr "Déposez des fichiers ici ou collez-les avec {0}."
 
 #: crates/glint-views/src/components/file_list/cells/marks.rs
 #: crates/glint-views/src/dialogs/tags.rs
 msgid "Tags: {tags}"
-msgstr ""
+msgstr "Balises : {tags}"
 
 #: crates/glint-views/src/components/file_list/cells/marks.rs
 #: crates/glint-views/src/components/menus/view/fit.rs
@@ -8391,55 +8391,55 @@ msgstr ""
 #: crates/glint-views/src/components/preview/pane/several.rs
 #: crates/glint-views/src/plugins/page/tiles/draw.rs
 msgid "+{n}"
-msgstr ""
+msgstr "+{n}"
 
 #: crates/glint-views/src/components/file_list/cells/values.rs
 #: crates/glint-views/src/components/preview/pdf/draw.rs
 msgid "Page {n}"
-msgstr ""
+msgstr "Page {n}"
 
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "Chapter {n}"
-msgstr ""
+msgstr "Chapitre {n}"
 
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "Line {n}"
-msgstr ""
+msgstr "Ligne {n}"
 
 #. A row of a workbook, by the name of its sheet and its number there: "Sales, row 40".
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "{sheet}, row {n}"
-msgstr ""
+msgstr "{sheet}, ligne {n}"
 
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "Line {n}: {text}"
-msgstr ""
+msgstr "Ligne {n} : {text}"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "{n} more matching line"
-msgstr ""
+msgstr "{n} autre ligne correspondante"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "{n} more matching lines"
-msgstr ""
+msgstr "{n} autres lignes correspondantes"
 
 #: crates/glint-views/src/components/file_list/cells/values.rs
 msgid "Modified within the last hour"
-msgstr ""
+msgstr "Modifié au cours de la dernière heure"
 
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "A link to another folder or drive"
-msgstr ""
+msgstr "Un lien vers un autre dossier ou lecteur"
 
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "A link to another file"
-msgstr ""
+msgstr "Un lien vers un autre fichier"
 
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "{lines} in {files}"
-msgstr ""
+msgstr "{lines} dans {files}"
 
 #. a count of one: {n} is 1
 #: crates/glint-views/src/components/file_list/cells.rs
@@ -8448,7 +8448,7 @@ msgstr ""
 #: crates/glint-views/src/components/preview/text/status.rs
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{n} line"
-msgstr ""
+msgstr "{n} ligne"
 
 #. a count other than one: {n} is the number
 #: crates/glint-views/src/components/file_list/cells.rs
@@ -8457,44 +8457,44 @@ msgstr ""
 #: crates/glint-views/src/components/preview/text/status.rs
 #: crates/glint-views/src/components/status_bar/sentence.rs
 msgid "{n} lines"
-msgstr ""
+msgstr "{n} lignes"
 
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "In comments"
-msgstr ""
+msgstr "Dans les commentaires"
 
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Inside files"
-msgstr ""
+msgstr "Dans les fichiers"
 
 #: crates/glint-views/src/components/file_list/cells.rs
 msgid "Names"
-msgstr ""
+msgstr "Noms"
 
 #: crates/glint-views/src/components/file_list/cells.rs
 #: crates/glint-views/src/components/status_bar/summary.rs
 msgid "stopped at the limit"
-msgstr ""
+msgstr "arrêtée à la limite"
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid "Only here"
-msgstr ""
+msgstr "Uniquement ici"
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid "Does not exist in the other pane"
-msgstr ""
+msgstr "N’existe pas dans l’autre volet"
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid "Newer"
-msgstr ""
+msgstr "Plus récent"
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid "Modified more recently than in the other pane"
-msgstr ""
+msgstr "Modifié plus récemment que dans l’autre volet"
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid "Different"
-msgstr ""
+msgstr "Différent"
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid ""
@@ -8504,137 +8504,137 @@ msgstr ""
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid "Older"
-msgstr ""
+msgstr "Plus ancien"
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid "Modified earlier than in the other pane"
-msgstr ""
+msgstr "Modifié plus tôt que dans l’autre volet"
 
 #: crates/glint-views/src/components/file_list/diff.rs
 msgid "{what}: {name}"
-msgstr ""
+msgstr "{what} : {name}"
 
 #: crates/glint-views/src/components/file_list/header.rs
 #: crates/glint-views/src/components/preview/details.rs
 msgid "Deleted from"
-msgstr ""
+msgstr "Supprimé de"
 
 #: crates/glint-views/src/components/file_list/header.rs
 msgid "Right-click for the columns to show and what to sort by"
-msgstr ""
+msgstr "Clic droit pour choisir les colonnes à afficher et le critère de tri"
 
 #: crates/glint-views/src/components/file_list/header.rs
 #: crates/glint-views/src/components/plugin_pages.rs
 #: crates/glint-views/src/components/preview/states.rs
 msgid "Loading {name}"
-msgstr ""
+msgstr "Chargement de {name}"
 
 #: crates/glint-views/src/components/file_list/header.rs
 msgid "The plugin “{name}” fills this column once you allow it."
-msgstr ""
+msgstr "Le module « {name} » renseigne cette colonne une fois que vous l’y autorisez."
 
 #: crates/glint-views/src/components/file_list/header.rs
 msgid "{name} column width"
-msgstr ""
+msgstr "Largeur de la colonne {name}"
 
 #: crates/glint-views/src/components/file_list/header.rs
 msgid "double-click: as it was"
-msgstr ""
+msgstr "double-clic : rétablir la taille initiale"
 
 #: crates/glint-views/src/components/file_list/header.rs
 msgid "Like other folders again"
-msgstr ""
+msgstr "Comme les autres dossiers"
 
 #: crates/glint-views/src/components/file_list/header.rs
 msgid "Like other {kind} folders again"
-msgstr ""
+msgstr "Comme les autres dossiers {kind}"
 
 #: crates/glint-views/src/components/file_list/header.rs
 #: crates/glint-views/src/components/menus/folder.rs
 #: crates/glint-views/src/dialogs/cleanup/dialog/chrome.rs
 msgid "Group by"
-msgstr ""
+msgstr "Regrouper par"
 
 #. said beside files held over an archive, such as "photos.zip".
 #: crates/glint-views/src/components/file_list/lego.rs
 msgid "Add to “{name}”"
-msgstr ""
+msgstr "Ajouter à « {name} »"
 
 #: crates/glint-views/src/components/file_list/lego.rs
 msgid "Compare with “{name}”"
-msgstr ""
+msgstr "Comparer avec « {name} »"
 
 #: crates/glint-views/src/components/file_list/lego.rs
 msgid "Check “{file}” against “{sums}”"
-msgstr ""
+msgstr "Vérifier « {file} » avec « {sums} »"
 
 #: crates/glint-views/src/components/file_list/lego.rs
 #: crates/glint-views/src/components/menus/item/rows.rs
 msgid "Open in {app}"
-msgstr ""
+msgstr "Ouvrir dans {app}"
 
 #: crates/glint-views/src/components/file_list/lego.rs
 msgid "Getting ready to combine"
-msgstr ""
+msgstr "Préparation de la fusion"
 
 #: crates/glint-views/src/components/file_list/rename.rs
 #: crates/glint-views/src/notices.rs
 msgid "A name can't contain any of these characters: \\ / : * ? \" < > |"
-msgstr ""
+msgstr "Un nom ne peut contenir aucun des caractères suivants : \\ / : * ? \" < > |"
 
 #. the name of the list, which a screen reader says when it comes up beside the box in which a file is renamed. In it are names that may suit the file better than the one it has
 #: crates/glint-views/src/components/file_list/rename_ideas.rs
 msgid "Better names"
-msgstr ""
+msgstr "Noms améliorés"
 
 #. these say where a better name comes from, small beside it, when a file is renamed. Here: what is written in a document, such as its title
 #: crates/glint-views/src/components/file_list/rename_ideas.rs
 msgid "From its text"
-msgstr ""
+msgstr "À partir de son texte"
 
 #. beside a better name for a song, made of its artist and title, or of its number and title
 #: crates/glint-views/src/components/file_list/rename_ideas.rs
 msgid "From its tags"
-msgstr ""
+msgstr "À partir de ses balises"
 
 #. beside a better name for a program: "Glint 1.6.exe"
 #: crates/glint-views/src/components/file_list/rename_ideas.rs
 msgid "Name and version"
-msgstr ""
+msgstr "Nom et version"
 
 #. beside a better name for an archive: that of the only folder in it
 #: crates/glint-views/src/components/file_list/rename_ideas.rs
 msgid "The folder in it"
-msgstr ""
+msgstr "Le dossier qu’il contient"
 
 #. beside a better name that is the one the file has, without "%20", "_" or " (1)"
 #: crates/glint-views/src/components/file_list/rename_ideas.rs
 msgid "Tidied up"
-msgstr ""
+msgstr "Réorganisé"
 
 #. beside a better name for a copy: "plan v3" for the copy of "plan v2"
 #: crates/glint-views/src/components/file_list/rename_ideas.rs
 msgid "Next version"
-msgstr ""
+msgstr "Version suivante"
 
 #. beside a better name for a copy: "plan 2026-12-23"
 #: crates/glint-views/src/components/file_list/rename_ideas.rs
 msgid "With today's date"
-msgstr ""
+msgstr "Avec la date du jour"
 
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Nothing in this folder matches “{filter}”."
-msgstr ""
+msgstr "Aucun élément de ce dossier ne correspond à « {filter} »."
 
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "Nothing in the Recycle Bin matches “{filter}”."
-msgstr ""
+msgstr "Aucun élément de la Corbeille ne correspond à « {filter} »."
 
 #: crates/glint-views/src/components/file_list/states.rs
 #: crates/glint-views/src/components/menus/folder.rs
 #: crates/glint-views/src/components/palette/commands/files.rs
 msgid "Open in File Explorer"
-msgstr ""
+msgstr "Ouvrir dans l’Explorateur de fichiers"
 
 #: crates/glint-views/src/components/file_list/states.rs
 msgid "You don't have permission to open “{name}”"
